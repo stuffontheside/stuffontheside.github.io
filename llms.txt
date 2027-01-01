@@ -12,7 +12,10 @@ None yet.
 - [Electric car range](https://stuffontheside.github.io/things/ev-range.md): What the official range figure means, and how close cars get to it on the road.
 - [Electric cars](https://stuffontheside.github.io/things/electric-cars.md): What makes a car electric, and the parts that replace the engine and fuel tank.
 - [Electric motors](https://stuffontheside.github.io/things/electric-motors.md): How an electric car turns battery power into movement.
+- [How Scotch whisky is made](https://stuffontheside.github.io/things/how-scotch-is-made.md): From barley to bottle, in seven steps, with the rules every distillery has to follow.
+- [Peated and unpeated whisky](https://stuffontheside.github.io/things/peated-and-unpeated.md): Why some whisky tastes of smoke and some does not. It comes down to how the barley is dried.
 - [Running appliances from the car](https://stuffontheside.github.io/things/power-from-the-car.md): Vehicle-to-load (V2L) turns the car into a power point.
+- [When to buy a new car](https://stuffontheside.github.io/things/when-to-buy-a-car.md): The times of year Australian dealers are keenest to sell.
 - [BYD Atto 1](https://stuffontheside.github.io/things/byd-atto-1.md): A small electric car with four seats.
 - [BYD Atto 2](https://stuffontheside.github.io/things/byd-atto-2.md): A small front-wheel-drive electric SUV.
 - [BYD Atto 3 Evo](https://stuffontheside.github.io/things/byd-atto-3-evo.md): The updated Atto 3, with a front-drive and a rear-drive version.
@@ -53,6 +56,12 @@ None yet.
 - [Waverley MG](https://stuffontheside.github.io/things/waverley-mg.md): An MG dealer in Mulgrave, Melbourne.
 - [Werribee MG](https://stuffontheside.github.io/things/werribee-mg.md): An MG dealer in Hoppers Crossing, Melbourne.
 - [Western MG](https://stuffontheside.github.io/things/western-mg.md): An MG dealer in Caroline Springs, Melbourne.
+- [The Balvenie](https://stuffontheside.github.io/things/balvenie.md): A Speyside distillery that still grows and malts some of its own barley.
+- [Dufftown](https://stuffontheside.github.io/things/dufftown.md): A small town in Speyside, home to Balvenie and its neighbour Glenfiddich.
+- [Speyside](https://stuffontheside.github.io/things/speyside.md): One of the five protected Scotch whisky regions, in the north-east of Scotland.
+- [Ex-bourbon cask](https://stuffontheside.github.io/things/ex-bourbon-cask.md): American oak that held bourbon first, then came to Scotland for a second life.
+- [Oloroso sherry cask](https://stuffontheside.github.io/things/oloroso-sherry-cask.md): Oak that held Oloroso, a dark, dry sherry from Spain.
+- [The Balvenie DoubleWood 12](https://stuffontheside.github.io/things/balvenie-doublewood-12.md): A Speyside single malt aged in American oak, then finished in sherry casks.
 
 ## More
 

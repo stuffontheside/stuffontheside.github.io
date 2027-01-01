@@ -323,6 +323,17 @@
      "sources": [
       "inl"
      ]
+    },
+    {
+     "title": "Why some people feel sick",
+     "body": "Some people get motion sickness in electric cars. One explanation is that the brain uses engine sound and vibration to predict how a car will move, and an electric motor gives fewer of those cues. Motion sickness is thought to come from a mismatch between what your eyes, inner ear and body are telling you.\n\nA 2025 survey of 639 people in China found two things. Petrol and diesel cars made people sick more often, but electric cars made them feel worse. In a separate test, strong regenerative braking made the most passengers sick.",
+     "sources": [
+      "ms1",
+      "ms2",
+      "ms3",
+      "ms4",
+      "ms5"
+     ]
     }
    ],
    "images": [],
@@ -356,10 +367,210 @@
      "title": "EV power systems, Idaho National Laboratory",
      "url": "https://avt.inl.gov/sites/default/files/pdf/fsev/power.pdf",
      "checked": "2027-01-01"
+    },
+    {
+     "id": "ms1",
+     "title": "Do electric vehicles induce more motion sickness than fuel vehicles? Survey study, 2025",
+     "url": "https://arxiv.org/abs/2506.22674v1",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "ms2",
+     "title": "Regenerative braking, sound and motion sickness in electric vehicles, study, 2025",
+     "url": "https://personal.hkust-gz.edu.cn/hedengbo/assets/publicationPDFs/Xie-IJHCI_2025a.pdf",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "ms3",
+     "title": "Why your EV might be making you sick, carsales",
+     "url": "https://www.carsales.com.au/editorial/details/why-your-ev-might-be-making-you-sick-149791/",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "ms4",
+     "title": "EVs and motion sickness, Kelley Blue Book",
+     "url": "https://www.kbb.com/car-news/evs-increase-motion-sickness-because-theyre-too-smooth",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "ms5",
+     "title": "Full paper of the 2025 survey study",
+     "url": "https://personal.hkust-gz.edu.cn/hedengbo/assets/publicationPDFs/Xie_TRB_2024a.pdf",
+     "checked": "2027-01-01"
     }
    ],
    "id": "electric-motors",
    "url": "https://stuffontheside.github.io/things/electric-motors"
+  },
+  {
+   "kind": "guide",
+   "name": "How Scotch whisky is made",
+   "summary": "From barley to bottle, in seven steps, with the rules every distillery has to follow.",
+   "topic": "Whisky",
+   "facts": [
+    {
+     "label": "Made from",
+     "value": "Water, yeast and grain. Single malt uses only malted barley.",
+     "sources": [
+      "tech"
+     ]
+    },
+    {
+     "label": "Made in",
+     "value": "Scotland, and matured only in Scotland",
+     "sources": [
+      "law"
+     ]
+    },
+    {
+     "label": "Minimum time in oak",
+     "value": "3 years",
+     "sources": [
+      "law"
+     ]
+    },
+    {
+     "label": "Largest cask allowed",
+     "value": "700 litres",
+     "sources": [
+      "law"
+     ]
+    },
+    {
+     "label": "Minimum strength",
+     "value": "40% alcohol",
+     "sources": [
+      "tech"
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "title": "The seven steps",
+     "body": "1. **Malting.** Barley is soaked for two to three days, then spread out to sprout.\n2. **Drying.** The sprouted barley is dried in a kiln. Burning peat here is what makes a whisky smoky.\n3. **Mashing.** The dried malt is ground and mixed with hot water, which turns its starch into a sugary liquid called wort.\n4. **Fermenting.** Yeast turns the wort into wash, which is a bit like beer without hops.\n5. **Distilling.** Malt whisky is distilled in batches in copper pot stills, usually twice. Only the middle part of the second run is kept.\n6. **Maturing.** The spirit goes into oak casks, usually at about 60 to 70% alcohol.\n7. **Bottling.** Water is often added to bring it down to the bottling strength.",
+     "sources": [
+      "tech"
+     ]
+    },
+    {
+     "title": "Where the water comes from",
+     "body": "Water is used at almost every stage. It comes from local sources, and its character depends on the rock and land it runs through.",
+     "sources": [
+      "tech"
+     ]
+    },
+    {
+     "title": "What the cask does",
+     "body": "Casks can be new oak or oak that has held wine, beer or another spirit. About 2% of the spirit evaporates each year.",
+     "sources": [
+      "tech"
+     ]
+    },
+    {
+     "title": "What the age means",
+     "body": "The age on the label is the age of the **youngest** whisky in the bottle, not the average.",
+     "sources": [
+      "tech"
+     ]
+    },
+    {
+     "title": "What single malt means",
+     "body": "It was made at a single distillery, from water and malted barley only, in pot stills.",
+     "sources": [
+      "tech"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Swan_Necked_Spirit_Stills_-_geograph.org.uk_-_2336662.jpg?width=960",
+     "width": 960,
+     "height": 720,
+     "caption": "Copper pot stills at a distillery near Dufftown",
+     "credit": "Chris McAuley",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Swan_Necked_Spirit_Stills_-_geograph.org.uk_-_2336662.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "id": "tech",
+     "title": "Scotch Whisky Technical File, UK Government (June 2019)",
+     "url": "https://assets.publishing.service.gov.uk/media/5fd36667e90e07662ed92c85/Scotch_Whisky_Technical_File_-_June_2019.pdf",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "law",
+     "title": "The Scotch Whisky Regulations 2009, regulation 3",
+     "url": "https://www.legislation.gov.uk/uksi/2009/2890/regulation/3",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "how-scotch-is-made",
+   "url": "https://stuffontheside.github.io/things/how-scotch-is-made"
+  },
+  {
+   "kind": "guide",
+   "name": "Peated and unpeated whisky",
+   "summary": "Why some whisky tastes of smoke and some does not. It comes down to how the barley is dried.",
+   "topic": "Whisky",
+   "facts": [
+    {
+     "label": "Where the smoke comes from",
+     "value": "Peat burned in the kiln while the malt dries",
+     "sources": [
+      "tech"
+     ]
+    },
+    {
+     "label": "Who decides how much",
+     "value": "The distiller, from none to heavily peated",
+     "sources": [
+      "tech"
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "title": "How smoke gets into whisky",
+     "body": "Malted barley has to be dried to stop it sprouting. If peat is burned in the kiln, its smoke clings to the grain. The trade calls this *peat reek*, and it carries through to the finished whisky.",
+     "sources": [
+      "tech"
+     ]
+    },
+    {
+     "title": "Unpeated malt",
+     "body": "Malt can be dried without any peat smoke. The whisky then gets its character from the barley, the stills and the cask.",
+     "sources": [
+      "tech"
+     ]
+    },
+    {
+     "title": "At Balvenie",
+     "body": "Balvenie's own kiln burns anthracite, a hard coal, with a measured amount of peat.",
+     "sources": [
+      "grant"
+     ]
+    }
+   ],
+   "images": [],
+   "sources": [
+    {
+     "id": "tech",
+     "title": "Scotch Whisky Technical File, UK Government (June 2019)",
+     "url": "https://assets.publishing.service.gov.uk/media/5fd36667e90e07662ed92c85/Scotch_Whisky_Technical_File_-_June_2019.pdf",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "grant",
+     "title": "William Grant & Sons: The Balvenie",
+     "url": "https://www.williamgrant.com/gb/stories/the-balvenie-the-most-handcrafted-of-single-malts",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "peated-and-unpeated",
+   "url": "https://stuffontheside.github.io/things/peated-and-unpeated"
   },
   {
    "kind": "guide",
@@ -415,6 +626,89 @@
    ],
    "id": "power-from-the-car",
    "url": "https://stuffontheside.github.io/things/power-from-the-car"
+  },
+  {
+   "kind": "guide",
+   "name": "When to buy a new car",
+   "summary": "The times of year Australian dealers are keenest to sell.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Every month",
+     "value": "The last few days",
+     "sources": [
+      "nrb",
+      "wcb"
+     ]
+    },
+    {
+     "label": "Financial year",
+     "value": "June",
+     "sources": [
+      "nrb2"
+     ]
+    },
+    {
+     "label": "Calendar year",
+     "value": "December",
+     "sources": [
+      "nrb2"
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "title": "Why those dates matter",
+     "body": "Dealers push to reach their sales targets at the end of the month and the financial year. In December they also want to sell cars built that year before they become last year's model.",
+     "sources": [
+      "wcb",
+      "nrb2"
+     ]
+    },
+    {
+     "title": "It isn't guaranteed",
+     "body": "Popular cars are rarely discounted, and savings vary with the dealer and its stock. One car salesman told WhichCar that December and January are busy, and suggested September.",
+     "sources": [
+      "sav",
+      "wcx"
+     ]
+    }
+   ],
+   "images": [],
+   "sources": [
+    {
+     "id": "nrb",
+     "title": "The best times to buy a new car in Australia, NRMA",
+     "url": "https://www.mynrma.com.au/cars-and-driving/buying-a-car/car-loans/resources/the-best-times-to-buy-a-car-in-australia",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "wcb",
+     "title": "When is the best time to buy a new car?, WhichCar",
+     "url": "https://www.whichcar.com.au/advice/when-is-best-time-to-buy-new-car-australia",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "nrb2",
+     "title": "The best times to buy a car, NRMA Open Road",
+     "url": "https://www.mynrma.com.au/open-road/advice-and-how-to/buying-or-selling-a-car/the-best-times-to-buy-a-car-in-australia",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "sav",
+     "title": "When is the best time to buy a car in Australia?, Savvy",
+     "url": "https://savvy.com.au/car-loans/when-is-the-best-time-to-buy-a-car-in-australia/",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "wcx",
+     "title": "Why you shouldn't buy a car at Christmas, WhichCar",
+     "url": "https://www.whichcar.com.au/car-advice/why-you-shouldnt-buy-a-car-at-christmas-time",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "when-to-buy-a-car",
+   "url": "https://stuffontheside.github.io/things/when-to-buy-a-car"
   },
   {
    "kind": "car",
@@ -2880,9 +3174,621 @@
    ],
    "id": "western-mg",
    "url": "https://stuffontheside.github.io/things/western-mg"
+  },
+  {
+   "kind": "distillery",
+   "name": "The Balvenie",
+   "summary": "A Speyside distillery that still grows and malts some of its own barley.",
+   "topic": "Whisky",
+   "website": "https://www.thebalvenie.com",
+   "lat": 57.4592,
+   "lon": -3.1286,
+   "facts": [
+    {
+     "label": "Owner",
+     "value": "William Grant & Sons",
+     "sources": [
+      "grantb",
+      "wiki"
+     ]
+    },
+    {
+     "label": "Built",
+     "value": "1892",
+     "sources": [
+      "us",
+      "wiki"
+     ]
+    },
+    {
+     "label": "First spirit",
+     "value": "1 May 1893",
+     "sources": [
+      "us",
+      "wiki"
+     ]
+    },
+    {
+     "label": "Water",
+     "value": "Spring water from the hills above the distillery",
+     "sources": [
+      "grant"
+     ]
+    },
+    {
+     "label": "Stills",
+     "value": "11: five wash stills and six spirit stills",
+     "sources": [
+      "club",
+      "wiki"
+     ]
+    },
+    {
+     "label": "Washbacks",
+     "value": "14: nine wooden and five stainless steel",
+     "sources": [
+      "club",
+      "mom"
+     ]
+    },
+    {
+     "label": "Fermentation",
+     "value": "64 to 68 hours",
+     "sources": [
+      "mom"
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "title": "How it makes whisky",
+     "body": "1. **Barley.** It grows some of its own, and steeps it in spring water from the hills above.\n2. **Malting.** Part of the malt is made on a traditional floor, where people turn the grain by hand. One trade guide puts that share at 10 to 15%.\n3. **Drying.** The kiln burns anthracite with a measured amount of peat.\n4. **Fermenting.** The wash spends 64 to 68 hours in the washbacks and reaches about 8% alcohol.\n5. **Distilling.** It goes through a copper wash still, then a spirit still.\n6. **Maturing.** Casks are prepared and repaired by coopers on site.",
+     "sources": [
+      "grant",
+      "mom",
+      "tech"
+     ]
+    },
+    {
+     "title": "The stills",
+     "body": "Balvenie's stills have tall necks with a rounded bulge known as the **Balvenie Ball**. The bulge gives the vapour more contact with copper and sends some of it back down to be distilled again. The distillery says the stills have changed very little since it opened, and it keeps its own coppersmith to look after them.",
+     "sources": [
+      "mom",
+      "grant"
+     ]
+    },
+    {
+     "title": "What it does differently",
+     "body": "Balvenie describes five rare crafts: growing barley, floor malting, a coppersmith, a cooperage and a malt master. It says no other distillery in Scotland keeps all five.",
+     "sources": [
+      "grant",
+      "grantb"
+     ]
+    },
+    {
+     "title": "The neighbours",
+     "body": "William Grant built Balvenie next door to Glenfiddich, which his company also owns.",
+     "sources": [
+      "grant",
+      "us"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Balvenie_Distillery_-_geograph.org.uk_-_6168750.jpg?width=960",
+     "width": 960,
+     "height": 540,
+     "caption": "The Balvenie Distillery from across the fields",
+     "credit": "John Lucas",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Balvenie_Distillery_-_geograph.org.uk_-_6168750.jpg"
+    },
+    {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Balvenie.jpg?width=960",
+     "width": 960,
+     "height": 1152,
+     "caption": "The pagoda-roofed kiln at Balvenie",
+     "credit": "Cls With Attitude",
+     "licence": "CC BY-SA 2.5",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+     "page": "https://commons.wikimedia.org/wiki/File:Balvenie.jpg"
+    },
+    {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dufftown_-_The_Balvenie_Distillery_-_geograph.org.uk_-_8120531.jpg?width=960",
+     "width": 960,
+     "height": 720,
+     "caption": "The Balvenie Distillery, Dufftown",
+     "credit": "Colin Smith",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Dufftown_-_The_Balvenie_Distillery_-_geograph.org.uk_-_8120531.jpg"
+    },
+    {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Balvenie_Distillery_bonded_warehouse_rooftops_-_geograph.org.uk_-_6143860.jpg?width=960",
+     "width": 960,
+     "height": 540,
+     "caption": "Roofs of Balvenie's bonded warehouses, where casks mature",
+     "credit": "John Lucas",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Balvenie_Distillery_bonded_warehouse_rooftops_-_geograph.org.uk_-_6143860.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "id": "grantb",
+     "title": "William Grant & Sons: The Balvenie brand page",
+     "url": "https://www.williamgrant.com/gb/brands/the-balvenie",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "wiki",
+     "title": "Wikipedia: Balvenie distillery",
+     "url": "https://en.wikipedia.org/wiki/Balvenie_distillery",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "us",
+     "title": "Undiscovered Scotland: Balvenie Distillery",
+     "url": "https://www.undiscoveredscotland.co.uk/dufftown/balvenie/index.html",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "grant",
+     "title": "William Grant & Sons: The Balvenie",
+     "url": "https://www.williamgrant.com/gb/stories/the-balvenie-the-most-handcrafted-of-single-malts",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "club",
+     "title": "The Whisky Club: Balvenie distillery facts",
+     "url": "https://thewhiskyclub.com.au/products/the-balvenie-single-barrel-12-year-old",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "mom",
+     "title": "Master of Malt: how Balvenie makes whisky",
+     "url": "https://www.masterofmalt.com/blog/post/classic-whisky-balvenie-14-year-old-caribbean-cask/",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "tech",
+     "title": "Scotch Whisky Technical File, UK Government (June 2019)",
+     "url": "https://assets.publishing.service.gov.uk/media/5fd36667e90e07662ed92c85/Scotch_Whisky_Technical_File_-_June_2019.pdf",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "balvenie",
+   "url": "https://stuffontheside.github.io/things/balvenie"
+  },
+  {
+   "kind": "location",
+   "name": "Dufftown",
+   "summary": "A small town in Speyside, home to Balvenie and its neighbour Glenfiddich.",
+   "topic": "Whisky",
+   "lat": 57.4592,
+   "lon": -3.1286,
+   "facts": [
+    {
+     "label": "Country",
+     "value": "Scotland",
+     "sources": [
+      "wiki"
+     ]
+    },
+    {
+     "label": "Region",
+     "value": "Speyside",
+     "sources": [
+      "grantb",
+      "wiki"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [
+    {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dufftown_-_The_Balvenie_Distillery_-_geograph.org.uk_-_8120531.jpg?width=960",
+     "width": 960,
+     "height": 720,
+     "caption": "The Balvenie Distillery, Dufftown",
+     "credit": "Colin Smith",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Dufftown_-_The_Balvenie_Distillery_-_geograph.org.uk_-_8120531.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "id": "wiki",
+     "title": "Wikipedia: Balvenie distillery",
+     "url": "https://en.wikipedia.org/wiki/Balvenie_distillery",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "grantb",
+     "title": "William Grant & Sons: The Balvenie brand page",
+     "url": "https://www.williamgrant.com/gb/brands/the-balvenie",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "dufftown",
+   "url": "https://stuffontheside.github.io/things/dufftown"
+  },
+  {
+   "kind": "location",
+   "name": "Speyside",
+   "summary": "One of the five protected Scotch whisky regions, in the north-east of Scotland.",
+   "topic": "Whisky",
+   "facts": [
+    {
+     "label": "Country",
+     "value": "Scotland",
+     "sources": [
+      "tech"
+     ]
+    },
+    {
+     "label": "Type",
+     "value": "Protected whisky region",
+     "sources": [
+      "swa",
+      "tech"
+     ]
+    },
+    {
+     "label": "The other regions",
+     "value": "Campbeltown, Highland, Islay and Lowland",
+     "sources": [
+      "swa"
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "title": "What the name protects",
+     "body": "Speyside is defined in law, by council area. It takes in parts of Moray, plus Badenoch and Strathspey in the Highland council area.",
+     "sources": [
+      "tech"
+     ]
+    },
+    {
+     "title": "Speyside or Highland?",
+     "body": "Speyside sits inside the Highland region, so its distilleries can choose which name to use.",
+     "sources": [
+      "swa"
+     ]
+    }
+   ],
+   "images": [],
+   "sources": [
+    {
+     "id": "tech",
+     "title": "Scotch Whisky Technical File, UK Government (June 2019)",
+     "url": "https://assets.publishing.service.gov.uk/media/5fd36667e90e07662ed92c85/Scotch_Whisky_Technical_File_-_June_2019.pdf",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "swa",
+     "title": "Scotch Whisky Association: frequently asked questions",
+     "url": "https://scotch-whisky.org.uk/discover-scotch/faqs/",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "speyside",
+   "url": "https://stuffontheside.github.io/things/speyside"
+  },
+  {
+   "kind": "cask",
+   "name": "Ex-bourbon cask",
+   "summary": "American oak that held bourbon first, then came to Scotland for a second life.",
+   "topic": "Whisky",
+   "facts": [
+    {
+     "label": "Oak",
+     "value": "American white oak",
+     "sources": [
+      "difford"
+     ]
+    },
+    {
+     "label": "Held before",
+     "value": "Bourbon whiskey",
+     "sources": [
+      "tech"
+     ]
+    },
+    {
+     "label": "Usual size",
+     "value": "About 200 litres (barrel) or 250 litres (hogshead)",
+     "sources": [
+      "difford",
+      "size"
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "title": "Why there are so many of them",
+     "body": "Bourbon has to be aged in **new**, charred oak. Once a barrel has been used, it can't hold bourbon again, so many go to Scotland.",
+     "sources": [
+      "tech",
+      "difford"
+     ]
+    },
+    {
+     "title": "Barrels and hogsheads",
+     "body": "A hogshead is a rebuilt barrel. About five bourbon barrels are taken apart and put back together, with new ends, as four larger casks.",
+     "sources": [
+      "difford"
+     ]
+    }
+   ],
+   "images": [],
+   "sources": [
+    {
+     "id": "difford",
+     "title": "Difford's Guide: casks",
+     "url": "https://www.diffordsguide.com/encyclopedia/481/bws/casks-barrel-punchon-pipe-barriquehogshead",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "tech",
+     "title": "Scotch Whisky Technical File, UK Government (June 2019)",
+     "url": "https://assets.publishing.service.gov.uk/media/5fd36667e90e07662ed92c85/Scotch_Whisky_Technical_File_-_June_2019.pdf",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "size",
+     "title": "Master of Malt: a guide to cask size",
+     "url": "https://www.masterofmalt.com/blog/post/size-matters-a-guide-to-cask-size-in-whisky",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "ex-bourbon-cask",
+   "url": "https://stuffontheside.github.io/things/ex-bourbon-cask"
+  },
+  {
+   "kind": "cask",
+   "name": "Oloroso sherry cask",
+   "summary": "Oak that held Oloroso, a dark, dry sherry from Spain.",
+   "topic": "Whisky",
+   "facts": [
+    {
+     "label": "Oak",
+     "value": "Usually European oak, sometimes American",
+     "sources": [
+      "glen",
+      "size"
+     ]
+    },
+    {
+     "label": "Held before",
+     "value": "Oloroso sherry",
+     "sources": [
+      "carwyn"
+     ]
+    },
+    {
+     "label": "Usual size",
+     "value": "About 500 litres (butt)",
+     "sources": [
+      "glen",
+      "size"
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "title": "How it is used",
+     "body": "Whisky can spend its whole life in a sherry cask, or move into one near the end. That last move is called **finishing**, and The Balvenie calls it wood finishing.",
+     "sources": [
+      "shop",
+      "tech"
+     ]
+    },
+    {
+     "title": "Why whisky moves into one",
+     "body": "It adds flavour and depth that the first cask can't give by itself. The time is kept short so the second cask doesn't take over.",
+     "sources": [
+      "wash"
+     ]
+    }
+   ],
+   "images": [],
+   "sources": [
+    {
+     "id": "glen",
+     "title": "The Glenlivet: types of whisky casks",
+     "url": "https://www.theglenlivet.com/en/our-community/articles/types-of-whisky-casks/",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "size",
+     "title": "Master of Malt: a guide to cask size",
+     "url": "https://www.masterofmalt.com/blog/post/size-matters-a-guide-to-cask-size-in-whisky",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "carwyn",
+     "title": "Carwyn Cellars: The Balvenie DoubleWood 12, 700 ml",
+     "url": "https://carwyncellars.com.au/products/the-balvenie-double-wood-12yo-700ml",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "shop",
+     "title": "The Balvenie US shop: DoubleWood 12",
+     "url": "https://shop.us.thebalvenie.com/products/the-balvenie-doublewood-12",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "tech",
+     "title": "Scotch Whisky Technical File, UK Government (June 2019)",
+     "url": "https://assets.publishing.service.gov.uk/media/5fd36667e90e07662ed92c85/Scotch_Whisky_Technical_File_-_June_2019.pdf",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "wash",
+     "title": "The ultimate guide to The Balvenie DoubleWood 12, The Whiskey Wash",
+     "url": "https://thewhiskeywash.com/whiskey-articles/the-ultimate-guide-to-the-balvenie-doublewood-12-year-old-whisky/",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "oloroso-sherry-cask",
+   "url": "https://stuffontheside.github.io/things/oloroso-sherry-cask"
+  },
+  {
+   "kind": "bottle",
+   "name": "The Balvenie DoubleWood 12",
+   "summary": "A Speyside single malt aged in American oak, then finished in sherry casks.",
+   "topic": "Whisky",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Single malt Scotch whisky",
+     "sources": [
+      "shop"
+     ]
+    },
+    {
+     "label": "Age",
+     "value": "12 years",
+     "sources": [
+      "shop"
+     ]
+    },
+    {
+     "label": "Strength",
+     "value": "40% in Australia, 43% in the US",
+     "sources": [
+      "carwyn",
+      "shop"
+     ]
+    },
+    {
+     "label": "Bottle",
+     "value": "700 ml in Australia",
+     "sources": [
+      "carwyn"
+     ]
+    },
+    {
+     "label": "Launched",
+     "value": "1993",
+     "sources": [
+      "carwyn"
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "title": "Its time in wood",
+     "body": "1. **At least 12 years in American oak** barrels and hogsheads that held bourbon.\n2. **Another nine months in European oak** casks that held Oloroso sherry.\n3. **Three to four months in tuns,** which are large oak vessels where the casks are mixed together.",
+     "sources": [
+      "shop",
+      "carwyn"
+     ]
+    },
+    {
+     "title": "Why it is called DoubleWood",
+     "body": "It's named for the two kinds of cask. Malt master David Stewart worked out the method in 1982, and it's now known as wood finishing.",
+     "sources": [
+      "carwyn",
+      "shop"
+     ]
+    },
+    {
+     "title": "Why it goes into a second cask",
+     "body": "The second cask adds flavour and depth that the first can't give by itself. This stage is usually much shorter, from a few months to a couple of years, so the new cask doesn't overwhelm the whisky.",
+     "sources": [
+      "wash"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Balvenie_DoubleWood_Single_Malt.jpg?width=960",
+     "width": 658,
+     "height": 1559,
+     "caption": "The Balvenie DoubleWood 12",
+     "credit": "Ras",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Balvenie_DoubleWood_Single_Malt.jpg"
+    },
+    {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Balvenie_DoubleWood.jpg?width=960",
+     "width": 960,
+     "height": 720,
+     "caption": "The DoubleWood with its tube and a glass",
+     "credit": "JIP",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Balvenie_DoubleWood.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "id": "shop",
+     "title": "The Balvenie US shop: DoubleWood 12",
+     "url": "https://shop.us.thebalvenie.com/products/the-balvenie-doublewood-12",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "carwyn",
+     "title": "Carwyn Cellars: The Balvenie DoubleWood 12, 700 ml",
+     "url": "https://carwyncellars.com.au/products/the-balvenie-double-wood-12yo-700ml",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "wash",
+     "title": "The ultimate guide to The Balvenie DoubleWood 12, The Whiskey Wash",
+     "url": "https://thewhiskeywash.com/whiskey-articles/the-ultimate-guide-to-the-balvenie-doublewood-12-year-old-whisky/",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "balvenie-doublewood-12",
+   "url": "https://stuffontheside.github.io/things/balvenie-doublewood-12"
   }
  ],
  "links": [
+  {
+   "from": "balvenie-doublewood-12",
+   "rel": "distillery",
+   "to": "balvenie"
+  },
+  {
+   "from": "balvenie-doublewood-12",
+   "rel": "casks",
+   "to": "ex-bourbon-cask"
+  },
+  {
+   "from": "balvenie-doublewood-12",
+   "rel": "casks",
+   "to": "oloroso-sherry-cask"
+  },
+  {
+   "from": "balvenie-doublewood-12",
+   "rel": "guides",
+   "to": "how-scotch-is-made"
+  },
+  {
+   "from": "balvenie",
+   "rel": "location",
+   "to": "dufftown"
+  },
+  {
+   "from": "balvenie",
+   "rel": "guides",
+   "to": "how-scotch-is-made"
+  },
+  {
+   "from": "balvenie",
+   "rel": "guides",
+   "to": "peated-and-unpeated"
+  },
   {
    "from": "berwick-mg",
    "rel": "sells",
@@ -3059,6 +3965,11 @@
    "to": "mg"
   },
   {
+   "from": "dufftown",
+   "rel": "partOf",
+   "to": "speyside"
+  },
+  {
    "from": "electric-cars",
    "rel": "guides",
    "to": "electric-motors"
@@ -3077,6 +3988,11 @@
    "from": "electric-cars",
    "rel": "guides",
    "to": "power-from-the-car"
+  },
+  {
+   "from": "electric-cars",
+   "rel": "guides",
+   "to": "when-to-buy-a-car"
   },
   {
    "from": "electric-motors",
@@ -3104,6 +4020,11 @@
    "to": "ev-charging"
   },
   {
+   "from": "ex-bourbon-cask",
+   "rel": "guides",
+   "to": "how-scotch-is-made"
+  },
+  {
    "from": "ferntree-gully-mg",
    "rel": "sells",
    "to": "mg"
@@ -3112,6 +4033,11 @@
    "from": "frankston-mg",
    "rel": "sells",
    "to": "mg"
+  },
+  {
+   "from": "how-scotch-is-made",
+   "rel": "guides",
+   "to": "peated-and-unpeated"
   },
   {
    "from": "leapmotor-b10-design-lr",
@@ -3262,6 +4188,16 @@
    "from": "northern-mg",
    "rel": "sells",
    "to": "mg"
+  },
+  {
+   "from": "oloroso-sherry-cask",
+   "rel": "guides",
+   "to": "how-scotch-is-made"
+  },
+  {
+   "from": "peated-and-unpeated",
+   "rel": "guides",
+   "to": "how-scotch-is-made"
   },
   {
    "from": "power-from-the-car",
