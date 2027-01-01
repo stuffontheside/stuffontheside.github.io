@@ -70,3 +70,45 @@ figure{margin:0}.thing figure img{display:block;width:100%;height:auto;max-heigh
 
 details{margin:16px 0}summary{cursor:pointer;font-weight:700;padding:10px 0}.back+.back{margin-left:22px}#compare{padding-block:clamp(28px,5vw,60px)}.sortable th button{font:inherit;font-weight:700;background:none;border:0;padding:6px 0;color:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:4px}.sortable th[aria-sort=ascending] button::after{content:" \2191"}.sortable th[aria-sort=descending] button::after{content:" \2193"}@media(max-width:620px){.sortable thead{display:block}.sortable thead tr{display:flex;flex-wrap:wrap;gap:4px 16px}.sortable th{border:0;padding:0}.sortable th:first-child{display:none}}
 @media(max-width:620px){.stack td:empty{display:none}}
+/* Guides: a story told in steps, each with a scene on the bench. */
+.story .intro{max-width:720px;padding-block:clamp(26px,4vw,46px) clamp(26px,4vw,46px)}
+.step{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.28fr);align-items:stretch;border-top:3px solid var(--k)}
+.step .say{padding:clamp(28px,4vw,56px) clamp(24px,4vw,60px) clamp(28px,4vw,56px) max(4vw,calc((100vw - 1180px)/2 + 4vw));align-self:center}
+.step h2{margin:0 0 .5em;font-size:clamp(27px,3.1vw,38px)}.step .say>:last-child{margin-bottom:0}.step ul{padding-left:1.2em}.step li{margin-bottom:.3em}
+.so{font:700 21px/1.3 "Familjen Grotesk","Trebuchet MS",sans-serif;margin-top:1.1em}
+.stage{position:relative;overflow:hidden;background-color:var(--wall);background-image:radial-gradient(circle,#00000024 2.6px,transparent 3px);background-size:30px 30px;min-height:400px;color:#1a1a22}
+.stage svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.stage text{font-family:"Familjen Grotesk","Trebuchet MS",sans-serif;font-weight:700}
+.stage::after{content:"";position:absolute;inset:auto 0 0;height:0}
+.replay{position:absolute;right:12px;top:12px;min-height:44px;border:0;border-radius:99px;background:#1a1a22;color:#fff;padding:0 18px;font-size:15px;opacity:0;transition:opacity .2s}.stage.done .replay{opacity:1}
+@media(max-width:860px){.step{grid-template-columns:minmax(0,1fr)}.step .stage{order:-1;min-height:0;aspect-ratio:640/400}.step .say{padding:24px max(16px,4vw) 40px;max-width:640px}}
+/* Motion: shapes rest on their last frame, so nothing is lost with motion off. */
+.js .stage *{animation-play-state:paused!important}.js .stage.play *{animation-play-state:running!important}
+.stage g,.stage path,.stage circle{animation-fill-mode:both!important}
+@keyframes pop{0%{transform:scale(0)}70%{transform:scale(1.12)}100%{transform:scale(1)}}.pop{animation:pop .45s ease-out}
+@keyframes fade{from{opacity:0}}@keyframes gone{to{opacity:0}}@keyframes drop{from{transform:translateY(-320px)}70%{transform:none}84%{transform:translateY(-10px)}}.drop{animation:drop .7s ease-in}
+@keyframes rollin{from{transform:translateX(-420px)}}.hit-old{animation:rollin 1.3s cubic-bezier(.3,.3,.6,1)}
+@keyframes othercar{0%{transform:translateX(420px)}60%{transform:translateX(-26px)}100%{transform:none}}.hit-other{animation:othercar 1.1s .7s cubic-bezier(.5,0,.8,.6)}
+@keyframes jolt{0%{transform:none}25%{transform:rotate(-7deg) translate(-16px,-8px)}55%{transform:rotate(3deg)}100%{transform:rotate(-2deg)}}.hit-jolt{transform:rotate(-2deg);animation:jolt .8s 1.35s}
+@keyframes bang{0%{transform:scale(0);opacity:1}35%{transform:scale(1.25)}70%{transform:scale(1);opacity:1}100%{transform:scale(1);opacity:0}}.hit-bang{opacity:0;animation:bang 1s 1.3s}
+@keyframes capx{0%{transform:translateX(106px);opacity:0}5%{opacity:1}}.hit-cap{animation:capx 1.5s 1.45s cubic-bezier(.2,.6,.4,1)}@keyframes rollccw{from{transform:rotate(470deg)}}.hit-roll{animation:rollccw 1.5s 1.45s cubic-bezier(.2,.6,.4,1)}
+@keyframes drive{0%{transform:translateX(-620px)}24%,34%{transform:translateX(-360px)}54%,64%{transform:translateX(-180px)}100%{transform:none}}.use-car{animation:drive 4.6s ease-in-out}.use-1{animation-delay:1.15s}.use-2{animation-delay:2.5s}.use-3{animation-delay:4.3s}
+@keyframes slosh{0%,100%{transform:none}10%,42%,74%{transform:rotate(19deg)}26%,58%,90%{transform:rotate(-19deg)}}.slosh{transform-origin:0 -52px;animation:slosh 2.4s ease-in-out}
+@keyframes jerk{0%,100%{transform:none}8%,40%,72%{transform:translateX(-26px)}24%,56%,88%{transform:translateX(20px)}}.jerk{animation:jerk 2.4s ease-in-out}@keyframes splash{0%{opacity:0;transform:translateY(40px)}20%,70%{opacity:1}100%{opacity:0;transform:translateY(-26px)}}.splash{opacity:0;animation:splash .8s .3s 2}
+@keyframes out{0%{transform:none}100%{transform:translateX(-640px)}}.sick-out{transform:translateX(-640px);animation:out .8s 2.3s ease-in}@keyframes inn{from{transform:translateX(700px)}}.sick-in{animation:inn .8s ease-out}
+@keyframes fall{0%{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:1}55%{transform:translate(var(--x),186px) rotate(0);opacity:1}100%{transform:translate(var(--x),196px) scale(1,.1);opacity:0}}.list-fall{opacity:0;animation:fall 1.5s ease-in}
+@keyframes keep{0%{opacity:0;transform:translate(calc(var(--x)*.72 + 150px),calc(var(--d) * -1 - 130px))}8%{opacity:1}45%{transform:translate(var(--x),-90px)}100%{transform:translateX(var(--x))}}.list-keep{transform:translateX(var(--x));animation:keep 1.3s ease-in}
+.list-a{opacity:0;animation:gone .3s 2.3s}@keyframes show1{from{opacity:1}to{opacity:0}}.list-a{animation:show1 .25s 2.4s}.list-b{animation:fade .25s 2.6s}
+@keyframes tin{0%{transform:scaleX(0)}100%{transform:scaleX(1)}}@keyframes turn{0%{transform:scaleX(0);opacity:1}18%{transform:scaleX(1)}80%{transform:scaleX(1);opacity:1}100%{transform:scaleX(0);opacity:1}}.s1,.s2{opacity:0;transform:scaleX(0);animation:turn 1.5s ease-in-out}.s2{animation-delay:1.5s}.s3{animation:tin .4s 3s ease-out}
+@keyframes grow{from{transform:scaleY(0)}}.coins{animation:grow .8s ease-out}
+.year{opacity:0}.y2{opacity:1;animation:fade .2s 3.7s}@keyframes yr{0%,92%{opacity:1}100%{opacity:0}}.y0{animation:yr 2.5s}.y1{animation:yr1 1.25s 2.5s}@keyframes yr1{0%{opacity:0}8%,92%{opacity:1}100%{opacity:0}}.dark{animation:fade .5s steps(3)}
+@keyframes fuel{0%{transform:translate(92px,216px);opacity:1}35%{transform:translate(118px,266px)}65%{transform:translate(138px,288px)}100%{transform:translate(160px,256px);opacity:0}}.fuel{opacity:0;animation:fuel .7s ease-in-out 3}.gen{animation-delay:1.1s}.cell{animation:fade .2s steps(1)}
+@keyframes unroll{from{transform:scaleX(0)}}.road{transform-origin:436px 0;animation:unroll 1s 2.7s ease-out}@keyframes raise{from{transform:scaleY(0)}}.flag{animation:raise .5s 3.5s ease-out}
+@keyframes pinfall{from{transform:translateY(-360px);opacity:0}80%{transform:none;opacity:1}90%{transform:translateY(-7px)}}.pinfall{animation:pinfall .5s ease-in}.low{animation-delay:3.1s}
+.bub.q1,.bub.q2{opacity:0;animation:talk 1.7s .3s}.bub.q2{animation-delay:2.1s}.bub.q3{animation:pop .35s 4.9s ease-out}@keyframes talk{0%{transform:scale(0);opacity:1}14%,92%{transform:scale(1);opacity:1}100%{transform:scale(1);opacity:0}}
+@keyframes boss{from{transform:translateX(260px)}}.boss{animation:boss 1s 3.7s ease-out}.tick{animation-delay:5.4s}
+@keyframes page{from{transform:translateY(-380px) rotate(-9deg)}65%{transform:none}80%{transform:translateY(-8px) rotate(1deg)}}.page{animation:page .7s ease-in}
+@keyframes homein{from{transform:translateX(-620px)}}.home-car{animation:homein 1.3s ease-out}.cable{stroke-dasharray:1;animation:plug .8s 1.3s ease-in-out}@keyframes plug{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.replay{display:none}}
+.hood{animation-delay:1.5s}.warn{animation-delay:2.5s}.plug{animation-delay:1.9s}.ring{animation:fade .3s 2.1s}
+.storytop{background-image:linear-gradient(90deg,var(--c) 52%,transparent 64%),radial-gradient(circle,#00000024 2.6px,transparent 3px);background-size:100% 100%,30px 30px;border-bottom:16px solid #7a3d18;box-shadow:inset 0 -5px #b4642f}.story>.intro:empty{display:none}.story>.step:first-of-type{border-top:0}
+@media(max-width:620px){.storytop{background-image:none}}

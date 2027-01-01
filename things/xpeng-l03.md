@@ -22,7 +22,7 @@ The electric versions run on battery alone. The range-extender adds a 1.5-litre 
 
 ## Linked to
 
-- Versions: XPeng L03 Standard Range (https://stuffontheside.github.io/things/xpeng-l03-standard-range.md)
+- Versions: XPeng L03 Power X (https://stuffontheside.github.io/things/xpeng-l03-power-x.md); XPeng L03 Standard Range (https://stuffontheside.github.io/things/xpeng-l03-standard-range.md)
 - How it works: Electric cars (https://stuffontheside.github.io/things/electric-cars.md); Electric motors (https://stuffontheside.github.io/things/electric-motors.md)
 - Made by: XPeng (https://stuffontheside.github.io/things/xpeng.md)
 

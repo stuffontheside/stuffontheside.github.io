@@ -2405,6 +2405,102 @@
   },
   {
    "kind": "version",
+   "name": "XPeng L03 Power X",
+   "summary": "The L03 with a petrol engine that makes electricity.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "$41,900 plus on-road costs, as of January 2027",
+     "sources": [
+      "rcX"
+     ]
+    },
+    {
+     "label": "Battery",
+     "value": "37 kWh",
+     "sources": [
+      "csX2"
+     ]
+    },
+    {
+     "label": "Claimed range",
+     "value": "Up to 215 km on battery (WLTP)",
+     "sources": [
+      "ctX"
+     ]
+    },
+    {
+     "label": "Range with petrol",
+     "value": "More than 1,000 km, claimed",
+     "sources": [
+      "csX2",
+      "ctX"
+     ]
+    },
+    {
+     "label": "Power",
+     "value": "178 kW",
+     "sources": [
+      "ctX"
+     ]
+    },
+    {
+     "label": "Petrol engine",
+     "value": "1.5 litres. It only charges the battery",
+     "sources": [
+      "csX2",
+      "cgX"
+     ]
+    },
+    {
+     "label": "Fuel tank",
+     "value": "42 L",
+     "sources": [
+      "ctX"
+     ]
+    },
+    {
+     "label": "Fastest DC charging",
+     "value": "123 kW",
+     "sources": [
+      "csX2"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "rcX",
+     "title": "2027 XPeng L03 price and specs, RACV",
+     "url": "https://racv.com.au/royalauto/transport/electric-vehicles/2027-xpeng-l03-price-specs-release-date.html",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "csX2",
+     "title": "XPeng L03 launch, carsales",
+     "url": "https://www.carsales.com.au/editorial/details/xpeng-l03-launches-with-range-extender-option-153085/",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "ctX",
+     "title": "XPeng L03, The Canberra Times",
+     "url": "https://www.canberratimes.com.au/story/9356276/cheap-new-chinese-ev-and-hybrid-incoming/",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "cgX",
+     "title": "XPeng L03, CarsGuide",
+     "url": "https://www.carsguide.com.au/ev/xpeng-l03-103142",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "xpeng-l03-power-x",
+   "url": "https://stuffontheside.github.io/things/xpeng-l03-power-x"
+  },
+  {
+   "kind": "version",
    "name": "XPeng L03 Standard Range",
    "summary": "The cheapest fully electric L03.",
    "topic": "Cars",
@@ -3434,6 +3530,13 @@
      ]
     },
     {
+     "title": "Known for finishing in a second cask",
+     "body": "In the late 1970s, malt master David Stewart tried ageing whisky in one kind of cask and then another. The practice became known as finishing. Balvenie's first whisky made this way was The Balvenie Classic, in 1983. The second cask adds flavour and depth, and the time in it is kept short so it doesn't overwhelm the whisky.",
+     "sources": [
+      "wash"
+     ]
+    },
+    {
      "title": "The neighbours",
      "body": "William Grant built Balvenie next door to Glenfiddich, which his company also owns.",
      "sources": [
@@ -3525,6 +3628,12 @@
      "id": "tech",
      "title": "Scotch Whisky Technical File, UK Government (June 2019)",
      "url": "https://assets.publishing.service.gov.uk/media/5fd36667e90e07662ed92c85/Scotch_Whisky_Technical_File_-_June_2019.pdf",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "wash",
+     "title": "The ultimate guide to The Balvenie DoubleWood 12, The Whiskey Wash",
+     "url": "https://thewhiskeywash.com/whiskey-articles/the-ultimate-guide-to-the-balvenie-doublewood-12-year-old-whisky/",
      "checked": "2027-01-01"
     }
    ],
@@ -4416,6 +4525,21 @@
    "from": "western-mg",
    "rel": "sells",
    "to": "mg"
+  },
+  {
+   "from": "xpeng-l03-power-x",
+   "rel": "model",
+   "to": "xpeng-l03"
+  },
+  {
+   "from": "xpeng-l03-power-x",
+   "rel": "guides",
+   "to": "ev-range"
+  },
+  {
+   "from": "xpeng-l03-power-x",
+   "rel": "guides",
+   "to": "ev-charging"
   },
   {
    "from": "xpeng-l03-standard-range",

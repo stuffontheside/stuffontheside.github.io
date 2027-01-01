@@ -36,6 +36,7 @@ None yet.
 - [MG4 Urban Essence 54](https://stuffontheside.github.io/things/mg4-urban-54.md): The MG4 Urban with the bigger battery.
 - [MG4 Urban Essence 54 Special Edition](https://stuffontheside.github.io/things/mg4-urban-54-special-edition.md): The Essence 54 with a black roof and two-tone paint.
 - [MGS5 EV Essence 62](https://stuffontheside.github.io/things/mgs5-ev-essence-62.md): The MGS5 with the bigger battery.
+- [XPeng L03 Power X](https://stuffontheside.github.io/things/xpeng-l03-power-x.md): The L03 with a petrol engine that makes electricity.
 - [XPeng L03 Standard Range](https://stuffontheside.github.io/things/xpeng-l03-standard-range.md): The cheapest fully electric L03.
 - [BYD](https://stuffontheside.github.io/things/byd.md): The Chinese brand behind the Atto electric cars.
 - [Chery](https://stuffontheside.github.io/things/chery.md): The Chinese brand behind the E5 electric SUV.
