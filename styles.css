@@ -23,7 +23,7 @@ header nav{display:flex;gap:18px}header nav a{padding-block:10px}header nav a:ho
 .hero{background:var(--sun);color:var(--k);overflow:hidden;background-image:radial-gradient(circle,#0000002b 2.6px,transparent 3px);background-size:30px 30px}
 .hero .wrap{padding-top:clamp(28px,4.5vw,52px)}.hero h1{max-width:13ch;font-size:clamp(38px,6.4vw,68px)}
 .hero p{max-width:44ch;margin:14px 0 0;font-size:19px;background:var(--sun);width:fit-content}
-.hero svg{display:block;width:100%;height:clamp(230px,31vw,400px);margin-top:10px}
+.hero svg{display:block;width:max(100%,690px);height:clamp(230px,33.4vw,400px);margin:10px 0 0 min(0px,calc(50% - 345px));overflow:visible}
 .bench{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line)}
 .bench a{padding:22px 20px 20px 0;color:inherit;text-decoration:none;display:block}.bench a+a{border-left:1px solid var(--line);padding-left:20px}
 .bench b{display:block;font:700 19px/1.2 "Familjen Grotesk",sans-serif}.bench a:hover b{color:var(--link);text-decoration:underline}
