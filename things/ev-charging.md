@@ -30,7 +30,7 @@ The Green Vehicle Guide suggests charging to 80%, keeping at least 20% in the ba
 ## Linked to
 
 - See it in practice: BYD Atto 1 Premium (https://stuffontheside.github.io/things/byd-atto-1-premium.md); BYD Atto 2 Dynamic (https://stuffontheside.github.io/things/byd-atto-2-dynamic.md); BYD Atto 3 Evo Dynamic (https://stuffontheside.github.io/things/byd-atto-3-evo-dynamic.md); BYD Atto 3 Evo Premium (https://stuffontheside.github.io/things/byd-atto-3-evo-premium.md); Chery E5 Ultimate (2027) (https://stuffontheside.github.io/things/chery-e5-ultimate.md); Leapmotor B10 Design Long Range (https://stuffontheside.github.io/things/leapmotor-b10-design-lr.md); MG4 Urban Essence 43 (https://stuffontheside.github.io/things/mg4-urban-43.md); MG4 Urban Essence 54 Special Edition (https://stuffontheside.github.io/things/mg4-urban-54-special-edition.md); MG4 Urban Essence 54 (https://stuffontheside.github.io/things/mg4-urban-54.md); MGS5 EV Essence 62 (https://stuffontheside.github.io/things/mgs5-ev-essence-62.md); XPeng L03 Standard Range (https://stuffontheside.github.io/things/xpeng-l03-standard-range.md)
-- Related guides: Electric car range (https://stuffontheside.github.io/things/ev-range.md); Running appliances from the car (https://stuffontheside.github.io/things/power-from-the-car.md)
+- Read next: Electric cars (https://stuffontheside.github.io/things/electric-cars.md); Electric car range (https://stuffontheside.github.io/things/ev-range.md); Running appliances from the car (https://stuffontheside.github.io/things/power-from-the-car.md)
 
 ## Sources
 

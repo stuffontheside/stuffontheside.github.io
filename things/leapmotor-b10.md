@@ -17,6 +17,7 @@ A rear-wheel-drive electric SUV with two battery sizes.
 ## Linked to
 
 - Versions: Leapmotor B10 Design Long Range (https://stuffontheside.github.io/things/leapmotor-b10-design-lr.md)
+- How it works: Electric cars (https://stuffontheside.github.io/things/electric-cars.md); Electric motors (https://stuffontheside.github.io/things/electric-motors.md)
 - Made by: Leapmotor (https://stuffontheside.github.io/things/leapmotor.md)
 
 ## Sources

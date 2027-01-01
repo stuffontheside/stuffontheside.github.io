@@ -170,6 +170,199 @@
   },
   {
    "kind": "guide",
+   "name": "Electric cars",
+   "summary": "What makes a car electric, and the parts that replace the engine and fuel tank.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Powered by",
+     "value": "A battery and electric motor instead of a petrol or diesel engine",
+     "sources": [
+      "racvg"
+     ]
+    },
+    {
+     "label": "Main parts",
+     "value": "Battery, inverter and motor",
+     "sources": [
+      "csh"
+     ]
+    },
+    {
+     "label": "Tailpipe emissions",
+     "value": "None from a battery electric car",
+     "sources": [
+      "gvg"
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "title": "The four types",
+     "body": "Transport for NSW lists four types: battery electric, plug-in hybrid, hybrid and hydrogen fuel cell. A battery electric car has no engine. Hybrids and plug-in hybrids pair a petrol or diesel engine with an electric motor and battery.",
+     "sources": [
+      "nsw",
+      "nrt",
+      "racvg"
+     ]
+    },
+    {
+     "title": "It still has a 12-volt battery",
+     "body": "It powers the accessories and wakes the car up. A separate system heats and cools the main battery, motor and electronics.",
+     "sources": [
+      "csh"
+     ]
+    },
+    {
+     "title": "Emissions don't vanish",
+     "body": "Making the electricity, the car and its battery can still produce emissions. So can wear from tyres, brakes and the road.",
+     "sources": [
+      "gvg"
+     ]
+    }
+   ],
+   "images": [],
+   "sources": [
+    {
+     "id": "racvg",
+     "title": "Electric vehicles in Australia, RACV",
+     "url": "https://www.racv.com.au/royalauto/transport/electric-vehicles/electric-vehicles-australia-guide.html",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "csh",
+     "title": "How do electric cars work?, carsales",
+     "url": "https://www.carsales.com.au/editorial/details/how-do-electric-cars-work-129300",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "gvg",
+     "title": "Electric vehicles, Green Vehicle Guide, Australian Government",
+     "url": "https://greenvehicleguide.gov.au/pages/LowAndZeroEmissionVehicles/ElectricVehicleInformation",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "nsw",
+     "title": "What electric vehicle is right for me?, Transport for NSW",
+     "url": "https://www.transport.nsw.gov.au/projects/current-projects/electric-vehicles/what-electric-vehicle-right-for-me",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "nrt",
+     "title": "Types of electric vehicles, NRMA",
+     "url": "https://www.mynrma.com.au/open-road/advice-and-how-to/types-of-evs",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "electric-cars",
+   "url": "https://stuffontheside.github.io/things/electric-cars"
+  },
+  {
+   "kind": "guide",
+   "name": "Electric motors",
+   "summary": "How an electric car turns battery power into movement.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Fixed part",
+     "value": "Stator",
+     "sources": [
+      "vw2"
+     ]
+    },
+    {
+     "label": "Spinning part",
+     "value": "Rotor",
+     "sources": [
+      "vw2"
+     ]
+    },
+    {
+     "label": "Two families",
+     "value": "Synchronous and asynchronous (induction)",
+     "sources": [
+      "iev",
+      "cd"
+     ]
+    },
+    {
+     "label": "Gearbox",
+     "value": "Usually a single speed",
+     "sources": [
+      "vw2"
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "title": "From battery to wheels",
+     "body": "The battery supplies DC power. An inverter turns it into AC and feeds the stator, which creates a rotating magnetic field. The rotor follows that field and drives the wheels.",
+     "sources": [
+      "iev",
+      "vw1"
+     ]
+    },
+    {
+     "title": "Permanent-magnet motors",
+     "body": "Magnets in the rotor supply its magnetic field, and it spins at the same speed as the stator's field. It needs no power to make that field, which makes it far more efficient at low speed.",
+     "sources": [
+      "iev",
+      "cd"
+     ]
+    },
+    {
+     "title": "Induction motors",
+     "body": "Conductive bars replace the magnets. The rotor always turns at a slightly different speed from the stator's field.",
+     "sources": [
+      "iev"
+     ]
+    },
+    {
+     "title": "Slowing down makes power",
+     "body": "In regenerative braking the motor works as a generator and recharges the battery. Some of the energy that brakes would have lost as heat is recovered.",
+     "sources": [
+      "inl"
+     ]
+    }
+   ],
+   "images": [],
+   "sources": [
+    {
+     "id": "vw2",
+     "title": "Electric motors and their benefits, Volkswagen UK",
+     "url": "https://www.volkswagen.co.uk/en/electric-and-hybrid/benefits-and-costs/discover-electric/electric-motors-and-their-benefits.html",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "iev",
+     "title": "Types of EV motor explained, InsideEVs",
+     "url": "https://insideevs.com/news/815764/all-types-ev-motors-explained/",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "cd",
+     "title": "EV motors explained, Car and Driver",
+     "url": "https://www.aol.com/articles/ev-motors-more-complex-interesting-203000966.html",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "vw1",
+     "title": "How does an electric car motor work?, Volkswagen UK",
+     "url": "https://www.volkswagen.co.uk/en/electric-and-hybrid/benefits-and-costs/discover-electric/electric-motors-explained.html",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "inl",
+     "title": "EV power systems, Idaho National Laboratory",
+     "url": "https://avt.inl.gov/sites/default/files/pdf/fsev/power.pdf",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "electric-motors",
+   "url": "https://stuffontheside.github.io/things/electric-motors"
+  },
+  {
+   "kind": "guide",
    "name": "Running appliances from the car",
    "summary": "Vehicle-to-load (V2L) turns the car into a power point.",
    "topic": "Cars",
@@ -2722,6 +2915,16 @@
   },
   {
    "from": "byd-atto-1",
+   "rel": "guides",
+   "to": "electric-cars"
+  },
+  {
+   "from": "byd-atto-1",
+   "rel": "guides",
+   "to": "electric-motors"
+  },
+  {
+   "from": "byd-atto-1",
    "rel": "maker",
    "to": "byd"
   },
@@ -2744,6 +2947,16 @@
    "from": "byd-atto-2-dynamic",
    "rel": "guides",
    "to": "power-from-the-car"
+  },
+  {
+   "from": "byd-atto-2",
+   "rel": "guides",
+   "to": "electric-cars"
+  },
+  {
+   "from": "byd-atto-2",
+   "rel": "guides",
+   "to": "electric-motors"
   },
   {
    "from": "byd-atto-2",
@@ -2792,6 +3005,16 @@
   },
   {
    "from": "byd-atto-3-evo",
+   "rel": "guides",
+   "to": "electric-cars"
+  },
+  {
+   "from": "byd-atto-3-evo",
+   "rel": "guides",
+   "to": "electric-motors"
+  },
+  {
+   "from": "byd-atto-3-evo",
    "rel": "maker",
    "to": "byd"
   },
@@ -2812,6 +3035,16 @@
   },
   {
    "from": "chery-e5",
+   "rel": "guides",
+   "to": "electric-cars"
+  },
+  {
+   "from": "chery-e5",
+   "rel": "guides",
+   "to": "electric-motors"
+  },
+  {
+   "from": "chery-e5",
    "rel": "maker",
    "to": "chery"
   },
@@ -2824,6 +3057,31 @@
    "from": "dandenong-mg",
    "rel": "sells",
    "to": "mg"
+  },
+  {
+   "from": "electric-cars",
+   "rel": "guides",
+   "to": "electric-motors"
+  },
+  {
+   "from": "electric-cars",
+   "rel": "guides",
+   "to": "ev-range"
+  },
+  {
+   "from": "electric-cars",
+   "rel": "guides",
+   "to": "ev-charging"
+  },
+  {
+   "from": "electric-cars",
+   "rel": "guides",
+   "to": "power-from-the-car"
+  },
+  {
+   "from": "electric-motors",
+   "rel": "guides",
+   "to": "ev-range"
   },
   {
    "from": "essendon-mg",
@@ -2869,6 +3127,16 @@
    "from": "leapmotor-b10-design-lr",
    "rel": "guides",
    "to": "ev-charging"
+  },
+  {
+   "from": "leapmotor-b10",
+   "rel": "guides",
+   "to": "electric-cars"
+  },
+  {
+   "from": "leapmotor-b10",
+   "rel": "guides",
+   "to": "electric-motors"
   },
   {
    "from": "leapmotor-b10",
@@ -2942,6 +3210,16 @@
   },
   {
    "from": "mg4-urban",
+   "rel": "guides",
+   "to": "electric-cars"
+  },
+  {
+   "from": "mg4-urban",
+   "rel": "guides",
+   "to": "electric-motors"
+  },
+  {
+   "from": "mg4-urban",
    "rel": "maker",
    "to": "mg"
   },
@@ -2959,6 +3237,16 @@
    "from": "mgs5-ev-essence-62",
    "rel": "guides",
    "to": "ev-charging"
+  },
+  {
+   "from": "mgs5-ev",
+   "rel": "guides",
+   "to": "electric-cars"
+  },
+  {
+   "from": "mgs5-ev",
+   "rel": "guides",
+   "to": "electric-motors"
   },
   {
    "from": "mgs5-ev",
@@ -3019,6 +3307,16 @@
    "from": "xpeng-l03-standard-range",
    "rel": "guides",
    "to": "ev-charging"
+  },
+  {
+   "from": "xpeng-l03",
+   "rel": "guides",
+   "to": "electric-cars"
+  },
+  {
+   "from": "xpeng-l03",
+   "rel": "guides",
+   "to": "electric-motors"
   },
   {
    "from": "xpeng-l03",

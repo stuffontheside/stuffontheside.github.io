@@ -16,6 +16,7 @@ A small front-wheel-drive electric SUV.
 ## Linked to
 
 - Versions: BYD Atto 2 Dynamic (https://stuffontheside.github.io/things/byd-atto-2-dynamic.md)
+- How it works: Electric cars (https://stuffontheside.github.io/things/electric-cars.md); Electric motors (https://stuffontheside.github.io/things/electric-motors.md)
 - Made by: BYD (https://stuffontheside.github.io/things/byd.md)
 
 ## Sources

@@ -20,6 +20,7 @@ The Premium has a bigger battery, drives the rear wheels and uses an 800-volt sy
 ## Linked to
 
 - Versions: BYD Atto 3 Evo Dynamic (https://stuffontheside.github.io/things/byd-atto-3-evo-dynamic.md); BYD Atto 3 Evo Premium (https://stuffontheside.github.io/things/byd-atto-3-evo-premium.md)
+- How it works: Electric cars (https://stuffontheside.github.io/things/electric-cars.md); Electric motors (https://stuffontheside.github.io/things/electric-motors.md)
 - Made by: BYD (https://stuffontheside.github.io/things/byd.md)
 
 ## Sources

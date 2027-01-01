@@ -117,6 +117,7 @@ Advertised drive-away prices on dealer websites. Stock and prices change daily, 
 ## Linked to
 
 - Versions: MG4 Urban Essence 43 (https://stuffontheside.github.io/things/mg4-urban-43.md); MG4 Urban Essence 54 Special Edition (https://stuffontheside.github.io/things/mg4-urban-54-special-edition.md); MG4 Urban Essence 54 (https://stuffontheside.github.io/things/mg4-urban-54.md)
+- How it works: Electric cars (https://stuffontheside.github.io/things/electric-cars.md); Electric motors (https://stuffontheside.github.io/things/electric-motors.md)
 - Made by: MG (https://stuffontheside.github.io/things/mg.md)
 
 ## Sources

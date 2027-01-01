@@ -10,6 +10,8 @@ None yet.
 
 - [Charging an electric car](https://stuffontheside.github.io/things/ev-charging.md): AC and DC, how fast each one is, and which plug fits.
 - [Electric car range](https://stuffontheside.github.io/things/ev-range.md): What the official range figure means, and how close cars get to it on the road.
+- [Electric cars](https://stuffontheside.github.io/things/electric-cars.md): What makes a car electric, and the parts that replace the engine and fuel tank.
+- [Electric motors](https://stuffontheside.github.io/things/electric-motors.md): How an electric car turns battery power into movement.
 - [Running appliances from the car](https://stuffontheside.github.io/things/power-from-the-car.md): Vehicle-to-load (V2L) turns the car into a power point.
 - [BYD Atto 1](https://stuffontheside.github.io/things/byd-atto-1.md): A small electric car with four seats.
 - [BYD Atto 2](https://stuffontheside.github.io/things/byd-atto-2.md): A small front-wheel-drive electric SUV.

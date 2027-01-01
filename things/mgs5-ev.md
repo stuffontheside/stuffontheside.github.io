@@ -17,6 +17,7 @@ A small rear-wheel-drive electric SUV.
 ## Linked to
 
 - Versions: MGS5 EV Essence 62 (https://stuffontheside.github.io/things/mgs5-ev-essence-62.md)
+- How it works: Electric cars (https://stuffontheside.github.io/things/electric-cars.md); Electric motors (https://stuffontheside.github.io/things/electric-motors.md)
 - Made by: MG (https://stuffontheside.github.io/things/mg.md)
 
 ## Sources
