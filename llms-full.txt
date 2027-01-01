@@ -1,0 +1,10 @@
+# Stuff On The Side
+
+Cars, whisky, code, bricks and circuits. What I tried, what it cost and what I'd do again.
+
+## About
+
+This is a write-up of whatever's on the bench, in enough detail that you could make the same decision or build the same thing. Each post gives the short answer first, then the working.
+
+There are no ads, sponsors or affiliate links. People and AI tools are both welcome to read and quote it. Posts are drafted with help from AI, then checked by a person.
+
