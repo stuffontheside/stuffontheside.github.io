@@ -13,8 +13,10 @@ None yet.
 - [Electric cars](https://stuffontheside.github.io/things/electric-cars.md): What makes a car electric, and the parts that replace the engine and fuel tank.
 - [Electric motors](https://stuffontheside.github.io/things/electric-motors.md): How an electric car turns battery power into movement.
 - [How Scotch whisky is made](https://stuffontheside.github.io/things/how-scotch-is-made.md): From barley to bottle, in seven steps, with the rules every distillery has to follow.
+- [New car brands in Australia](https://stuffontheside.github.io/things/new-car-brands.md): How many there are, and why dealers are worried.
 - [Peated and unpeated whisky](https://stuffontheside.github.io/things/peated-and-unpeated.md): Why some whisky tastes of smoke and some does not. It comes down to how the barley is dried.
 - [Running appliances from the car](https://stuffontheside.github.io/things/power-from-the-car.md): Vehicle-to-load (V2L) turns the car into a power point.
+- [Using a car broker](https://stuffontheside.github.io/things/using-a-car-broker.md): Someone who finds the car and negotiates the price for you.
 - [When to buy a new car](https://stuffontheside.github.io/things/when-to-buy-a-car.md): The times of year Australian dealers are keenest to sell.
 - [BYD Atto 1](https://stuffontheside.github.io/things/byd-atto-1.md): A small electric car with four seats.
 - [BYD Atto 2](https://stuffontheside.github.io/things/byd-atto-2.md): A small front-wheel-drive electric SUV.

@@ -24,7 +24,7 @@ Popular cars are rarely discounted, and savings vary with the dealer and its sto
 
 ## Linked to
 
-- Read next: Electric cars (https://stuffontheside.github.io/things/electric-cars.md)
+- Read next: Electric cars (https://stuffontheside.github.io/things/electric-cars.md); Using a car broker (https://stuffontheside.github.io/things/using-a-car-broker.md)
 
 ## Sources
 

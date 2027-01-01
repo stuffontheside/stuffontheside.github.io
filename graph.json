@@ -512,6 +512,87 @@
   },
   {
    "kind": "guide",
+   "name": "New car brands in Australia",
+   "summary": "How many there are, and why dealers are worried.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Brands in 2021",
+     "value": "39",
+     "sources": [
+      "n1"
+     ]
+    },
+    {
+     "label": "Brands in 2026",
+     "value": "67",
+     "sources": [
+      "n1"
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "title": "Why it matters to a buyer",
+     "body": "Dealers warn that the rush of brands could mean faster depreciation, delays getting parts and some brands leaving. They also say it brings more choice and bigger discounts.",
+     "sources": [
+      "n2"
+     ]
+    },
+    {
+     "title": "What's happening to resale values",
+     "body": "Research reported in October 2026 found Chinese cars losing value as more of them reach the used market. The wider used market also fell, by an average of 6.5% over a year.",
+     "sources": [
+      "n3"
+     ]
+    },
+    {
+     "title": "How many some newcomers sell",
+     "body": "| Brand | Sales | Period |\n| --- | --- | --- |\n| GAC | 3,175 | First nine months of 2026 |\n| Leapmotor | 1,168 | First nine months of 2026 |\n| Forthing | 62 | November 2026 |\n| Lepas | None recorded yet | To November 2026 |",
+     "sources": [
+      "n4",
+      "n6"
+     ]
+    }
+   ],
+   "images": [],
+   "sources": [
+    {
+     "id": "n1",
+     "title": "Too many car brands, The Canberra Times",
+     "url": "https://www.canberratimes.com.au/story/9387331/too-many-car-brands-aus-at-crisis-point/",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "n2",
+     "title": "Car dealer group warns Australia has too many brands, RACQ",
+     "url": "https://www.racq.com.au/articles/car-updates/car-dealer-group-warns-australia-has-too-many-brands",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "n3",
+     "title": "Chinese cars flood used market as values fall, carsales",
+     "url": "https://www.carsales.com.au/editorial/details/chinese-cars-flood-used-market-as-values-fall-153341/",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "n4",
+     "title": "Newest entrants' rapid gains, GoAuto, October 2026",
+     "url": "https://www.goauto.com.au/news/market-insight/market-insight-2026/2026-10-19/100741.html",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "n6",
+     "title": "New car sales, November 2026, CarExpert",
+     "url": "https://www.carexpert.com.au/car-news/vfacts-november-2026-new-vehicle-sales-rise-on-the-back-of-chinese-cars-evs",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "new-car-brands",
+   "url": "https://stuffontheside.github.io/things/new-car-brands"
+  },
+  {
+   "kind": "guide",
    "name": "Peated and unpeated whisky",
    "summary": "Why some whisky tastes of smoke and some does not. It comes down to how the barley is dried.",
    "topic": "Whisky",
@@ -626,6 +707,67 @@
    ],
    "id": "power-from-the-car",
    "url": "https://stuffontheside.github.io/things/power-from-the-car"
+  },
+  {
+   "kind": "guide",
+   "name": "Using a car broker",
+   "summary": "Someone who finds the car and negotiates the price for you.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "What they do",
+     "value": "Contact dealers, find a price and negotiate",
+     "sources": [
+      "b2"
+     ]
+    },
+    {
+     "label": "Who pays them",
+     "value": "Usually the dealer, through a commission. Some also charge you",
+     "sources": [
+      "b2"
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "title": "It isn't really free",
+     "body": "The dealer often passes the broker's commission on in the price of the car.",
+     "sources": [
+      "b3"
+     ]
+    },
+    {
+     "title": "What to watch for",
+     "body": "A broker can have a conflict of interest if someone else is paying the commission. carsales makes this point about used cars.",
+     "sources": [
+      "b4"
+     ]
+    }
+   ],
+   "images": [],
+   "sources": [
+    {
+     "id": "b2",
+     "title": "What is a car broker?, Finder",
+     "url": "https://finder.com.au/car-loans/car-brokers",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "b3",
+     "title": "Car brokers, Savings.com.au",
+     "url": "https://Savings.com.au/car-broker",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "b4",
+     "title": "Should I use a broker to buy a used car?, carsales",
+     "url": "https://www.carsales.com.au/editorial/details/should-i-use-a-broker-to-buy-a-used-car-138825",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "using-a-car-broker",
+   "url": "https://stuffontheside.github.io/things/using-a-car-broker"
   },
   {
    "kind": "guide",
@@ -2493,6 +2635,20 @@
      ]
     },
     {
+     "label": "First deliveries here",
+     "value": "December 2024",
+     "sources": [
+      "n5"
+     ]
+    },
+    {
+     "label": "Sold here",
+     "value": "1,168 in the first nine months of 2026",
+     "sources": [
+      "n4"
+     ]
+    },
+    {
      "label": "Warranty",
      "value": "6 years or 150,000 km",
      "sources": [
@@ -2514,6 +2670,18 @@
      "id": "wcL",
      "title": "Leapmotor B10 due in November, WhichCar",
      "url": "https://www.whichcar.com.au/news/leapmotor-b10-australias-new-cheapest-electric-suv-due-in-november",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "n5",
+     "title": "Biggest winners and losers of 2026 so far, CarExpert",
+     "url": "https://www.carexpert.com.au/car-news/the-biggest-winners-and-losers-on-the-australian-new-vehicle-sales-charts-so-far-in-2026",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "n4",
+     "title": "Newest entrants' rapid gains, GoAuto, October 2026",
+     "url": "https://www.goauto.com.au/news/market-insight/market-insight-2026/2026-10-19/100741.html",
      "checked": "2027-01-01"
     },
     {
@@ -3995,6 +4163,16 @@
    "to": "when-to-buy-a-car"
   },
   {
+   "from": "electric-cars",
+   "rel": "guides",
+   "to": "using-a-car-broker"
+  },
+  {
+   "from": "electric-cars",
+   "rel": "guides",
+   "to": "new-car-brands"
+  },
+  {
    "from": "electric-motors",
    "rel": "guides",
    "to": "ev-range"
@@ -4185,6 +4363,11 @@
    "to": "mg"
   },
   {
+   "from": "new-car-brands",
+   "rel": "guides",
+   "to": "using-a-car-broker"
+  },
+  {
    "from": "northern-mg",
    "rel": "sells",
    "to": "mg"
@@ -4213,6 +4396,11 @@
    "from": "south-morang-mg",
    "rel": "sells",
    "to": "mg"
+  },
+  {
+   "from": "using-a-car-broker",
+   "rel": "guides",
+   "to": "when-to-buy-a-car"
   },
   {
    "from": "waverley-mg",
