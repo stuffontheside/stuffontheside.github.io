@@ -1,0 +1,3683 @@
+{
+ "name": "Stuff On The Side",
+ "url": "https://stuffontheside.github.io",
+ "things": [
+  {
+   "kind": "guide",
+   "name": "Charging an electric car",
+   "summary": "AC and DC, how fast each one is, and which plug fits.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Ordinary power point",
+     "value": "1.8 to 2.4 kW, about 10 to 12 km of range an hour",
+     "sources": [
+      "racvc"
+     ]
+    },
+    {
+     "label": "Home wall charger, single-phase",
+     "value": "7 kW, about 35 to 40 km an hour",
+     "sources": [
+      "racvc"
+     ]
+    },
+    {
+     "label": "AC charger, three-phase",
+     "value": "Up to 22 kW, about 50 to 130 km an hour",
+     "sources": [
+      "racvc"
+     ]
+    },
+    {
+     "label": "Public DC fast charger",
+     "value": "50 to 350 kW",
+     "sources": [
+      "racvc"
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "title": "AC is slower, DC is faster",
+     "body": "A battery stores DC power. With AC, the charger inside the car does the converting, and that limits the speed. A DC charger converts the power before it reaches the car and feeds the battery directly.",
+     "sources": [
+      "racvc",
+      "jet"
+     ]
+    },
+    {
+     "title": "The two plugs to know",
+     "body": "Type 2 is the standard AC plug on new electric cars here. CCS2 adds two DC pins below it, and is the main fast-charging plug. CHAdeMO is a DC plug found on some older cars, such as certain Nissan Leafs.",
+     "sources": [
+      "racvc"
+     ]
+    },
+    {
+     "title": "Looking after the battery",
+     "body": "The Green Vehicle Guide suggests charging to 80%, keeping at least 20% in the battery, and using fast chargers only when you need them.",
+     "sources": [
+      "gvg"
+     ]
+    }
+   ],
+   "images": [],
+   "sources": [
+    {
+     "id": "racvc",
+     "title": "EV charging plug types, RACV",
+     "url": "https://www.racv.com.au/royalauto/transport/electric-vehicles/electric-car-charging-plug-types",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "jet",
+     "title": "The electric vehicle glossary, JET Charge",
+     "url": "https://jetcharge.com.au/?p=22168",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "gvg",
+     "title": "Electric vehicles, Green Vehicle Guide, Australian Government",
+     "url": "https://greenvehicleguide.gov.au/pages/LowAndZeroEmissionVehicles/ElectricVehicleInformation",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "ev-charging",
+   "url": "https://stuffontheside.github.io/things/ev-charging"
+  },
+  {
+   "kind": "guide",
+   "name": "Electric car range",
+   "summary": "What the official range figure means, and how close cars get to it on the road.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Test used for most claims",
+     "value": "WLTP, a laboratory test",
+     "sources": [
+      "sq"
+     ]
+    },
+    {
+     "label": "Older, more lenient test",
+     "value": "NEDC",
+     "sources": [
+      "racvr"
+     ]
+    },
+    {
+     "label": "Gap found in the latest road tests",
+     "value": "7% to 20% less than claimed",
+     "sources": [
+      "racvr"
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "title": "The claim comes from a lab",
+     "body": "Official range figures come from tests in controlled conditions, so what you get on the road can differ. Two tests appear in Australia: WLTP and the older NEDC. NEDC is the more lenient. One claim of 410 km on NEDC equals about 345 km on WLTP, so check which test a figure used before comparing two cars.",
+     "sources": [
+      "gvg",
+      "racvr"
+     ]
+    },
+    {
+     "title": "What the road tests found",
+     "body": "The Australian Automobile Association drives cars on a 93 km route around Geelong. None of the 20 electric cars it has assessed matched its lab range. In the latest round the shortfall ran from 7% to 20%.\n\n| Car | Claimed | On the road |\n| --- | --- | --- |\n| Tesla Model Y Long Range AWD | 600 km | 559 km |\n| Kia EV5 Earth Long Range AWD | 500 km | 446 km |\n| Kia EV9 Air RWD | 443 km | 395 km |\n| BYD Dolphin Premium | 490 km (NEDC) | 398 km |\n| BYD Atto 3 Essential | 410 km (NEDC) | 328 km |",
+     "sources": [
+      "racvr"
+     ]
+    },
+    {
+     "title": "What changes your range",
+     "body": "Weight in the car, heating or air conditioning, and how hard you accelerate and brake all affect range. Regenerative braking puts some energy back when you slow down. Drivers often beat the WLTP figure in the city and fall short of it on the highway.",
+     "sources": [
+      "gvg",
+      "td"
+     ]
+    }
+   ],
+   "images": [],
+   "sources": [
+    {
+     "id": "sq",
+     "title": "The real-world range of electric vehicles, SolarQuotes",
+     "url": "https://www.solarquotes.com.au/blog/ev-real-world-range-mb3344/",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "racvr",
+     "title": "Claimed and real-world range, RACV",
+     "url": "https://www.racv.com.au/royalauto/transport/electric-vehicles/energy-consumption-and-driving-range-testing-australia.html",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "gvg",
+     "title": "Electric vehicles, Green Vehicle Guide, Australian Government",
+     "url": "https://greenvehicleguide.gov.au/pages/LowAndZeroEmissionVehicles/ElectricVehicleInformation",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "td",
+     "title": "EV range ratings, The Driven",
+     "url": "https://thedriven.io/2025/12/10/ev-range-ratings-how-do-they-work-and-what-do-they-mean/",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "ev-range",
+   "url": "https://stuffontheside.github.io/things/ev-range"
+  },
+  {
+   "kind": "guide",
+   "name": "Running appliances from the car",
+   "summary": "Vehicle-to-load (V2L) turns the car into a power point.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Vehicle-to-load (V2L)",
+     "value": "Runs appliances from the car",
+     "sources": [
+      "racvv"
+     ]
+    },
+    {
+     "label": "Vehicle-to-home (V2H)",
+     "value": "Runs a house. Needs a special charger",
+     "sources": [
+      "nrp"
+     ]
+    },
+    {
+     "label": "Vehicle-to-grid (V2G)",
+     "value": "Feeds the grid. Needs a special charger",
+     "sources": [
+      "nrp"
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "title": "How you plug in",
+     "body": "With V2L you can run things such as camping gear, tools and small household appliances. The power comes from a three-pin socket in the car, or from an adaptor in its AC charging port.",
+     "sources": [
+      "racvv"
+     ]
+    }
+   ],
+   "images": [],
+   "sources": [
+    {
+     "id": "racvv",
+     "title": "Bidirectional charging explained, RACV",
+     "url": "https://www.racv.com.au/royalauto/transport/electric-vehicles/bidirectional-charging-explained.html",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "nrp",
+     "title": "Every EV plug type explained, NRMA",
+     "url": "https://mynrma.com.au/electric-vehicles/charging/ev-plug-types",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "power-from-the-car",
+   "url": "https://stuffontheside.github.io/things/power-from-the-car"
+  },
+  {
+   "kind": "car",
+   "name": "BYD Atto 1",
+   "summary": "A small electric car with four seats.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Seats",
+     "value": "Four",
+     "sources": [
+      "za1"
+     ]
+    },
+    {
+     "label": "Driven wheels",
+     "value": "Front",
+     "sources": [
+      "za1"
+     ]
+    },
+    {
+     "label": "Battery type",
+     "value": "Lithium iron phosphate (LFP)",
+     "sources": [
+      "za1"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [
+    {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/BYD_Atto_1_at_Universitas_Widyatama_Bandung.jpg?width=960",
+     "width": 960,
+     "height": 720,
+     "caption": "BYD Atto 1, photographed in Indonesia",
+     "credit": "MRWikiTankenTai",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:BYD_Atto_1_at_Universitas_Widyatama_Bandung.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "id": "za1",
+     "title": "BYD Atto 1, Zecar",
+     "url": "https://zecar.com/electric-vehicles/byd/atto-1",
+     "checked": "2026-12-31"
+    }
+   ],
+   "id": "byd-atto-1",
+   "url": "https://stuffontheside.github.io/things/byd-atto-1"
+  },
+  {
+   "kind": "car",
+   "name": "BYD Atto 2",
+   "summary": "A small front-wheel-drive electric SUV.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Driven wheels",
+     "value": "Front",
+     "sources": [
+      "za2c"
+     ]
+    },
+    {
+     "label": "Battery type",
+     "value": "Lithium iron phosphate (LFP)",
+     "sources": [
+      "za2"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [
+    {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/BYD_Atto_2_DSC_8763.jpg?width=960",
+     "width": 960,
+     "height": 642,
+     "caption": "BYD Atto 2, photographed in Germany",
+     "credit": "Alexander Migl",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:BYD_Atto_2_DSC_8763.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "id": "za2c",
+     "title": "BYD Atto 2 Dynamic price and specs, Zecar",
+     "url": "https://zecar.com/compare/electric-vehicles/byd/atto-2/dynamic",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "za2",
+     "title": "BYD Atto 2 Dynamic, Zecar",
+     "url": "https://zecar.com/electric-vehicles/byd/atto-2/dynamic",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "byd-atto-2",
+   "url": "https://stuffontheside.github.io/things/byd-atto-2"
+  },
+  {
+   "kind": "car",
+   "name": "BYD Atto 3 Evo",
+   "summary": "The updated Atto 3, with a front-drive and a rear-drive version.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Battery type",
+     "value": "Lithium iron phosphate (LFP)",
+     "sources": [
+      "ce3"
+     ]
+    },
+    {
+     "label": "On sale here",
+     "value": "2026",
+     "sources": [
+      "racvb"
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "title": "The two versions are very different",
+     "body": "The Premium has a bigger battery, drives the rear wheels and uses an 800-volt system. The Dynamic drives the front wheels and uses 400 volts.",
+     "sources": [
+      "rc3",
+      "racvb"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/BYD_Atto_3_Evo_IMG_7851.jpg?width=960",
+     "width": 960,
+     "height": 639,
+     "caption": "BYD Atto 3 Evo, photographed in Germany",
+     "credit": "Alexander Migl",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:BYD_Atto_3_Evo_IMG_7851.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "id": "ce3",
+     "title": "2026 BYD Atto 3 Evo price and specs, CarExpert",
+     "url": "https://www.carexpert.com.au/car-news/2026-byd-atto-3-evo-price-and-specs",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "racvb",
+     "title": "2026 BYD Atto 3 Evo price and release, RACV",
+     "url": "https://www.racv.com.au/royalauto/transport/electric-vehicles/2026-byd-atto-3-evo-price-specs-release-date.html",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "rc3",
+     "title": "BYD Atto 3 Evo Premium review, RACV",
+     "url": "https://www.racv.com.au/royalauto/car-reviews/byd/2026-byd-atto-3-evo-premium-review.html",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "byd-atto-3-evo",
+   "url": "https://stuffontheside.github.io/things/byd-atto-3-evo"
+  },
+  {
+   "kind": "car",
+   "name": "Chery E5",
+   "summary": "A small electric SUV sold in one well-equipped version.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Body",
+     "value": "SUV, five doors",
+     "sources": [
+      "ceE"
+     ]
+    },
+    {
+     "label": "Driven wheels",
+     "value": "Front",
+     "sources": [
+      "ceE"
+     ]
+    },
+    {
+     "label": "Ground clearance",
+     "value": "190 mm",
+     "sources": [
+      "ceE"
+     ]
+    },
+    {
+     "label": "Towing",
+     "value": "750 kg",
+     "sources": [
+      "ceE"
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "title": "What changed for 2027",
+     "body": "The touchscreen grew to 15.6 inches and the front seats gained ventilation, with massage for the driver. The motor and range stayed the same.",
+     "sources": [
+      "beep"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/2025_Chery_Omoda_E5_front.jpg?width=960",
+     "width": 960,
+     "height": 553,
+     "caption": "The earlier 2025 model, in Melbourne",
+     "credit": "LuvsMG481",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:2025_Chery_Omoda_E5_front.jpg"
+    },
+    {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/2025_Chery_Omoda_E5_rear.jpg?width=960",
+     "width": 960,
+     "height": 519,
+     "caption": "The earlier 2025 model from behind",
+     "credit": "LuvsMG481",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:2025_Chery_Omoda_E5_rear.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "id": "ceE",
+     "title": "Chery E5 Ultimate (2027), CarExpert",
+     "url": "https://www.carexpert.com.au/chery/e5/2027-ultimate-suv-fwd-electric-jsggos8g20261214",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "beep",
+     "title": "2027 Chery E5 update, The Beep",
+     "url": "https://thebeep.com.au/car-news/2027-chery-e5-update-price-features/",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "chery-e5",
+   "url": "https://stuffontheside.github.io/things/chery-e5"
+  },
+  {
+   "kind": "car",
+   "name": "Leapmotor B10",
+   "summary": "A rear-wheel-drive electric SUV with two battery sizes.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Driven wheels",
+     "value": "Rear",
+     "sources": [
+      "cgL2"
+     ]
+    },
+    {
+     "label": "Battery type",
+     "value": "Lithium iron phosphate (LFP)",
+     "sources": [
+      "cgL"
+     ]
+    },
+    {
+     "label": "Top speed",
+     "value": "170 km/h",
+     "sources": [
+      "cgB"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [
+    {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/2025_Leapmotor_B10_Design.jpg?width=960",
+     "width": 960,
+     "height": 540,
+     "caption": "Leapmotor B10 Design, photographed in Thailand",
+     "credit": "Chanokchon",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:2025_Leapmotor_B10_Design.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "id": "cgL2",
+     "title": "2026 Leapmotor B10 price, CarsGuide",
+     "url": "https://www.carsguide.com.au/car-news/budget-friendly-new-ev-lands-in-oz-99729",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "cgL",
+     "title": "Leapmotor B10 Design LR, CarsGuide",
+     "url": "https://carsguide.com.au/ev/leapmotor-b10-design-lr-100862",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "cgB",
+     "title": "Leapmotor B10 range and specs, CarsGuide",
+     "url": "https://www.carsguide.com.au/leapmotor/b10/range",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "leapmotor-b10",
+   "url": "https://stuffontheside.github.io/things/leapmotor-b10"
+  },
+  {
+   "kind": "car",
+   "name": "MG4 EV Urban",
+   "summary": "A small front-wheel-drive electric hatch with two battery sizes.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Body",
+     "value": "Hatch, five doors",
+     "sources": [
+      "cs54"
+     ]
+    },
+    {
+     "label": "Length",
+     "value": "4,395 mm",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "Width",
+     "value": "1,842 mm without mirrors",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "Height",
+     "value": "1,549 mm",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "Driven wheels",
+     "value": "Front",
+     "sources": [
+      "cs54"
+     ]
+    },
+    {
+     "label": "Towing",
+     "value": "500 kg",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "Safety rating",
+     "value": "5 stars, ANCAP 2025",
+     "sources": [
+      "csrev"
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "title": "What every version has",
+     "body": "A 12.8-inch touchscreen, wireless Apple CarPlay and Android Auto, heated front seats and steering wheel, an electric driver's seat, a 360-degree camera, rear parking sensors, seven airbags and a wireless phone charger. It also has a Bluetooth phone key.",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "title": "Spare wheel",
+     "body": "There isn't one. MG supplies a tyre repair kit.",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "title": "Energy use",
+     "body": "It's rated at 16.5 kWh per 100 km with the 43 kWh battery and 16.1 kWh with the 54.",
+     "sources": [
+      "broch"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/MG4_Urban,_2026_(front).jpg?width=960",
+     "width": 960,
+     "height": 720,
+     "caption": "MG4 Urban, front",
+     "credit": "Ssu",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:MG4_Urban,_2026_(front).jpg"
+    },
+    {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/MG4_Urban,_2026_(side).jpg?width=960",
+     "width": 960,
+     "height": 720,
+     "caption": "From the side",
+     "credit": "Ssu",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:MG4_Urban,_2026_(side).jpg"
+    },
+    {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/MG4_Urban,_2026_(interior).jpg?width=960",
+     "width": 960,
+     "height": 720,
+     "caption": "Inside",
+     "credit": "Ssu",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:MG4_Urban,_2026_(interior).jpg"
+    },
+    {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/MG4_Urban,_2026_(trunk).jpg?width=960",
+     "width": 960,
+     "height": 720,
+     "caption": "The boot",
+     "credit": "Ssu",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:MG4_Urban,_2026_(trunk).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "id": "cs54",
+     "title": "MG4 EV Urban Essence 54, carsales",
+     "url": "https://www.carsales.com.au/research/mg/mg4-ev-urban/2026/essence-54/",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "broch",
+     "title": "MG4 EV Urban brochure, MG Motor Australia",
+     "url": "https://mgmotor.com.au/brochures/MG4_EV_URBAN_2026_v9.pdf",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "csrev",
+     "title": "MG4 EV Urban Essence 54 review, carsales",
+     "url": "https://www.carsales.com.au/editorial/details/mg4-ev-urban-essence-54-2026-review-152989/",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "mg4-urban",
+   "url": "https://stuffontheside.github.io/things/mg4-urban"
+  },
+  {
+   "kind": "car",
+   "name": "MGS5 EV",
+   "summary": "A small rear-wheel-drive electric SUV.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Body",
+     "value": "SUV, five seats",
+     "sources": [
+      "css5"
+     ]
+    },
+    {
+     "label": "Driven wheels",
+     "value": "Rear",
+     "sources": [
+      "css5"
+     ]
+    },
+    {
+     "label": "Towing",
+     "value": "750 kg",
+     "sources": [
+      "zs5"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [
+    {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/MGS5_EV_DSC_2698.jpg?width=960",
+     "width": 960,
+     "height": 559,
+     "caption": "MGS5 EV",
+     "credit": "Alexander Migl",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:MGS5_EV_DSC_2698.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "id": "css5",
+     "title": "2026 MGS5 EV Essence 62, carsales",
+     "url": "https://www.carsales.com.au/cars/details/2026-mg-mgs5-ev-essence-62-auto-my26/OAG-AD-26030295/",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "zs5",
+     "title": "MGS5 Essence 62, Zecar",
+     "url": "https://zecar.com/compare/electric-vehicles/mg/mgs5/essence-62",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "mgs5-ev",
+   "url": "https://stuffontheside.github.io/things/mgs5-ev"
+  },
+  {
+   "kind": "car",
+   "name": "XPeng L03",
+   "summary": "A medium SUV sold as an electric car or a range-extender.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "4,650 mm",
+     "sources": [
+      "csXr"
+     ]
+    },
+    {
+     "label": "Width",
+     "value": "1,920 mm",
+     "sources": [
+      "csXr"
+     ]
+    },
+    {
+     "label": "Height",
+     "value": "1,600 mm",
+     "sources": [
+      "csXr"
+     ]
+    },
+    {
+     "label": "Battery type",
+     "value": "Lithium iron phosphate (LFP)",
+     "sources": [
+      "ctX"
+     ]
+    },
+    {
+     "label": "Towing",
+     "value": "Up to 1,500 kg",
+     "sources": [
+      "csX2"
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "title": "Two ways to power it",
+     "body": "The electric versions run on battery alone. The range-extender adds a 1.5-litre petrol engine that works as a generator and never drives the wheels.",
+     "sources": [
+      "cgX"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/XPeng_L03_EV_Standard_Range_Rock_Gray_01.jpg?width=960",
+     "width": 960,
+     "height": 672,
+     "caption": "XPeng L03 Standard Range, photographed in the Philippines",
+     "credit": "Ethan Llamas",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:XPeng_L03_EV_Standard_Range_Rock_Gray_01.jpg"
+    },
+    {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/XPeng_L03_EV_Standard_Range_Rock_Gray_02.jpg?width=960",
+     "width": 960,
+     "height": 640,
+     "caption": "From another angle",
+     "credit": "Ethan Llamas",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:XPeng_L03_EV_Standard_Range_Rock_Gray_02.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "id": "csXr",
+     "title": "XPeng L03 2027, carsales",
+     "url": "https://www.carsales.com.au/research/xpeng/l03/",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "ctX",
+     "title": "XPeng L03, The Canberra Times",
+     "url": "https://www.canberratimes.com.au/story/9356276/cheap-new-chinese-ev-and-hybrid-incoming/",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "csX2",
+     "title": "XPeng L03 launch, carsales",
+     "url": "https://www.carsales.com.au/editorial/details/xpeng-l03-launches-with-range-extender-option-153085/",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "cgX",
+     "title": "XPeng L03, CarsGuide",
+     "url": "https://www.carsguide.com.au/ev/xpeng-l03-103142",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "xpeng-l03",
+   "url": "https://stuffontheside.github.io/things/xpeng-l03"
+  },
+  {
+   "kind": "version",
+   "name": "BYD Atto 1 Premium",
+   "summary": "The Atto 1 with the bigger battery.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "$27,990 plus on-road costs, as of December 2026",
+     "sources": [
+      "za1"
+     ]
+    },
+    {
+     "label": "Battery",
+     "value": "47.5 kWh",
+     "sources": [
+      "za1"
+     ]
+    },
+    {
+     "label": "Claimed range",
+     "value": "310 km (WLTP)",
+     "sources": [
+      "za1"
+     ]
+    },
+    {
+     "label": "Power",
+     "value": "115 kW",
+     "sources": [
+      "za1"
+     ]
+    },
+    {
+     "label": "0 to 100 km/h",
+     "value": "9.1 seconds",
+     "sources": [
+      "za1"
+     ]
+    },
+    {
+     "label": "Fastest DC charging",
+     "value": "85 kW",
+     "sources": [
+      "za1"
+     ]
+    },
+    {
+     "label": "AC charging",
+     "value": "11 kW",
+     "sources": [
+      "za1"
+     ]
+    },
+    {
+     "label": "Boot",
+     "value": "308 L",
+     "sources": [
+      "za1"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "za1",
+     "title": "BYD Atto 1, Zecar",
+     "url": "https://zecar.com/electric-vehicles/byd/atto-1",
+     "checked": "2026-12-31"
+    }
+   ],
+   "id": "byd-atto-1-premium",
+   "url": "https://stuffontheside.github.io/things/byd-atto-1-premium"
+  },
+  {
+   "kind": "version",
+   "name": "BYD Atto 2 Dynamic",
+   "summary": "The cheaper of the two electric Atto 2 versions.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "$31,990 plus on-road costs, as of January 2027",
+     "sources": [
+      "za2"
+     ]
+    },
+    {
+     "label": "Battery",
+     "value": "51.1 kWh",
+     "sources": [
+      "za2"
+     ]
+    },
+    {
+     "label": "Claimed range",
+     "value": "345 km (WLTP)",
+     "sources": [
+      "za2"
+     ]
+    },
+    {
+     "label": "Power",
+     "value": "130 kW",
+     "sources": [
+      "ca2"
+     ]
+    },
+    {
+     "label": "0 to 100 km/h",
+     "value": "7.9 seconds",
+     "sources": [
+      "za2"
+     ]
+    },
+    {
+     "label": "Fastest DC charging",
+     "value": "82 kW",
+     "sources": [
+      "za2"
+     ]
+    },
+    {
+     "label": "Fast charge, 10 to 80%",
+     "value": "39 minutes",
+     "sources": [
+      "goa2"
+     ]
+    },
+    {
+     "label": "AC charging",
+     "value": "7 kW",
+     "sources": [
+      "za2"
+     ]
+    },
+    {
+     "label": "Boot",
+     "value": "380 L",
+     "sources": [
+      "goa2"
+     ]
+    },
+    {
+     "label": "Runs appliances (V2L)",
+     "value": "Yes",
+     "sources": [
+      "nra2"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "za2",
+     "title": "BYD Atto 2 Dynamic, Zecar",
+     "url": "https://zecar.com/electric-vehicles/byd/atto-2/dynamic",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "ca2",
+     "title": "2026 BYD Atto 2 price and specs, CarExpert",
+     "url": "https://www.carexpert.com.au/car-news/2026-byd-atto-2-price-and-specs-australias-cheapest-electric-suv-detailed",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "goa2",
+     "title": "2026 BYD Atto 2 review, GoAuto",
+     "url": "https://goauto.com.au/car-reviews/byd/atto-2/2026-byd-atto-2-review/2025-11-20/97969.html",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "nra2",
+     "title": "2026 BYD Atto 2 review, NRMA",
+     "url": "https://www.mynrma.com.au/open-road/car-reviews/byd/2026-byd-atto-2-local-review",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "byd-atto-2-dynamic",
+   "url": "https://stuffontheside.github.io/things/byd-atto-2-dynamic"
+  },
+  {
+   "kind": "version",
+   "name": "BYD Atto 3 Evo Dynamic",
+   "summary": "The front-wheel-drive Atto 3 Evo.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "$41,990 plus on-road costs, as of January 2027",
+     "sources": [
+      "wc3"
+     ]
+    },
+    {
+     "label": "Battery",
+     "value": "60.5 kWh",
+     "sources": [
+      "ce3"
+     ]
+    },
+    {
+     "label": "Claimed range",
+     "value": "420 km (WLTP)",
+     "sources": [
+      "rc3"
+     ]
+    },
+    {
+     "label": "Power",
+     "value": "150 kW",
+     "sources": [
+      "ce3"
+     ]
+    },
+    {
+     "label": "0 to 100 km/h",
+     "value": "7.3 seconds",
+     "sources": [
+      "cg3"
+     ]
+    },
+    {
+     "label": "Fastest DC charging",
+     "value": "110 kW",
+     "sources": [
+      "rc3"
+     ]
+    },
+    {
+     "label": "AC charging",
+     "value": "7 kW",
+     "sources": [
+      "rc3"
+     ]
+    },
+    {
+     "label": "Boot",
+     "value": "434 L, or 1,340 L with the seats folded",
+     "sources": [
+      "ce3"
+     ]
+    },
+    {
+     "label": "Runs appliances (V2L)",
+     "value": "Yes, 3.3 kW",
+     "sources": [
+      "wc3"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "wc3",
+     "title": "BYD Atto 3 Evo pricing, WhichCar",
+     "url": "https://www.whichcar.com.au/news/byd-atto-3-evo-pricing-revealed-compact-suv",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "ce3",
+     "title": "2026 BYD Atto 3 Evo price and specs, CarExpert",
+     "url": "https://www.carexpert.com.au/car-news/2026-byd-atto-3-evo-price-and-specs",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "rc3",
+     "title": "BYD Atto 3 Evo Premium review, RACV",
+     "url": "https://www.racv.com.au/royalauto/car-reviews/byd/2026-byd-atto-3-evo-premium-review.html",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "cg3",
+     "title": "BYD Atto 3 Evo, CarsGuide",
+     "url": "https://www.carsguide.com.au/ev/byd-atto-3-evo-102790",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "byd-atto-3-evo-dynamic",
+   "url": "https://stuffontheside.github.io/things/byd-atto-3-evo-dynamic"
+  },
+  {
+   "kind": "version",
+   "name": "BYD Atto 3 Evo Premium",
+   "summary": "The rear-wheel-drive Atto 3 Evo, with the bigger battery.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "$46,990 plus on-road costs, as of January 2027",
+     "sources": [
+      "wc3"
+     ]
+    },
+    {
+     "label": "Battery",
+     "value": "74.9 kWh",
+     "sources": [
+      "ce3"
+     ]
+    },
+    {
+     "label": "Claimed range",
+     "value": "510 km (WLTP)",
+     "sources": [
+      "rc3"
+     ]
+    },
+    {
+     "label": "Power",
+     "value": "230 kW",
+     "sources": [
+      "ce3"
+     ]
+    },
+    {
+     "label": "0 to 100 km/h",
+     "value": "5.5 seconds",
+     "sources": [
+      "cg3p"
+     ]
+    },
+    {
+     "label": "Fastest DC charging",
+     "value": "220 kW",
+     "sources": [
+      "rc3"
+     ]
+    },
+    {
+     "label": "AC charging",
+     "value": "11 kW",
+     "sources": [
+      "rc3"
+     ]
+    },
+    {
+     "label": "Boot",
+     "value": "490 L, or 1,360 L with the seats folded",
+     "sources": [
+      "ce3"
+     ]
+    },
+    {
+     "label": "Front boot",
+     "value": "101 L",
+     "sources": [
+      "ce3"
+     ]
+    },
+    {
+     "label": "Runs appliances (V2L)",
+     "value": "Yes, 3.3 kW",
+     "sources": [
+      "wc3"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "wc3",
+     "title": "BYD Atto 3 Evo pricing, WhichCar",
+     "url": "https://www.whichcar.com.au/news/byd-atto-3-evo-pricing-revealed-compact-suv",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "ce3",
+     "title": "2026 BYD Atto 3 Evo price and specs, CarExpert",
+     "url": "https://www.carexpert.com.au/car-news/2026-byd-atto-3-evo-price-and-specs",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "rc3",
+     "title": "BYD Atto 3 Evo Premium review, RACV",
+     "url": "https://www.racv.com.au/royalauto/car-reviews/byd/2026-byd-atto-3-evo-premium-review.html",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "cg3p",
+     "title": "BYD Atto 3 Evo Premium, CarsGuide",
+     "url": "https://www.carsguide.com.au/urban/byd-atto-3-evo-premium-103169",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "byd-atto-3-evo-premium",
+   "url": "https://stuffontheside.github.io/things/byd-atto-3-evo-premium"
+  },
+  {
+   "kind": "version",
+   "name": "Chery E5 Ultimate (2027)",
+   "summary": "The only E5 version, updated for 2027.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "$37,990 plus on-road costs, as of January 2027",
+     "sources": [
+      "beep"
+     ]
+    },
+    {
+     "label": "Battery",
+     "value": "58.9 kWh",
+     "sources": [
+      "beep"
+     ]
+    },
+    {
+     "label": "Claimed range",
+     "value": "430 km (WLTP)",
+     "sources": [
+      "beep"
+     ]
+    },
+    {
+     "label": "Power",
+     "value": "155 kW",
+     "sources": [
+      "beep"
+     ]
+    },
+    {
+     "label": "Boot",
+     "value": "300 L",
+     "sources": [
+      "ceE"
+     ]
+    },
+    {
+     "label": "360-degree camera",
+     "value": "Yes",
+     "sources": [
+      "aeE"
+     ]
+    },
+    {
+     "label": "Climate control",
+     "value": "Dual-zone",
+     "sources": [
+      "aeE"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "beep",
+     "title": "2027 Chery E5 update, The Beep",
+     "url": "https://thebeep.com.au/car-news/2027-chery-e5-update-price-features/",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "ceE",
+     "title": "Chery E5 Ultimate (2027), CarExpert",
+     "url": "https://www.carexpert.com.au/chery/e5/2027-ultimate-suv-fwd-electric-jsggos8g20261214",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "aeE",
+     "title": "2027 Chery E5, autoevolution",
+     "url": "https://www.autoevolution.com/news/2027-chery-e5-rolls-out-with-more-standard-kit-available-from-aud-37990-279886.html",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "chery-e5-ultimate",
+   "url": "https://stuffontheside.github.io/things/chery-e5-ultimate"
+  },
+  {
+   "kind": "version",
+   "name": "Leapmotor B10 Design Long Range",
+   "summary": "The B10 with the bigger battery.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "$40,888 plus on-road costs, as of January 2027",
+     "sources": [
+      "cgL"
+     ]
+    },
+    {
+     "label": "Battery",
+     "value": "67.1 kWh",
+     "sources": [
+      "cgL"
+     ]
+    },
+    {
+     "label": "Claimed range",
+     "value": "434 km (WLTP)",
+     "sources": [
+      "cgL"
+     ]
+    },
+    {
+     "label": "Power",
+     "value": "160 kW",
+     "sources": [
+      "cgL2"
+     ]
+    },
+    {
+     "label": "0 to 100 km/h",
+     "value": "8.0 seconds",
+     "sources": [
+      "cgL"
+     ]
+    },
+    {
+     "label": "Fastest DC charging",
+     "value": "168 kW",
+     "sources": [
+      "cgL2"
+     ]
+    },
+    {
+     "label": "AC charging",
+     "value": "11 kW",
+     "sources": [
+      "cgL2"
+     ]
+    },
+    {
+     "label": "Safety rating",
+     "value": "5 stars",
+     "sources": [
+      "zL"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "cgL",
+     "title": "Leapmotor B10 Design LR, CarsGuide",
+     "url": "https://carsguide.com.au/ev/leapmotor-b10-design-lr-100862",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "cgL2",
+     "title": "2026 Leapmotor B10 price, CarsGuide",
+     "url": "https://www.carsguide.com.au/car-news/budget-friendly-new-ev-lands-in-oz-99729",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "zL",
+     "title": "Leapmotor B10 Design, Zecar",
+     "url": "https://zecar.com/electric-vehicles/leapmotor/b10/design",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "leapmotor-b10-design-lr",
+   "url": "https://stuffontheside.github.io/things/leapmotor-b10-design-lr"
+  },
+  {
+   "kind": "version",
+   "name": "MG4 Urban Essence 43",
+   "summary": "The MG4 Urban with the smaller battery.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "$31,990 drive-away, as of January 2027",
+     "sources": [
+      "evee"
+     ]
+    },
+    {
+     "label": "Battery",
+     "value": "43 kWh",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "Claimed range",
+     "value": "316 km (WLTP)",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "Power",
+     "value": "110 kW",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "0 to 100 km/h",
+     "value": "9.0 seconds",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "Fast charge, 10 to 80%",
+     "value": "28 minutes at 25°C",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "AC charging",
+     "value": "6.6 kW",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "Boot",
+     "value": "382 L, or 1,266 L with the seats folded",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "Underfloor storage",
+     "value": "98 L",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "Runs appliances (V2L)",
+     "value": "Yes",
+     "sources": [
+      "broch"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "evee",
+     "title": "2026 MG4 EV Urban price, specs and range, evee",
+     "url": "https://www.evee.com.au/blog/2026-mg4-ev-urban-australia-price-specs-range/",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "broch",
+     "title": "MG4 EV Urban brochure, MG Motor Australia",
+     "url": "https://mgmotor.com.au/brochures/MG4_EV_URBAN_2026_v9.pdf",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "mg4-urban-43",
+   "url": "https://stuffontheside.github.io/things/mg4-urban-43"
+  },
+  {
+   "kind": "version",
+   "name": "MG4 Urban Essence 54",
+   "summary": "The MG4 Urban with the bigger battery.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "$34,990 drive-away guide, as of January 2027",
+     "sources": [
+      "cs54"
+     ]
+    },
+    {
+     "label": "Battery",
+     "value": "54 kWh",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "Claimed range",
+     "value": "405 km (WLTP)",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "Power",
+     "value": "118 kW",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "0 to 100 km/h",
+     "value": "8.7 seconds",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "Fast charge, 10 to 80%",
+     "value": "30 minutes at 25°C",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "AC charging",
+     "value": "6.6 kW",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "Boot",
+     "value": "382 L, or 1,266 L with the seats folded",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "Underfloor storage",
+     "value": "98 L",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "Runs appliances (V2L)",
+     "value": "Yes",
+     "sources": [
+      "broch"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "cs54",
+     "title": "MG4 EV Urban Essence 54, carsales",
+     "url": "https://www.carsales.com.au/research/mg/mg4-ev-urban/2026/essence-54/",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "broch",
+     "title": "MG4 EV Urban brochure, MG Motor Australia",
+     "url": "https://mgmotor.com.au/brochures/MG4_EV_URBAN_2026_v9.pdf",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "mg4-urban-54",
+   "url": "https://stuffontheside.github.io/things/mg4-urban-54"
+  },
+  {
+   "kind": "version",
+   "name": "MG4 Urban Essence 54 Special Edition",
+   "summary": "The Essence 54 with a black roof and two-tone paint.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "$35,990 drive-away guide, as of January 2027",
+     "sources": [
+      "csse"
+     ]
+    },
+    {
+     "label": "Battery",
+     "value": "54 kWh",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "Claimed range",
+     "value": "405 km (WLTP)",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "Power",
+     "value": "118 kW",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "0 to 100 km/h",
+     "value": "8.7 seconds",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "Fast charge, 10 to 80%",
+     "value": "30 minutes at 25°C",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "AC charging",
+     "value": "6.6 kW",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "Boot",
+     "value": "382 L, or 1,266 L with the seats folded",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "Underfloor storage",
+     "value": "98 L",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "Runs appliances (V2L)",
+     "value": "Yes",
+     "sources": [
+      "broch"
+     ]
+    },
+    {
+     "label": "What's different",
+     "value": "Black roof, pillars and mirror covers. Two-tone Diamond Red or Ice Blue paint",
+     "sources": [
+      "broch"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "csse",
+     "title": "MG4 EV Urban Essence 54 Special Edition, carsales",
+     "url": "https://www.carsales.com.au/research/mg/mg4-ev-urban/2026/essence-54-special-edition/",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "broch",
+     "title": "MG4 EV Urban brochure, MG Motor Australia",
+     "url": "https://mgmotor.com.au/brochures/MG4_EV_URBAN_2026_v9.pdf",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "mg4-urban-54-special-edition",
+   "url": "https://stuffontheside.github.io/things/mg4-urban-54-special-edition"
+  },
+  {
+   "kind": "version",
+   "name": "MGS5 EV Essence 62",
+   "summary": "The MGS5 with the bigger battery.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "$44,990 drive-away after a $2,000 cashback, offer to 31 December 2026",
+     "sources": [
+      "mgs5"
+     ]
+    },
+    {
+     "label": "Battery",
+     "value": "62 kWh",
+     "sources": [
+      "css5"
+     ]
+    },
+    {
+     "label": "Claimed range",
+     "value": "450 km (WLTP)",
+     "sources": [
+      "css5"
+     ]
+    },
+    {
+     "label": "Power",
+     "value": "150 kW",
+     "sources": [
+      "css5"
+     ]
+    },
+    {
+     "label": "AC charging",
+     "value": "6.6 kW",
+     "sources": [
+      "zs5"
+     ]
+    },
+    {
+     "label": "Boot",
+     "value": "453 L, or 1,441 L with the seats folded",
+     "sources": [
+      "zs5"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "mgs5",
+     "title": "MGS5 EV, MG Motor Australia",
+     "url": "https://mgmotor.com.au/vehicles/mgs5-ev",
+     "checked": "2026-12-22"
+    },
+    {
+     "id": "css5",
+     "title": "2026 MGS5 EV Essence 62, carsales",
+     "url": "https://www.carsales.com.au/cars/details/2026-mg-mgs5-ev-essence-62-auto-my26/OAG-AD-26030295/",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "zs5",
+     "title": "MGS5 Essence 62, Zecar",
+     "url": "https://zecar.com/compare/electric-vehicles/mg/mgs5/essence-62",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "mgs5-ev-essence-62",
+   "url": "https://stuffontheside.github.io/things/mgs5-ev-essence-62"
+  },
+  {
+   "kind": "version",
+   "name": "XPeng L03 Standard Range",
+   "summary": "The cheapest fully electric L03.",
+   "topic": "Cars",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "$41,900 plus on-road costs, as of January 2027",
+     "sources": [
+      "rcX"
+     ]
+    },
+    {
+     "label": "Battery",
+     "value": "58.3 kWh",
+     "sources": [
+      "csX"
+     ]
+    },
+    {
+     "label": "Claimed range",
+     "value": "445 km (WLTP)",
+     "sources": [
+      "csX"
+     ]
+    },
+    {
+     "label": "Power",
+     "value": "163 kW",
+     "sources": [
+      "csX"
+     ]
+    },
+    {
+     "label": "0 to 100 km/h",
+     "value": "7.5 seconds",
+     "sources": [
+      "csX"
+     ]
+    },
+    {
+     "label": "Fastest DC charging",
+     "value": "193 kW",
+     "sources": [
+      "ctX"
+     ]
+    },
+    {
+     "label": "AC charging",
+     "value": "11 kW",
+     "sources": [
+      "ctX"
+     ]
+    },
+    {
+     "label": "Boot",
+     "value": "539 L, including under the floor",
+     "sources": [
+      "zX"
+     ]
+    },
+    {
+     "label": "Head-up display",
+     "value": "Yes, 26.8 inches",
+     "sources": [
+      "rcX"
+     ]
+    },
+    {
+     "label": "Front seats",
+     "value": "Heated and ventilated, with memory",
+     "sources": [
+      "ceX"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "rcX",
+     "title": "2027 XPeng L03 price and specs, RACV",
+     "url": "https://racv.com.au/royalauto/transport/electric-vehicles/2027-xpeng-l03-price-specs-release-date.html",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "csX",
+     "title": "XPeng L03 review, carsales",
+     "url": "https://www.carsales.com.au/editorial/details/xpeng-l03-electric-2027-review-153565/",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "ctX",
+     "title": "XPeng L03, The Canberra Times",
+     "url": "https://www.canberratimes.com.au/story/9356276/cheap-new-chinese-ev-and-hybrid-incoming/",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "zX",
+     "title": "XPeng L03 first look, Zecar",
+     "url": "https://zecar.com/reviews/xpeng-l03-australian-first-look",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "ceX",
+     "title": "2027 Xpeng L03 price and specs, CarExpert",
+     "url": "https://www.carexpert.com.au/car-news/2027-xpeng-l03-price-and-specs",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "xpeng-l03-standard-range",
+   "url": "https://stuffontheside.github.io/things/xpeng-l03-standard-range"
+  },
+  {
+   "kind": "maker",
+   "name": "BYD",
+   "summary": "The Chinese brand behind the Atto electric cars.",
+   "topic": "Cars",
+   "website": "https://bydautomotive.com.au",
+   "facts": [
+    {
+     "label": "Country",
+     "value": "China",
+     "sources": [
+      "racvb"
+     ]
+    },
+    {
+     "label": "Warranty",
+     "value": "6 years or 150,000 km",
+     "sources": [
+      "za2c"
+     ]
+    },
+    {
+     "label": "Battery warranty",
+     "value": "8 years or 160,000 km",
+     "sources": [
+      "za2c"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "racvb",
+     "title": "2026 BYD Atto 3 Evo price and release, RACV",
+     "url": "https://www.racv.com.au/royalauto/transport/electric-vehicles/2026-byd-atto-3-evo-price-specs-release-date.html",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "za2c",
+     "title": "BYD Atto 2 Dynamic price and specs, Zecar",
+     "url": "https://zecar.com/compare/electric-vehicles/byd/atto-2/dynamic",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "byd",
+   "url": "https://stuffontheside.github.io/things/byd"
+  },
+  {
+   "kind": "maker",
+   "name": "Chery",
+   "summary": "The Chinese brand behind the E5 electric SUV.",
+   "topic": "Cars",
+   "website": "https://cherymotor.com.au",
+   "facts": [
+    {
+     "label": "Country",
+     "value": "China",
+     "sources": [
+      "wcE"
+     ]
+    },
+    {
+     "label": "Warranty",
+     "value": "7 years, unlimited km",
+     "sources": [
+      "beep"
+     ]
+    },
+    {
+     "label": "Battery warranty",
+     "value": "8 years, unlimited km",
+     "sources": [
+      "beep"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "wcE",
+     "title": "Chery E5 facelift, WhichCar",
+     "url": "https://www.whichcar.com.au/news/chery-e5-electric-facelift-australia-price-specs",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "beep",
+     "title": "2027 Chery E5 update, The Beep",
+     "url": "https://thebeep.com.au/car-news/2027-chery-e5-update-price-features/",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "chery",
+   "url": "https://stuffontheside.github.io/things/chery"
+  },
+  {
+   "kind": "maker",
+   "name": "Leapmotor",
+   "summary": "A Chinese brand backed by Stellantis.",
+   "topic": "Cars",
+   "website": "https://www.leapmotor.net/en-au",
+   "facts": [
+    {
+     "label": "Country",
+     "value": "China",
+     "sources": [
+      "wcL"
+     ]
+    },
+    {
+     "label": "Backed by",
+     "value": "Stellantis",
+     "sources": [
+      "wcL"
+     ]
+    },
+    {
+     "label": "Warranty",
+     "value": "6 years or 150,000 km",
+     "sources": [
+      "csL"
+     ]
+    },
+    {
+     "label": "Battery warranty",
+     "value": "8 years or 160,000 km",
+     "sources": [
+      "csL"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "wcL",
+     "title": "Leapmotor B10 due in November, WhichCar",
+     "url": "https://www.whichcar.com.au/news/leapmotor-b10-australias-new-cheapest-electric-suv-due-in-november",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "csL",
+     "title": "Leapmotor B10, carsales",
+     "url": "https://www.carsales.com.au/editorial/details/leapmotor-b10-gives-australian-families-more-for-less-153082/",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "leapmotor",
+   "url": "https://stuffontheside.github.io/things/leapmotor"
+  },
+  {
+   "kind": "maker",
+   "name": "MG",
+   "summary": "Electric hatches and SUVs, from a brand owned by SAIC Motor.",
+   "topic": "Cars",
+   "website": "https://mgmotor.com.au",
+   "facts": [
+    {
+     "label": "Owner",
+     "value": "SAIC Motor",
+     "sources": [
+      "tp"
+     ]
+    },
+    {
+     "label": "Warranty",
+     "value": "7 years, unlimited km. Up to 10 years or 250,000 km if MG services the car. Excludes fleet, government and rental buyers",
+     "sources": [
+      "broch"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "tp",
+     "title": "MG4 EV Urban Essence 54, TechManPat",
+     "url": "https://compare.techmanpat.com.au/electric-cars/mg4-ev-urban-essence-54",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "broch",
+     "title": "MG4 EV Urban brochure, MG Motor Australia",
+     "url": "https://mgmotor.com.au/brochures/MG4_EV_URBAN_2026_v9.pdf",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "mg",
+   "url": "https://stuffontheside.github.io/things/mg"
+  },
+  {
+   "kind": "maker",
+   "name": "XPeng",
+   "summary": "A Chinese brand with electric and range-extender SUVs.",
+   "topic": "Cars",
+   "website": "https://www.xpeng.com/au",
+   "facts": [
+    {
+     "label": "Country",
+     "value": "China",
+     "sources": [
+      "ctX"
+     ]
+    },
+    {
+     "label": "First range-extender here",
+     "value": "A version of the L03",
+     "sources": [
+      "csX2"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "ctX",
+     "title": "XPeng L03, The Canberra Times",
+     "url": "https://www.canberratimes.com.au/story/9356276/cheap-new-chinese-ev-and-hybrid-incoming/",
+     "checked": "2027-01-01"
+    },
+    {
+     "id": "csX2",
+     "title": "XPeng L03 launch, carsales",
+     "url": "https://www.carsales.com.au/editorial/details/xpeng-l03-launches-with-range-extender-option-153085/",
+     "checked": "2027-01-01"
+    }
+   ],
+   "id": "xpeng",
+   "url": "https://stuffontheside.github.io/things/xpeng"
+  },
+  {
+   "kind": "dealer",
+   "name": "Berwick MG",
+   "summary": "An MG dealer in Berwick, Melbourne.",
+   "topic": "Cars",
+   "website": "https://www.berwickmg.com.au",
+   "facts": [
+    {
+     "label": "Suburb",
+     "value": "Berwick",
+     "sources": [
+      "site"
+     ]
+    },
+    {
+     "label": "Phone",
+     "value": "03 9707 1212",
+     "sources": [
+      "site"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "site",
+     "title": "Berwick MG website",
+     "url": "https://www.berwickmg.com.au",
+     "checked": "2026-12-31"
+    }
+   ],
+   "id": "berwick-mg",
+   "url": "https://stuffontheside.github.io/things/berwick-mg"
+  },
+  {
+   "kind": "dealer",
+   "name": "Brighton MG",
+   "summary": "An MG dealer in Elsternwick, Melbourne.",
+   "topic": "Cars",
+   "website": "https://www.brightonmg.com.au",
+   "facts": [
+    {
+     "label": "Suburb",
+     "value": "Elsternwick",
+     "sources": [
+      "site"
+     ]
+    },
+    {
+     "label": "Phone",
+     "value": "03 9524 9211",
+     "sources": [
+      "site"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "site",
+     "title": "Brighton MG website",
+     "url": "https://www.brightonmg.com.au",
+     "checked": "2026-12-31"
+    }
+   ],
+   "id": "brighton-mg",
+   "url": "https://stuffontheside.github.io/things/brighton-mg"
+  },
+  {
+   "kind": "dealer",
+   "name": "Burwood MG",
+   "summary": "An MG dealer in Burwood, Melbourne.",
+   "topic": "Cars",
+   "website": "https://burwoodmg.com.au",
+   "facts": [
+    {
+     "label": "Suburb",
+     "value": "Burwood",
+     "sources": [
+      "site"
+     ]
+    },
+    {
+     "label": "Phone",
+     "value": "03 9268 1800",
+     "sources": [
+      "site"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "site",
+     "title": "Burwood MG website",
+     "url": "https://burwoodmg.com.au",
+     "checked": "2026-12-31"
+    }
+   ],
+   "id": "burwood-mg",
+   "url": "https://stuffontheside.github.io/things/burwood-mg"
+  },
+  {
+   "kind": "dealer",
+   "name": "Cranbourne MG",
+   "summary": "An MG dealer in Cranbourne, Melbourne.",
+   "topic": "Cars",
+   "website": "https://www.cranbournemg.com.au",
+   "facts": [
+    {
+     "label": "Suburb",
+     "value": "Cranbourne",
+     "sources": [
+      "site"
+     ]
+    },
+    {
+     "label": "Phone",
+     "value": "03 5907 7414",
+     "sources": [
+      "site"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "site",
+     "title": "Cranbourne MG website",
+     "url": "https://www.cranbournemg.com.au",
+     "checked": "2026-12-31"
+    }
+   ],
+   "id": "cranbourne-mg",
+   "url": "https://stuffontheside.github.io/things/cranbourne-mg"
+  },
+  {
+   "kind": "dealer",
+   "name": "Dandenong MG",
+   "summary": "An MG dealer in Dandenong, Melbourne.",
+   "topic": "Cars",
+   "website": "https://www.booran.com.au/brands/mg",
+   "facts": [
+    {
+     "label": "Suburb",
+     "value": "Dandenong",
+     "sources": [
+      "site"
+     ]
+    },
+    {
+     "label": "Phone",
+     "value": "03 8764 0044",
+     "sources": [
+      "site"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "site",
+     "title": "Dandenong MG website",
+     "url": "https://www.booran.com.au/brands/mg",
+     "checked": "2026-12-31"
+    }
+   ],
+   "id": "dandenong-mg",
+   "url": "https://stuffontheside.github.io/things/dandenong-mg"
+  },
+  {
+   "kind": "dealer",
+   "name": "Essendon MG",
+   "summary": "An MG dealer in Essendon Fields, Melbourne.",
+   "topic": "Cars",
+   "website": "https://www.essendonmg.com.au",
+   "facts": [
+    {
+     "label": "Suburb",
+     "value": "Essendon Fields",
+     "sources": [
+      "site"
+     ]
+    },
+    {
+     "label": "Phone",
+     "value": "03 9116 9073",
+     "sources": [
+      "site"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "site",
+     "title": "Essendon MG website",
+     "url": "https://www.essendonmg.com.au",
+     "checked": "2026-12-31"
+    }
+   ],
+   "id": "essendon-mg",
+   "url": "https://stuffontheside.github.io/things/essendon-mg"
+  },
+  {
+   "kind": "dealer",
+   "name": "Ferntree Gully MG",
+   "summary": "An MG dealer in Ferntree Gully, Melbourne.",
+   "topic": "Cars",
+   "website": "https://www.ferntreegullymg.com.au",
+   "facts": [
+    {
+     "label": "Suburb",
+     "value": "Ferntree Gully",
+     "sources": [
+      "site"
+     ]
+    },
+    {
+     "label": "Phone",
+     "value": "03 9758 0000",
+     "sources": [
+      "site"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "site",
+     "title": "Ferntree Gully MG website",
+     "url": "https://www.ferntreegullymg.com.au",
+     "checked": "2026-12-31"
+    }
+   ],
+   "id": "ferntree-gully-mg",
+   "url": "https://stuffontheside.github.io/things/ferntree-gully-mg"
+  },
+  {
+   "kind": "dealer",
+   "name": "Frankston MG",
+   "summary": "An MG dealer in Frankston, Melbourne.",
+   "topic": "Cars",
+   "website": "https://www.frankstonmg.com.au",
+   "facts": [
+    {
+     "label": "Suburb",
+     "value": "Frankston",
+     "sources": [
+      "site"
+     ]
+    },
+    {
+     "label": "Phone",
+     "value": "03 9784 4444",
+     "sources": [
+      "site"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "site",
+     "title": "Frankston MG website",
+     "url": "https://www.frankstonmg.com.au",
+     "checked": "2026-12-31"
+    }
+   ],
+   "id": "frankston-mg",
+   "url": "https://stuffontheside.github.io/things/frankston-mg"
+  },
+  {
+   "kind": "dealer",
+   "name": "Melbourne City MG",
+   "summary": "An MG dealer in Clifton Hill, Melbourne.",
+   "topic": "Cars",
+   "website": "https://melbournecitymg.com.au",
+   "facts": [
+    {
+     "label": "Suburb",
+     "value": "Clifton Hill",
+     "sources": [
+      "site"
+     ]
+    },
+    {
+     "label": "Phone",
+     "value": "03 9088 5518",
+     "sources": [
+      "site"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "site",
+     "title": "Melbourne City MG website",
+     "url": "https://melbournecitymg.com.au",
+     "checked": "2026-12-31"
+    }
+   ],
+   "id": "melbourne-city-mg",
+   "url": "https://stuffontheside.github.io/things/melbourne-city-mg"
+  },
+  {
+   "kind": "dealer",
+   "name": "Mornington MG",
+   "summary": "An MG dealer in Mornington, Melbourne.",
+   "topic": "Cars",
+   "website": "https://www.morningtonmg.com.au",
+   "facts": [
+    {
+     "label": "Suburb",
+     "value": "Mornington",
+     "sources": [
+      "site"
+     ]
+    },
+    {
+     "label": "Phone",
+     "value": "03 5975 4433",
+     "sources": [
+      "site"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "site",
+     "title": "Mornington MG website",
+     "url": "https://www.morningtonmg.com.au",
+     "checked": "2026-12-31"
+    }
+   ],
+   "id": "mornington-mg",
+   "url": "https://stuffontheside.github.io/things/mornington-mg"
+  },
+  {
+   "kind": "dealer",
+   "name": "Northern MG",
+   "summary": "An MG dealer in Bundoora, Melbourne.",
+   "topic": "Cars",
+   "website": "https://northernmg.com.au/",
+   "facts": [
+    {
+     "label": "Suburb",
+     "value": "Bundoora",
+     "sources": [
+      "site"
+     ]
+    },
+    {
+     "label": "Phone",
+     "value": "03 9119 9000",
+     "sources": [
+      "site"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "site",
+     "title": "Northern MG website",
+     "url": "https://northernmg.com.au/",
+     "checked": "2026-12-31"
+    }
+   ],
+   "id": "northern-mg",
+   "url": "https://stuffontheside.github.io/things/northern-mg"
+  },
+  {
+   "kind": "dealer",
+   "name": "Ringwood MG",
+   "summary": "An MG dealer in Ringwood, Melbourne.",
+   "topic": "Cars",
+   "website": "https://ringwoodmg.com.au",
+   "facts": [
+    {
+     "label": "Suburb",
+     "value": "Ringwood",
+     "sources": [
+      "site"
+     ]
+    },
+    {
+     "label": "Phone",
+     "value": "03 8833 9999",
+     "sources": [
+      "site"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "site",
+     "title": "Ringwood MG website",
+     "url": "https://ringwoodmg.com.au",
+     "checked": "2026-12-31"
+    }
+   ],
+   "id": "ringwood-mg",
+   "url": "https://stuffontheside.github.io/things/ringwood-mg"
+  },
+  {
+   "kind": "dealer",
+   "name": "South Morang MG",
+   "summary": "An MG dealer in South Morang, Melbourne.",
+   "topic": "Cars",
+   "website": "https://southmorangmg.com.au/",
+   "facts": [
+    {
+     "label": "Suburb",
+     "value": "South Morang",
+     "sources": [
+      "site"
+     ]
+    },
+    {
+     "label": "Phone",
+     "value": "03 9119 9072",
+     "sources": [
+      "site"
+     ]
+    },
+    {
+     "label": "Stock on 31 December 2026",
+     "value": "Listed the same 13 MG4 Urban 54s as Northern MG",
+     "sources": [
+      "site"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "site",
+     "title": "South Morang MG website",
+     "url": "https://southmorangmg.com.au/",
+     "checked": "2026-12-31"
+    }
+   ],
+   "id": "south-morang-mg",
+   "url": "https://stuffontheside.github.io/things/south-morang-mg"
+  },
+  {
+   "kind": "dealer",
+   "name": "Waverley MG",
+   "summary": "An MG dealer in Mulgrave, Melbourne.",
+   "topic": "Cars",
+   "website": "https://waverleymg.com.au",
+   "facts": [
+    {
+     "label": "Suburb",
+     "value": "Mulgrave",
+     "sources": [
+      "site"
+     ]
+    },
+    {
+     "label": "Phone",
+     "value": "03 9122 8687",
+     "sources": [
+      "site"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "site",
+     "title": "Waverley MG website",
+     "url": "https://waverleymg.com.au",
+     "checked": "2026-12-31"
+    }
+   ],
+   "id": "waverley-mg",
+   "url": "https://stuffontheside.github.io/things/waverley-mg"
+  },
+  {
+   "kind": "dealer",
+   "name": "Werribee MG",
+   "summary": "An MG dealer in Hoppers Crossing, Melbourne.",
+   "topic": "Cars",
+   "website": "https://www.werribeemg.com.au",
+   "facts": [
+    {
+     "label": "Suburb",
+     "value": "Hoppers Crossing",
+     "sources": [
+      "site"
+     ]
+    },
+    {
+     "label": "Phone",
+     "value": "03 5234 4934",
+     "sources": [
+      "site"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "site",
+     "title": "Werribee MG website",
+     "url": "https://www.werribeemg.com.au",
+     "checked": "2026-12-31"
+    }
+   ],
+   "id": "werribee-mg",
+   "url": "https://stuffontheside.github.io/things/werribee-mg"
+  },
+  {
+   "kind": "dealer",
+   "name": "Western MG",
+   "summary": "An MG dealer in Caroline Springs, Melbourne.",
+   "topic": "Cars",
+   "website": "https://www.westernmg.com.au",
+   "facts": [
+    {
+     "label": "Suburb",
+     "value": "Caroline Springs",
+     "sources": [
+      "site"
+     ]
+    },
+    {
+     "label": "Phone",
+     "value": "03 9974 5777",
+     "sources": [
+      "site"
+     ]
+    }
+   ],
+   "sections": [],
+   "images": [],
+   "sources": [
+    {
+     "id": "site",
+     "title": "Western MG website",
+     "url": "https://www.westernmg.com.au",
+     "checked": "2026-12-31"
+    }
+   ],
+   "id": "western-mg",
+   "url": "https://stuffontheside.github.io/things/western-mg"
+  }
+ ],
+ "links": [
+  {
+   "from": "berwick-mg",
+   "rel": "sells",
+   "to": "mg"
+  },
+  {
+   "from": "brighton-mg",
+   "rel": "sells",
+   "to": "mg"
+  },
+  {
+   "from": "burwood-mg",
+   "rel": "sells",
+   "to": "mg"
+  },
+  {
+   "from": "byd-atto-1-premium",
+   "rel": "model",
+   "to": "byd-atto-1"
+  },
+  {
+   "from": "byd-atto-1-premium",
+   "rel": "guides",
+   "to": "ev-range"
+  },
+  {
+   "from": "byd-atto-1-premium",
+   "rel": "guides",
+   "to": "ev-charging"
+  },
+  {
+   "from": "byd-atto-1",
+   "rel": "maker",
+   "to": "byd"
+  },
+  {
+   "from": "byd-atto-2-dynamic",
+   "rel": "model",
+   "to": "byd-atto-2"
+  },
+  {
+   "from": "byd-atto-2-dynamic",
+   "rel": "guides",
+   "to": "ev-range"
+  },
+  {
+   "from": "byd-atto-2-dynamic",
+   "rel": "guides",
+   "to": "ev-charging"
+  },
+  {
+   "from": "byd-atto-2-dynamic",
+   "rel": "guides",
+   "to": "power-from-the-car"
+  },
+  {
+   "from": "byd-atto-2",
+   "rel": "maker",
+   "to": "byd"
+  },
+  {
+   "from": "byd-atto-3-evo-dynamic",
+   "rel": "model",
+   "to": "byd-atto-3-evo"
+  },
+  {
+   "from": "byd-atto-3-evo-dynamic",
+   "rel": "guides",
+   "to": "ev-range"
+  },
+  {
+   "from": "byd-atto-3-evo-dynamic",
+   "rel": "guides",
+   "to": "ev-charging"
+  },
+  {
+   "from": "byd-atto-3-evo-dynamic",
+   "rel": "guides",
+   "to": "power-from-the-car"
+  },
+  {
+   "from": "byd-atto-3-evo-premium",
+   "rel": "model",
+   "to": "byd-atto-3-evo"
+  },
+  {
+   "from": "byd-atto-3-evo-premium",
+   "rel": "guides",
+   "to": "ev-range"
+  },
+  {
+   "from": "byd-atto-3-evo-premium",
+   "rel": "guides",
+   "to": "ev-charging"
+  },
+  {
+   "from": "byd-atto-3-evo-premium",
+   "rel": "guides",
+   "to": "power-from-the-car"
+  },
+  {
+   "from": "byd-atto-3-evo",
+   "rel": "maker",
+   "to": "byd"
+  },
+  {
+   "from": "chery-e5-ultimate",
+   "rel": "model",
+   "to": "chery-e5"
+  },
+  {
+   "from": "chery-e5-ultimate",
+   "rel": "guides",
+   "to": "ev-range"
+  },
+  {
+   "from": "chery-e5-ultimate",
+   "rel": "guides",
+   "to": "ev-charging"
+  },
+  {
+   "from": "chery-e5",
+   "rel": "maker",
+   "to": "chery"
+  },
+  {
+   "from": "cranbourne-mg",
+   "rel": "sells",
+   "to": "mg"
+  },
+  {
+   "from": "dandenong-mg",
+   "rel": "sells",
+   "to": "mg"
+  },
+  {
+   "from": "essendon-mg",
+   "rel": "sells",
+   "to": "mg"
+  },
+  {
+   "from": "ev-charging",
+   "rel": "guides",
+   "to": "ev-range"
+  },
+  {
+   "from": "ev-charging",
+   "rel": "guides",
+   "to": "power-from-the-car"
+  },
+  {
+   "from": "ev-range",
+   "rel": "guides",
+   "to": "ev-charging"
+  },
+  {
+   "from": "ferntree-gully-mg",
+   "rel": "sells",
+   "to": "mg"
+  },
+  {
+   "from": "frankston-mg",
+   "rel": "sells",
+   "to": "mg"
+  },
+  {
+   "from": "leapmotor-b10-design-lr",
+   "rel": "model",
+   "to": "leapmotor-b10"
+  },
+  {
+   "from": "leapmotor-b10-design-lr",
+   "rel": "guides",
+   "to": "ev-range"
+  },
+  {
+   "from": "leapmotor-b10-design-lr",
+   "rel": "guides",
+   "to": "ev-charging"
+  },
+  {
+   "from": "leapmotor-b10",
+   "rel": "maker",
+   "to": "leapmotor"
+  },
+  {
+   "from": "melbourne-city-mg",
+   "rel": "sells",
+   "to": "mg"
+  },
+  {
+   "from": "mg4-urban-43",
+   "rel": "model",
+   "to": "mg4-urban"
+  },
+  {
+   "from": "mg4-urban-43",
+   "rel": "guides",
+   "to": "ev-range"
+  },
+  {
+   "from": "mg4-urban-43",
+   "rel": "guides",
+   "to": "ev-charging"
+  },
+  {
+   "from": "mg4-urban-43",
+   "rel": "guides",
+   "to": "power-from-the-car"
+  },
+  {
+   "from": "mg4-urban-54-special-edition",
+   "rel": "model",
+   "to": "mg4-urban"
+  },
+  {
+   "from": "mg4-urban-54-special-edition",
+   "rel": "guides",
+   "to": "ev-range"
+  },
+  {
+   "from": "mg4-urban-54-special-edition",
+   "rel": "guides",
+   "to": "ev-charging"
+  },
+  {
+   "from": "mg4-urban-54-special-edition",
+   "rel": "guides",
+   "to": "power-from-the-car"
+  },
+  {
+   "from": "mg4-urban-54",
+   "rel": "model",
+   "to": "mg4-urban"
+  },
+  {
+   "from": "mg4-urban-54",
+   "rel": "guides",
+   "to": "ev-range"
+  },
+  {
+   "from": "mg4-urban-54",
+   "rel": "guides",
+   "to": "ev-charging"
+  },
+  {
+   "from": "mg4-urban-54",
+   "rel": "guides",
+   "to": "power-from-the-car"
+  },
+  {
+   "from": "mg4-urban",
+   "rel": "maker",
+   "to": "mg"
+  },
+  {
+   "from": "mgs5-ev-essence-62",
+   "rel": "model",
+   "to": "mgs5-ev"
+  },
+  {
+   "from": "mgs5-ev-essence-62",
+   "rel": "guides",
+   "to": "ev-range"
+  },
+  {
+   "from": "mgs5-ev-essence-62",
+   "rel": "guides",
+   "to": "ev-charging"
+  },
+  {
+   "from": "mgs5-ev",
+   "rel": "maker",
+   "to": "mg"
+  },
+  {
+   "from": "mornington-mg",
+   "rel": "sells",
+   "to": "mg"
+  },
+  {
+   "from": "northern-mg",
+   "rel": "sells",
+   "to": "mg"
+  },
+  {
+   "from": "power-from-the-car",
+   "rel": "guides",
+   "to": "ev-charging"
+  },
+  {
+   "from": "ringwood-mg",
+   "rel": "sells",
+   "to": "mg"
+  },
+  {
+   "from": "south-morang-mg",
+   "rel": "sells",
+   "to": "mg"
+  },
+  {
+   "from": "waverley-mg",
+   "rel": "sells",
+   "to": "mg"
+  },
+  {
+   "from": "werribee-mg",
+   "rel": "sells",
+   "to": "mg"
+  },
+  {
+   "from": "western-mg",
+   "rel": "sells",
+   "to": "mg"
+  },
+  {
+   "from": "xpeng-l03-standard-range",
+   "rel": "model",
+   "to": "xpeng-l03"
+  },
+  {
+   "from": "xpeng-l03-standard-range",
+   "rel": "guides",
+   "to": "ev-range"
+  },
+  {
+   "from": "xpeng-l03-standard-range",
+   "rel": "guides",
+   "to": "ev-charging"
+  },
+  {
+   "from": "xpeng-l03",
+   "rel": "maker",
+   "to": "xpeng"
+  }
+ ],
+ "listings": [
+  {
+   "title": "MG4 Urban 54 cars advertised in Melbourne",
+   "asOf": "2026-12-31",
+   "note": "Advertised drive-away prices on dealer websites. Stock and prices change daily, so check with the dealer.",
+   "rows": [
+    {
+     "version": "mg4-urban-54",
+     "dealer": "cranbourne-mg",
+     "price": 29990,
+     "condition": "Demo",
+     "colour": "Stone Green",
+     "km": 1818
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "dandenong-mg",
+     "price": 30850,
+     "condition": "Demo",
+     "colour": "Sterling Silver",
+     "km": 10
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "melbourne-city-mg",
+     "price": 30888,
+     "condition": "Demo",
+     "colour": "York White",
+     "km": 1628
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "waverley-mg",
+     "price": 30888,
+     "condition": "Demo",
+     "colour": "York White",
+     "km": 11,
+     "count": 6
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "dandenong-mg",
+     "price": 30950,
+     "condition": "New",
+     "colour": "Camden Grey",
+     "km": 10
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "berwick-mg",
+     "price": 30990,
+     "condition": "Demo",
+     "colour": "Sterling Silver",
+     "km": 10
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "ringwood-mg",
+     "price": 30990,
+     "condition": "New",
+     "colour": "Stone Green",
+     "km": 10,
+     "count": 2
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "ringwood-mg",
+     "price": 30990,
+     "condition": "New",
+     "colour": "York White",
+     "km": 10
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "berwick-mg",
+     "price": 30990,
+     "condition": "Demo",
+     "colour": "Camden Grey",
+     "km": 1500,
+     "note": "plus government charges"
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "cranbourne-mg",
+     "price": 31490,
+     "condition": "Demo",
+     "colour": "Diamond Red",
+     "km": 10
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "ringwood-mg",
+     "price": 31690,
+     "condition": "New",
+     "colour": "Brixton Blue",
+     "km": 10,
+     "count": 2
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "ringwood-mg",
+     "price": 31690,
+     "condition": "New",
+     "colour": "Diamond Red",
+     "km": 10,
+     "count": 4
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "ringwood-mg",
+     "price": 31690,
+     "condition": "New",
+     "colour": "Camden Grey",
+     "km": 10
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "ringwood-mg",
+     "price": 31690,
+     "condition": "New",
+     "colour": "Sterling Silver",
+     "km": 10
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "ringwood-mg",
+     "price": 31690,
+     "condition": "New",
+     "colour": "Black Pearl",
+     "km": 10,
+     "count": 2
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "werribee-mg",
+     "price": 31788,
+     "condition": "Demo",
+     "colour": "Camden Grey",
+     "km": 17,
+     "count": 2
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "berwick-mg",
+     "price": 31888,
+     "condition": "Demo",
+     "colour": "Diamond Red",
+     "km": 550
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "waverley-mg",
+     "price": 31888,
+     "condition": "Demo",
+     "colour": "Black Pearl",
+     "km": 11,
+     "count": 2
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "waverley-mg",
+     "price": 31888,
+     "condition": "Demo",
+     "colour": "Sterling Silver",
+     "km": 11,
+     "count": 8
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "waverley-mg",
+     "price": 31888,
+     "condition": "Demo",
+     "colour": "Camden Grey",
+     "km": 11
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "cranbourne-mg",
+     "price": 31990,
+     "condition": "Demo",
+     "colour": "Ice Blue",
+     "km": 10
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "ferntree-gully-mg",
+     "price": 31990,
+     "condition": "New",
+     "colour": "Black Pearl",
+     "km": 10
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "ferntree-gully-mg",
+     "price": 31990,
+     "condition": "New",
+     "colour": "York White",
+     "km": 10,
+     "count": 2
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "ferntree-gully-mg",
+     "price": 31990,
+     "condition": "New",
+     "colour": "Ice Blue",
+     "km": 10,
+     "count": 2
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "ferntree-gully-mg",
+     "price": 31990,
+     "condition": "Demo",
+     "colour": "Ice Blue",
+     "km": 10
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "ferntree-gully-mg",
+     "price": 31990,
+     "condition": "Demo",
+     "colour": "Diamond Red",
+     "km": 10
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "ferntree-gully-mg",
+     "price": 32480,
+     "condition": "New",
+     "colour": "Ice Blue",
+     "km": 10
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "ferntree-gully-mg",
+     "price": 32480,
+     "condition": "New",
+     "colour": "Diamond Red",
+     "km": 10
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "cranbourne-mg",
+     "price": 32690,
+     "condition": "New",
+     "colour": "Sterling Silver",
+     "km": 10
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "berwick-mg",
+     "price": 32888,
+     "condition": "Demo",
+     "colour": "Diamond Red"
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "waverley-mg",
+     "price": 32888,
+     "condition": "Demo",
+     "colour": "Diamond Red",
+     "km": 22
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "western-mg",
+     "price": 32920,
+     "condition": "New",
+     "colour": "Camden Grey",
+     "km": 15
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "ferntree-gully-mg",
+     "price": 32980,
+     "condition": "New",
+     "colour": "Ice Blue",
+     "km": 10
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "berwick-mg",
+     "price": 32990,
+     "condition": "Demo",
+     "colour": "Diamond Red",
+     "km": 480
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "brighton-mg",
+     "price": 32990,
+     "condition": "New",
+     "colour": "Brixton Blue",
+     "km": 10,
+     "count": 2
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "melbourne-city-mg",
+     "price": 32990,
+     "condition": "New",
+     "colour": "Diamond Red",
+     "km": 10
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "melbourne-city-mg",
+     "price": 32990,
+     "condition": "New",
+     "colour": "Ice Blue",
+     "km": 10
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "melbourne-city-mg",
+     "price": 32990,
+     "condition": "New",
+     "colour": "Stone Green",
+     "km": 10
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "melbourne-city-mg",
+     "price": 32990,
+     "condition": "New",
+     "colour": "York White"
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "melbourne-city-mg",
+     "price": 32990,
+     "condition": "New",
+     "colour": "Stone Green"
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "mornington-mg",
+     "price": 32990,
+     "condition": "New",
+     "colour": "Stone Green",
+     "km": 5
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "mornington-mg",
+     "price": 32990,
+     "condition": "New",
+     "colour": "Stone Green",
+     "km": 15
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "northern-mg",
+     "price": 32990,
+     "condition": "New",
+     "colour": "Stone Green",
+     "km": 10,
+     "count": 2
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "northern-mg",
+     "price": 32990,
+     "condition": "Demo",
+     "colour": "Ice Blue",
+     "km": 15
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "northern-mg",
+     "price": 32990,
+     "condition": "Demo",
+     "colour": "Diamond Red",
+     "km": 12
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "cranbourne-mg",
+     "price": 33490,
+     "condition": "New",
+     "colour": "Diamond Red",
+     "km": 10,
+     "count": 3
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "brighton-mg",
+     "price": 33580,
+     "condition": "New",
+     "colour": "Brixton Blue",
+     "km": 10
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "brighton-mg",
+     "price": 33580,
+     "condition": "New",
+     "colour": "Camden Grey",
+     "km": 10,
+     "count": 4
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "brighton-mg",
+     "price": 33580,
+     "condition": "New",
+     "colour": "Diamond Red",
+     "km": 20
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "brighton-mg",
+     "price": 33590,
+     "condition": "New",
+     "colour": "Brixton Blue",
+     "km": 10
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "brighton-mg",
+     "price": 33590,
+     "condition": "New",
+     "colour": "Camden Grey",
+     "km": 10
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "brighton-mg",
+     "price": 33590,
+     "condition": "New",
+     "colour": "Black Pearl",
+     "km": 10,
+     "count": 2
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "western-mg",
+     "price": 33688,
+     "condition": "New",
+     "colour": "Diamond Red",
+     "km": 15,
+     "count": 2
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "burwood-mg",
+     "price": 33690,
+     "condition": "New",
+     "colour": "Camden Grey",
+     "km": 10
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "burwood-mg",
+     "price": 33690,
+     "condition": "New",
+     "colour": "Diamond Red",
+     "km": 10
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "essendon-mg",
+     "price": 33690,
+     "condition": "New",
+     "colour": "Black"
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "frankston-mg",
+     "price": 33690,
+     "condition": "New",
+     "colour": "Silver",
+     "km": 22
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "melbourne-city-mg",
+     "price": 33690,
+     "condition": "New",
+     "colour": "Brixton Blue"
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "melbourne-city-mg",
+     "price": 33690,
+     "condition": "New",
+     "colour": "Sterling Silver"
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "melbourne-city-mg",
+     "price": 33690,
+     "condition": "New",
+     "colour": "Camden Grey"
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "melbourne-city-mg",
+     "price": 33690,
+     "condition": "New",
+     "colour": "Black Pearl"
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "northern-mg",
+     "price": 33690,
+     "condition": "New",
+     "colour": "Diamond Red",
+     "km": 10
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "northern-mg",
+     "price": 33690,
+     "condition": "New",
+     "colour": "Diamond Red",
+     "km": 9
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "waverley-mg",
+     "price": 33690,
+     "condition": "Demo",
+     "colour": "Black Pearl",
+     "km": 11
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "brighton-mg",
+     "price": 33990,
+     "condition": "New",
+     "colour": "Diamond Red",
+     "km": 10,
+     "count": 2
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "brighton-mg",
+     "price": 33990,
+     "condition": "Demo",
+     "colour": "Diamond Red",
+     "km": 30
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "dandenong-mg",
+     "price": 33990,
+     "condition": "New",
+     "colour": "Ice Blue",
+     "km": 10,
+     "count": 2
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "frankston-mg",
+     "price": 33990,
+     "condition": "New",
+     "colour": "Red",
+     "km": 22
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "mornington-mg",
+     "price": 33990,
+     "condition": "New",
+     "colour": "Ice Blue",
+     "km": 5
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "northern-mg",
+     "price": 33990,
+     "condition": "New",
+     "colour": "Ice Blue",
+     "km": 14
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "northern-mg",
+     "price": 33990,
+     "condition": "New",
+     "colour": "Ice Blue",
+     "km": 16,
+     "count": 2
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "northern-mg",
+     "price": 33990,
+     "condition": "New",
+     "colour": "Ice Blue",
+     "km": 13
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "northern-mg",
+     "price": 33990,
+     "condition": "New",
+     "colour": "Ice Blue",
+     "km": 12
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "northern-mg",
+     "price": 33990,
+     "condition": "New",
+     "colour": "Diamond Red",
+     "km": 13
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "northern-mg",
+     "price": 33990,
+     "condition": "New",
+     "colour": "Diamond Red",
+     "km": 12
+    },
+    {
+     "version": "mg4-urban-54-special-edition",
+     "dealer": "werribee-mg",
+     "price": 33990,
+     "condition": "Demo",
+     "colour": "Diamond Red",
+     "km": 15,
+     "count": 2
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "werribee-mg",
+     "price": 35588,
+     "condition": "Demo",
+     "colour": "Camden Grey",
+     "km": 15
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "brighton-mg",
+     "price": 35680,
+     "condition": "Demo",
+     "colour": "Black Pearl",
+     "km": 70
+    },
+    {
+     "version": "mg4-urban-54",
+     "dealer": "essendon-mg",
+     "price": 35690,
+     "condition": "New",
+     "colour": "Black"
+    }
+   ]
+  }
+ ],
+ "posts": []
+}

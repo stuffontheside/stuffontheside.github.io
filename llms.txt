@@ -6,6 +6,53 @@
 
 None yet.
 
+## Things
+
+- [Charging an electric car](https://stuffontheside.github.io/things/ev-charging.md): AC and DC, how fast each one is, and which plug fits.
+- [Electric car range](https://stuffontheside.github.io/things/ev-range.md): What the official range figure means, and how close cars get to it on the road.
+- [Running appliances from the car](https://stuffontheside.github.io/things/power-from-the-car.md): Vehicle-to-load (V2L) turns the car into a power point.
+- [BYD Atto 1](https://stuffontheside.github.io/things/byd-atto-1.md): A small electric car with four seats.
+- [BYD Atto 2](https://stuffontheside.github.io/things/byd-atto-2.md): A small front-wheel-drive electric SUV.
+- [BYD Atto 3 Evo](https://stuffontheside.github.io/things/byd-atto-3-evo.md): The updated Atto 3, with a front-drive and a rear-drive version.
+- [Chery E5](https://stuffontheside.github.io/things/chery-e5.md): A small electric SUV sold in one well-equipped version.
+- [Leapmotor B10](https://stuffontheside.github.io/things/leapmotor-b10.md): A rear-wheel-drive electric SUV with two battery sizes.
+- [MG4 EV Urban](https://stuffontheside.github.io/things/mg4-urban.md): A small front-wheel-drive electric hatch with two battery sizes.
+- [MGS5 EV](https://stuffontheside.github.io/things/mgs5-ev.md): A small rear-wheel-drive electric SUV.
+- [XPeng L03](https://stuffontheside.github.io/things/xpeng-l03.md): A medium SUV sold as an electric car or a range-extender.
+- [BYD Atto 1 Premium](https://stuffontheside.github.io/things/byd-atto-1-premium.md): The Atto 1 with the bigger battery.
+- [BYD Atto 2 Dynamic](https://stuffontheside.github.io/things/byd-atto-2-dynamic.md): The cheaper of the two electric Atto 2 versions.
+- [BYD Atto 3 Evo Dynamic](https://stuffontheside.github.io/things/byd-atto-3-evo-dynamic.md): The front-wheel-drive Atto 3 Evo.
+- [BYD Atto 3 Evo Premium](https://stuffontheside.github.io/things/byd-atto-3-evo-premium.md): The rear-wheel-drive Atto 3 Evo, with the bigger battery.
+- [Chery E5 Ultimate (2027)](https://stuffontheside.github.io/things/chery-e5-ultimate.md): The only E5 version, updated for 2027.
+- [Leapmotor B10 Design Long Range](https://stuffontheside.github.io/things/leapmotor-b10-design-lr.md): The B10 with the bigger battery.
+- [MG4 Urban Essence 43](https://stuffontheside.github.io/things/mg4-urban-43.md): The MG4 Urban with the smaller battery.
+- [MG4 Urban Essence 54](https://stuffontheside.github.io/things/mg4-urban-54.md): The MG4 Urban with the bigger battery.
+- [MG4 Urban Essence 54 Special Edition](https://stuffontheside.github.io/things/mg4-urban-54-special-edition.md): The Essence 54 with a black roof and two-tone paint.
+- [MGS5 EV Essence 62](https://stuffontheside.github.io/things/mgs5-ev-essence-62.md): The MGS5 with the bigger battery.
+- [XPeng L03 Standard Range](https://stuffontheside.github.io/things/xpeng-l03-standard-range.md): The cheapest fully electric L03.
+- [BYD](https://stuffontheside.github.io/things/byd.md): The Chinese brand behind the Atto electric cars.
+- [Chery](https://stuffontheside.github.io/things/chery.md): The Chinese brand behind the E5 electric SUV.
+- [Leapmotor](https://stuffontheside.github.io/things/leapmotor.md): A Chinese brand backed by Stellantis.
+- [MG](https://stuffontheside.github.io/things/mg.md): Electric hatches and SUVs, from a brand owned by SAIC Motor.
+- [XPeng](https://stuffontheside.github.io/things/xpeng.md): A Chinese brand with electric and range-extender SUVs.
+- [Berwick MG](https://stuffontheside.github.io/things/berwick-mg.md): An MG dealer in Berwick, Melbourne.
+- [Brighton MG](https://stuffontheside.github.io/things/brighton-mg.md): An MG dealer in Elsternwick, Melbourne.
+- [Burwood MG](https://stuffontheside.github.io/things/burwood-mg.md): An MG dealer in Burwood, Melbourne.
+- [Cranbourne MG](https://stuffontheside.github.io/things/cranbourne-mg.md): An MG dealer in Cranbourne, Melbourne.
+- [Dandenong MG](https://stuffontheside.github.io/things/dandenong-mg.md): An MG dealer in Dandenong, Melbourne.
+- [Essendon MG](https://stuffontheside.github.io/things/essendon-mg.md): An MG dealer in Essendon Fields, Melbourne.
+- [Ferntree Gully MG](https://stuffontheside.github.io/things/ferntree-gully-mg.md): An MG dealer in Ferntree Gully, Melbourne.
+- [Frankston MG](https://stuffontheside.github.io/things/frankston-mg.md): An MG dealer in Frankston, Melbourne.
+- [Melbourne City MG](https://stuffontheside.github.io/things/melbourne-city-mg.md): An MG dealer in Clifton Hill, Melbourne.
+- [Mornington MG](https://stuffontheside.github.io/things/mornington-mg.md): An MG dealer in Mornington, Melbourne.
+- [Northern MG](https://stuffontheside.github.io/things/northern-mg.md): An MG dealer in Bundoora, Melbourne.
+- [Ringwood MG](https://stuffontheside.github.io/things/ringwood-mg.md): An MG dealer in Ringwood, Melbourne.
+- [South Morang MG](https://stuffontheside.github.io/things/south-morang-mg.md): An MG dealer in South Morang, Melbourne.
+- [Waverley MG](https://stuffontheside.github.io/things/waverley-mg.md): An MG dealer in Mulgrave, Melbourne.
+- [Werribee MG](https://stuffontheside.github.io/things/werribee-mg.md): An MG dealer in Hoppers Crossing, Melbourne.
+- [Western MG](https://stuffontheside.github.io/things/western-mg.md): An MG dealer in Caroline Springs, Melbourne.
+
 ## More
 
+- [The knowledge graph](https://stuffontheside.github.io/graph.json): Every thing, fact, source and link, as data
 - [Everything in one file](https://stuffontheside.github.io/llms-full.txt): The full text of every post

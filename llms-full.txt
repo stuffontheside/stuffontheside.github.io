@@ -8,3 +8,1566 @@ This is a write-up of whatever's on the bench, in enough detail that you could m
 
 There are no ads, sponsors or affiliate links. People and AI tools are both welcome to read and quote it. Posts are drafted with help from AI, then checked by a person.
 
+---
+name: Charging an electric car
+kind: guide
+url: https://stuffontheside.github.io/things/ev-charging
+---
+
+# Charging an electric car
+
+AC and DC, how fast each one is, and which plug fits.
+
+## Facts
+
+- Ordinary power point: 1.8 to 2.4 kW, about 10 to 12 km of range an hour [racvc]
+- Home wall charger, single-phase: 7 kW, about 35 to 40 km an hour [racvc]
+- AC charger, three-phase: Up to 22 kW, about 50 to 130 km an hour [racvc]
+- Public DC fast charger: 50 to 350 kW [racvc]
+
+## AC is slower, DC is faster
+
+A battery stores DC power. With AC, the charger inside the car does the converting, and that limits the speed. A DC charger converts the power before it reaches the car and feeds the battery directly. [racvc, jet]
+
+## The two plugs to know
+
+Type 2 is the standard AC plug on new electric cars here. CCS2 adds two DC pins below it, and is the main fast-charging plug. CHAdeMO is a DC plug found on some older cars, such as certain Nissan Leafs. [racvc]
+
+## Looking after the battery
+
+The Green Vehicle Guide suggests charging to 80%, keeping at least 20% in the battery, and using fast chargers only when you need them. [gvg]
+
+## Linked to
+
+- See it in practice: BYD Atto 1 Premium (https://stuffontheside.github.io/things/byd-atto-1-premium.md); BYD Atto 2 Dynamic (https://stuffontheside.github.io/things/byd-atto-2-dynamic.md); BYD Atto 3 Evo Dynamic (https://stuffontheside.github.io/things/byd-atto-3-evo-dynamic.md); BYD Atto 3 Evo Premium (https://stuffontheside.github.io/things/byd-atto-3-evo-premium.md); Chery E5 Ultimate (2027) (https://stuffontheside.github.io/things/chery-e5-ultimate.md); Leapmotor B10 Design Long Range (https://stuffontheside.github.io/things/leapmotor-b10-design-lr.md); MG4 Urban Essence 43 (https://stuffontheside.github.io/things/mg4-urban-43.md); MG4 Urban Essence 54 Special Edition (https://stuffontheside.github.io/things/mg4-urban-54-special-edition.md); MG4 Urban Essence 54 (https://stuffontheside.github.io/things/mg4-urban-54.md); MGS5 EV Essence 62 (https://stuffontheside.github.io/things/mgs5-ev-essence-62.md); XPeng L03 Standard Range (https://stuffontheside.github.io/things/xpeng-l03-standard-range.md)
+- Related guides: Electric car range (https://stuffontheside.github.io/things/ev-range.md); Running appliances from the car (https://stuffontheside.github.io/things/power-from-the-car.md)
+
+## Sources
+
+- [racvc] EV charging plug types, RACV, https://www.racv.com.au/royalauto/transport/electric-vehicles/electric-car-charging-plug-types, checked 2027-01-01
+- [jet] The electric vehicle glossary, JET Charge, https://jetcharge.com.au/?p=22168, checked 2027-01-01
+- [gvg] Electric vehicles, Green Vehicle Guide, Australian Government, https://greenvehicleguide.gov.au/pages/LowAndZeroEmissionVehicles/ElectricVehicleInformation, checked 2027-01-01
+
+---
+name: Electric car range
+kind: guide
+url: https://stuffontheside.github.io/things/ev-range
+---
+
+# Electric car range
+
+What the official range figure means, and how close cars get to it on the road.
+
+## Facts
+
+- Test used for most claims: WLTP, a laboratory test [sq]
+- Older, more lenient test: NEDC [racvr]
+- Gap found in the latest road tests: 7% to 20% less than claimed [racvr]
+
+## The claim comes from a lab
+
+Official range figures come from tests in controlled conditions, so what you get on the road can differ. Two tests appear in Australia: WLTP and the older NEDC. NEDC is the more lenient. One claim of 410 km on NEDC equals about 345 km on WLTP, so check which test a figure used before comparing two cars. [gvg, racvr]
+
+## What the road tests found
+
+The Australian Automobile Association drives cars on a 93 km route around Geelong. None of the 20 electric cars it has assessed matched its lab range. In the latest round the shortfall ran from 7% to 20%.
+
+| Car | Claimed | On the road |
+| --- | --- | --- |
+| Tesla Model Y Long Range AWD | 600 km | 559 km |
+| Kia EV5 Earth Long Range AWD | 500 km | 446 km |
+| Kia EV9 Air RWD | 443 km | 395 km |
+| BYD Dolphin Premium | 490 km (NEDC) | 398 km |
+| BYD Atto 3 Essential | 410 km (NEDC) | 328 km | [racvr]
+
+## What changes your range
+
+Weight in the car, heating or air conditioning, and how hard you accelerate and brake all affect range. Regenerative braking puts some energy back when you slow down. Drivers often beat the WLTP figure in the city and fall short of it on the highway. [gvg, td]
+
+## Linked to
+
+- See it in practice: BYD Atto 1 Premium (https://stuffontheside.github.io/things/byd-atto-1-premium.md); BYD Atto 2 Dynamic (https://stuffontheside.github.io/things/byd-atto-2-dynamic.md); BYD Atto 3 Evo Dynamic (https://stuffontheside.github.io/things/byd-atto-3-evo-dynamic.md); BYD Atto 3 Evo Premium (https://stuffontheside.github.io/things/byd-atto-3-evo-premium.md); Chery E5 Ultimate (2027) (https://stuffontheside.github.io/things/chery-e5-ultimate.md); Leapmotor B10 Design Long Range (https://stuffontheside.github.io/things/leapmotor-b10-design-lr.md); MG4 Urban Essence 43 (https://stuffontheside.github.io/things/mg4-urban-43.md); MG4 Urban Essence 54 Special Edition (https://stuffontheside.github.io/things/mg4-urban-54-special-edition.md); MG4 Urban Essence 54 (https://stuffontheside.github.io/things/mg4-urban-54.md); MGS5 EV Essence 62 (https://stuffontheside.github.io/things/mgs5-ev-essence-62.md); XPeng L03 Standard Range (https://stuffontheside.github.io/things/xpeng-l03-standard-range.md)
+- Related guides: Charging an electric car (https://stuffontheside.github.io/things/ev-charging.md)
+
+## Sources
+
+- [sq] The real-world range of electric vehicles, SolarQuotes, https://www.solarquotes.com.au/blog/ev-real-world-range-mb3344/, checked 2027-01-01
+- [racvr] Claimed and real-world range, RACV, https://www.racv.com.au/royalauto/transport/electric-vehicles/energy-consumption-and-driving-range-testing-australia.html, checked 2027-01-01
+- [gvg] Electric vehicles, Green Vehicle Guide, Australian Government, https://greenvehicleguide.gov.au/pages/LowAndZeroEmissionVehicles/ElectricVehicleInformation, checked 2027-01-01
+- [td] EV range ratings, The Driven, https://thedriven.io/2025/12/10/ev-range-ratings-how-do-they-work-and-what-do-they-mean/, checked 2027-01-01
+
+---
+name: Running appliances from the car
+kind: guide
+url: https://stuffontheside.github.io/things/power-from-the-car
+---
+
+# Running appliances from the car
+
+Vehicle-to-load (V2L) turns the car into a power point.
+
+## Facts
+
+- Vehicle-to-load (V2L): Runs appliances from the car [racvv]
+- Vehicle-to-home (V2H): Runs a house. Needs a special charger [nrp]
+- Vehicle-to-grid (V2G): Feeds the grid. Needs a special charger [nrp]
+
+## How you plug in
+
+With V2L you can run things such as camping gear, tools and small household appliances. The power comes from a three-pin socket in the car, or from an adaptor in its AC charging port. [racvv]
+
+## Linked to
+
+- See it in practice: BYD Atto 2 Dynamic (https://stuffontheside.github.io/things/byd-atto-2-dynamic.md); BYD Atto 3 Evo Dynamic (https://stuffontheside.github.io/things/byd-atto-3-evo-dynamic.md); BYD Atto 3 Evo Premium (https://stuffontheside.github.io/things/byd-atto-3-evo-premium.md); MG4 Urban Essence 43 (https://stuffontheside.github.io/things/mg4-urban-43.md); MG4 Urban Essence 54 Special Edition (https://stuffontheside.github.io/things/mg4-urban-54-special-edition.md); MG4 Urban Essence 54 (https://stuffontheside.github.io/things/mg4-urban-54.md)
+- Related guides: Charging an electric car (https://stuffontheside.github.io/things/ev-charging.md)
+
+## Sources
+
+- [racvv] Bidirectional charging explained, RACV, https://www.racv.com.au/royalauto/transport/electric-vehicles/bidirectional-charging-explained.html, checked 2027-01-01
+- [nrp] Every EV plug type explained, NRMA, https://mynrma.com.au/electric-vehicles/charging/ev-plug-types, checked 2027-01-01
+
+---
+name: BYD Atto 1
+kind: car
+url: https://stuffontheside.github.io/things/byd-atto-1
+---
+
+# BYD Atto 1
+
+A small electric car with four seats.
+
+## Facts
+
+- Seats: Four [za1]
+- Driven wheels: Front [za1]
+- Battery type: Lithium iron phosphate (LFP) [za1]
+
+## Linked to
+
+- Versions: BYD Atto 1 Premium (https://stuffontheside.github.io/things/byd-atto-1-premium.md)
+- Made by: BYD (https://stuffontheside.github.io/things/byd.md)
+
+## Sources
+
+- [za1] BYD Atto 1, Zecar, https://zecar.com/electric-vehicles/byd/atto-1, checked 2026-12-31
+
+---
+name: BYD Atto 2
+kind: car
+url: https://stuffontheside.github.io/things/byd-atto-2
+---
+
+# BYD Atto 2
+
+A small front-wheel-drive electric SUV.
+
+## Facts
+
+- Driven wheels: Front [za2c]
+- Battery type: Lithium iron phosphate (LFP) [za2]
+
+## Linked to
+
+- Versions: BYD Atto 2 Dynamic (https://stuffontheside.github.io/things/byd-atto-2-dynamic.md)
+- Made by: BYD (https://stuffontheside.github.io/things/byd.md)
+
+## Sources
+
+- [za2c] BYD Atto 2 Dynamic price and specs, Zecar, https://zecar.com/compare/electric-vehicles/byd/atto-2/dynamic, checked 2027-01-01
+- [za2] BYD Atto 2 Dynamic, Zecar, https://zecar.com/electric-vehicles/byd/atto-2/dynamic, checked 2027-01-01
+
+---
+name: BYD Atto 3 Evo
+kind: car
+url: https://stuffontheside.github.io/things/byd-atto-3-evo
+---
+
+# BYD Atto 3 Evo
+
+The updated Atto 3, with a front-drive and a rear-drive version.
+
+## Facts
+
+- Battery type: Lithium iron phosphate (LFP) [ce3]
+- On sale here: 2026 [racvb]
+
+## The two versions are very different
+
+The Premium has a bigger battery, drives the rear wheels and uses an 800-volt system. The Dynamic drives the front wheels and uses 400 volts. [rc3, racvb]
+
+## Linked to
+
+- Versions: BYD Atto 3 Evo Dynamic (https://stuffontheside.github.io/things/byd-atto-3-evo-dynamic.md); BYD Atto 3 Evo Premium (https://stuffontheside.github.io/things/byd-atto-3-evo-premium.md)
+- Made by: BYD (https://stuffontheside.github.io/things/byd.md)
+
+## Sources
+
+- [ce3] 2026 BYD Atto 3 Evo price and specs, CarExpert, https://www.carexpert.com.au/car-news/2026-byd-atto-3-evo-price-and-specs, checked 2027-01-01
+- [racvb] 2026 BYD Atto 3 Evo price and release, RACV, https://www.racv.com.au/royalauto/transport/electric-vehicles/2026-byd-atto-3-evo-price-specs-release-date.html, checked 2027-01-01
+- [rc3] BYD Atto 3 Evo Premium review, RACV, https://www.racv.com.au/royalauto/car-reviews/byd/2026-byd-atto-3-evo-premium-review.html, checked 2027-01-01
+
+---
+name: Chery E5
+kind: car
+url: https://stuffontheside.github.io/things/chery-e5
+---
+
+# Chery E5
+
+A small electric SUV sold in one well-equipped version.
+
+## Facts
+
+- Body: SUV, five doors [ceE]
+- Driven wheels: Front [ceE]
+- Ground clearance: 190 mm [ceE]
+- Towing: 750 kg [ceE]
+
+## What changed for 2027
+
+The touchscreen grew to 15.6 inches and the front seats gained ventilation, with massage for the driver. The motor and range stayed the same. [beep]
+
+## Linked to
+
+- Versions: Chery E5 Ultimate (2027) (https://stuffontheside.github.io/things/chery-e5-ultimate.md)
+- Made by: Chery (https://stuffontheside.github.io/things/chery.md)
+
+## Sources
+
+- [ceE] Chery E5 Ultimate (2027), CarExpert, https://www.carexpert.com.au/chery/e5/2027-ultimate-suv-fwd-electric-jsggos8g20261214, checked 2027-01-01
+- [beep] 2027 Chery E5 update, The Beep, https://thebeep.com.au/car-news/2027-chery-e5-update-price-features/, checked 2027-01-01
+
+---
+name: Leapmotor B10
+kind: car
+url: https://stuffontheside.github.io/things/leapmotor-b10
+---
+
+# Leapmotor B10
+
+A rear-wheel-drive electric SUV with two battery sizes.
+
+## Facts
+
+- Driven wheels: Rear [cgL2]
+- Battery type: Lithium iron phosphate (LFP) [cgL]
+- Top speed: 170 km/h [cgB]
+
+## Linked to
+
+- Versions: Leapmotor B10 Design Long Range (https://stuffontheside.github.io/things/leapmotor-b10-design-lr.md)
+- Made by: Leapmotor (https://stuffontheside.github.io/things/leapmotor.md)
+
+## Sources
+
+- [cgL2] 2026 Leapmotor B10 price, CarsGuide, https://www.carsguide.com.au/car-news/budget-friendly-new-ev-lands-in-oz-99729, checked 2027-01-01
+- [cgL] Leapmotor B10 Design LR, CarsGuide, https://carsguide.com.au/ev/leapmotor-b10-design-lr-100862, checked 2027-01-01
+- [cgB] Leapmotor B10 range and specs, CarsGuide, https://www.carsguide.com.au/leapmotor/b10/range, checked 2027-01-01
+
+---
+name: MG4 EV Urban
+kind: car
+url: https://stuffontheside.github.io/things/mg4-urban
+---
+
+# MG4 EV Urban
+
+A small front-wheel-drive electric hatch with two battery sizes.
+
+## Facts
+
+- Body: Hatch, five doors [cs54]
+- Length: 4,395 mm [broch]
+- Width: 1,842 mm without mirrors [broch]
+- Height: 1,549 mm [broch]
+- Driven wheels: Front [cs54]
+- Towing: 500 kg [broch]
+- Safety rating: 5 stars, ANCAP 2025 [csrev]
+
+## What every version has
+
+A 12.8-inch touchscreen, wireless Apple CarPlay and Android Auto, heated front seats and steering wheel, an electric driver's seat, a 360-degree camera, rear parking sensors, seven airbags and a wireless phone charger. It also has a Bluetooth phone key. [broch]
+
+## Spare wheel
+
+There isn't one. MG supplies a tyre repair kit. [broch]
+
+## Energy use
+
+It's rated at 16.5 kWh per 100 km with the 43 kWh battery and 16.1 kWh with the 54. [broch]
+
+## Advertised on 31 December 2026
+
+Advertised drive-away prices on dealer websites. Stock and prices change daily, so check with the dealer.
+
+- $29,990: Demo, Stone Green, MG4 Urban Essence 54, 1818 km, Cranbourne MG
+- $30,850: Demo, Sterling Silver, MG4 Urban Essence 54, 10 km, Dandenong MG
+- $30,888: Demo, York White, MG4 Urban Essence 54, 1628 km, Melbourne City MG
+- $30,888: Demo, York White, MG4 Urban Essence 54, 11 km, 6 the same, Waverley MG
+- $30,950: New, Camden Grey, MG4 Urban Essence 54, 10 km, Dandenong MG
+- $30,990: Demo, Sterling Silver, MG4 Urban Essence 54, 10 km, Berwick MG
+- $30,990: New, Stone Green, MG4 Urban Essence 54, 10 km, 2 the same, Ringwood MG
+- $30,990: New, York White, MG4 Urban Essence 54, 10 km, Ringwood MG
+- $30,990 plus government charges: Demo, Camden Grey, MG4 Urban Essence 54, 1500 km, Berwick MG
+- $31,490: Demo, Diamond Red, MG4 Urban Essence 54 Special Edition, 10 km, Cranbourne MG
+- $31,690: New, Brixton Blue, MG4 Urban Essence 54, 10 km, 2 the same, Ringwood MG
+- $31,690: New, Diamond Red, MG4 Urban Essence 54, 10 km, 4 the same, Ringwood MG
+- $31,690: New, Camden Grey, MG4 Urban Essence 54, 10 km, Ringwood MG
+- $31,690: New, Sterling Silver, MG4 Urban Essence 54, 10 km, Ringwood MG
+- $31,690: New, Black Pearl, MG4 Urban Essence 54, 10 km, 2 the same, Ringwood MG
+- $31,788: Demo, Camden Grey, MG4 Urban Essence 54, 17 km, 2 the same, Werribee MG
+- $31,888: Demo, Diamond Red, MG4 Urban Essence 54 Special Edition, 550 km, Berwick MG
+- $31,888: Demo, Black Pearl, MG4 Urban Essence 54, 11 km, 2 the same, Waverley MG
+- $31,888: Demo, Sterling Silver, MG4 Urban Essence 54, 11 km, 8 the same, Waverley MG
+- $31,888: Demo, Camden Grey, MG4 Urban Essence 54, 11 km, Waverley MG
+- $31,990: Demo, Ice Blue, MG4 Urban Essence 54 Special Edition, 10 km, Cranbourne MG
+- $31,990: New, Black Pearl, MG4 Urban Essence 54, 10 km, Ferntree Gully MG
+- $31,990: New, York White, MG4 Urban Essence 54, 10 km, 2 the same, Ferntree Gully MG
+- $31,990: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 10 km, 2 the same, Ferntree Gully MG
+- $31,990: Demo, Ice Blue, MG4 Urban Essence 54 Special Edition, 10 km, Ferntree Gully MG
+- $31,990: Demo, Diamond Red, MG4 Urban Essence 54, 10 km, Ferntree Gully MG
+- $32,480: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 10 km, Ferntree Gully MG
+- $32,480: New, Diamond Red, MG4 Urban Essence 54, 10 km, Ferntree Gully MG
+- $32,690: New, Sterling Silver, MG4 Urban Essence 54, 10 km, Cranbourne MG
+- $32,888: Demo, Diamond Red, MG4 Urban Essence 54, Berwick MG
+- $32,888: Demo, Diamond Red, MG4 Urban Essence 54 Special Edition, 22 km, Waverley MG
+- $32,920: New, Camden Grey, MG4 Urban Essence 54, 15 km, Western MG
+- $32,980: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 10 km, Ferntree Gully MG
+- $32,990: Demo, Diamond Red, MG4 Urban Essence 54 Special Edition, 480 km, Berwick MG
+- $32,990: New, Brixton Blue, MG4 Urban Essence 54, 10 km, 2 the same, Brighton MG
+- $32,990: New, Diamond Red, MG4 Urban Essence 54 Special Edition, 10 km, Melbourne City MG
+- $32,990: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 10 km, Melbourne City MG
+- $32,990: New, Stone Green, MG4 Urban Essence 54, 10 km, Melbourne City MG
+- $32,990: New, York White, MG4 Urban Essence 54, Melbourne City MG
+- $32,990: New, Stone Green, MG4 Urban Essence 54, Melbourne City MG
+- $32,990: New, Stone Green, MG4 Urban Essence 54, 5 km, Mornington MG
+- $32,990: New, Stone Green, MG4 Urban Essence 54, 15 km, Mornington MG
+- $32,990: New, Stone Green, MG4 Urban Essence 54, 10 km, 2 the same, Northern MG
+- $32,990: Demo, Ice Blue, MG4 Urban Essence 54 Special Edition, 15 km, Northern MG
+- $32,990: Demo, Diamond Red, MG4 Urban Essence 54 Special Edition, 12 km, Northern MG
+- $33,490: New, Diamond Red, MG4 Urban Essence 54 Special Edition, 10 km, 3 the same, Cranbourne MG
+- $33,580: New, Brixton Blue, MG4 Urban Essence 54, 10 km, Brighton MG
+- $33,580: New, Camden Grey, MG4 Urban Essence 54, 10 km, 4 the same, Brighton MG
+- $33,580: New, Diamond Red, MG4 Urban Essence 54, 20 km, Brighton MG
+- $33,590: New, Brixton Blue, MG4 Urban Essence 54, 10 km, Brighton MG
+- $33,590: New, Camden Grey, MG4 Urban Essence 54, 10 km, Brighton MG
+- $33,590: New, Black Pearl, MG4 Urban Essence 54, 10 km, 2 the same, Brighton MG
+- $33,688: New, Diamond Red, MG4 Urban Essence 54 Special Edition, 15 km, 2 the same, Western MG
+- $33,690: New, Camden Grey, MG4 Urban Essence 54, 10 km, Burwood MG
+- $33,690: New, Diamond Red, MG4 Urban Essence 54, 10 km, Burwood MG
+- $33,690: New, Black, MG4 Urban Essence 54, Essendon MG
+- $33,690: New, Silver, MG4 Urban Essence 54, 22 km, Frankston MG
+- $33,690: New, Brixton Blue, MG4 Urban Essence 54, Melbourne City MG
+- $33,690: New, Sterling Silver, MG4 Urban Essence 54, Melbourne City MG
+- $33,690: New, Camden Grey, MG4 Urban Essence 54, Melbourne City MG
+- $33,690: New, Black Pearl, MG4 Urban Essence 54, Melbourne City MG
+- $33,690: New, Diamond Red, MG4 Urban Essence 54, 10 km, Northern MG
+- $33,690: New, Diamond Red, MG4 Urban Essence 54, 9 km, Northern MG
+- $33,690: Demo, Black Pearl, MG4 Urban Essence 54, 11 km, Waverley MG
+- $33,990: New, Diamond Red, MG4 Urban Essence 54 Special Edition, 10 km, 2 the same, Brighton MG
+- $33,990: Demo, Diamond Red, MG4 Urban Essence 54 Special Edition, 30 km, Brighton MG
+- $33,990: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 10 km, 2 the same, Dandenong MG
+- $33,990: New, Red, MG4 Urban Essence 54 Special Edition, 22 km, Frankston MG
+- $33,990: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 5 km, Mornington MG
+- $33,990: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 14 km, Northern MG
+- $33,990: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 16 km, 2 the same, Northern MG
+- $33,990: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 13 km, Northern MG
+- $33,990: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 12 km, Northern MG
+- $33,990: New, Diamond Red, MG4 Urban Essence 54 Special Edition, 13 km, Northern MG
+- $33,990: New, Diamond Red, MG4 Urban Essence 54 Special Edition, 12 km, Northern MG
+- $33,990: Demo, Diamond Red, MG4 Urban Essence 54 Special Edition, 15 km, 2 the same, Werribee MG
+- $35,588: Demo, Camden Grey, MG4 Urban Essence 54, 15 km, Werribee MG
+- $35,680: Demo, Black Pearl, MG4 Urban Essence 54, 70 km, Brighton MG
+- $35,690: New, Black, MG4 Urban Essence 54, Essendon MG
+
+## Linked to
+
+- Versions: MG4 Urban Essence 43 (https://stuffontheside.github.io/things/mg4-urban-43.md); MG4 Urban Essence 54 Special Edition (https://stuffontheside.github.io/things/mg4-urban-54-special-edition.md); MG4 Urban Essence 54 (https://stuffontheside.github.io/things/mg4-urban-54.md)
+- Made by: MG (https://stuffontheside.github.io/things/mg.md)
+
+## Sources
+
+- [cs54] MG4 EV Urban Essence 54, carsales, https://www.carsales.com.au/research/mg/mg4-ev-urban/2026/essence-54/, checked 2027-01-01
+- [broch] MG4 EV Urban brochure, MG Motor Australia, https://mgmotor.com.au/brochures/MG4_EV_URBAN_2026_v9.pdf, checked 2027-01-01
+- [csrev] MG4 EV Urban Essence 54 review, carsales, https://www.carsales.com.au/editorial/details/mg4-ev-urban-essence-54-2026-review-152989/, checked 2027-01-01
+
+---
+name: MGS5 EV
+kind: car
+url: https://stuffontheside.github.io/things/mgs5-ev
+---
+
+# MGS5 EV
+
+A small rear-wheel-drive electric SUV.
+
+## Facts
+
+- Body: SUV, five seats [css5]
+- Driven wheels: Rear [css5]
+- Towing: 750 kg [zs5]
+
+## Linked to
+
+- Versions: MGS5 EV Essence 62 (https://stuffontheside.github.io/things/mgs5-ev-essence-62.md)
+- Made by: MG (https://stuffontheside.github.io/things/mg.md)
+
+## Sources
+
+- [css5] 2026 MGS5 EV Essence 62, carsales, https://www.carsales.com.au/cars/details/2026-mg-mgs5-ev-essence-62-auto-my26/OAG-AD-26030295/, checked 2027-01-01
+- [zs5] MGS5 Essence 62, Zecar, https://zecar.com/compare/electric-vehicles/mg/mgs5/essence-62, checked 2027-01-01
+
+---
+name: XPeng L03
+kind: car
+url: https://stuffontheside.github.io/things/xpeng-l03
+---
+
+# XPeng L03
+
+A medium SUV sold as an electric car or a range-extender.
+
+## Facts
+
+- Length: 4,650 mm [csXr]
+- Width: 1,920 mm [csXr]
+- Height: 1,600 mm [csXr]
+- Battery type: Lithium iron phosphate (LFP) [ctX]
+- Towing: Up to 1,500 kg [csX2]
+
+## Two ways to power it
+
+The electric versions run on battery alone. The range-extender adds a 1.5-litre petrol engine that works as a generator and never drives the wheels. [cgX]
+
+## Linked to
+
+- Versions: XPeng L03 Standard Range (https://stuffontheside.github.io/things/xpeng-l03-standard-range.md)
+- Made by: XPeng (https://stuffontheside.github.io/things/xpeng.md)
+
+## Sources
+
+- [csXr] XPeng L03 2027, carsales, https://www.carsales.com.au/research/xpeng/l03/, checked 2027-01-01
+- [ctX] XPeng L03, The Canberra Times, https://www.canberratimes.com.au/story/9356276/cheap-new-chinese-ev-and-hybrid-incoming/, checked 2027-01-01
+- [csX2] XPeng L03 launch, carsales, https://www.carsales.com.au/editorial/details/xpeng-l03-launches-with-range-extender-option-153085/, checked 2027-01-01
+- [cgX] XPeng L03, CarsGuide, https://www.carsguide.com.au/ev/xpeng-l03-103142, checked 2027-01-01
+
+---
+name: BYD Atto 1 Premium
+kind: version
+url: https://stuffontheside.github.io/things/byd-atto-1-premium
+---
+
+# BYD Atto 1 Premium
+
+The Atto 1 with the bigger battery.
+
+## Facts
+
+- Price: $27,990 plus on-road costs, as of December 2026 [za1]
+- Battery: 47.5 kWh [za1]
+- Claimed range: 310 km (WLTP) [za1]
+- Power: 115 kW [za1]
+- 0 to 100 km/h: 9.1 seconds [za1]
+- Fastest DC charging: 85 kW [za1]
+- AC charging: 11 kW [za1]
+- Boot: 308 L [za1]
+
+## Linked to
+
+- Version of: BYD Atto 1 (https://stuffontheside.github.io/things/byd-atto-1.md)
+- How it works: Electric car range (https://stuffontheside.github.io/things/ev-range.md); Charging an electric car (https://stuffontheside.github.io/things/ev-charging.md)
+
+## Sources
+
+- [za1] BYD Atto 1, Zecar, https://zecar.com/electric-vehicles/byd/atto-1, checked 2026-12-31
+
+---
+name: BYD Atto 2 Dynamic
+kind: version
+url: https://stuffontheside.github.io/things/byd-atto-2-dynamic
+---
+
+# BYD Atto 2 Dynamic
+
+The cheaper of the two electric Atto 2 versions.
+
+## Facts
+
+- Price: $31,990 plus on-road costs, as of January 2027 [za2]
+- Battery: 51.1 kWh [za2]
+- Claimed range: 345 km (WLTP) [za2]
+- Power: 130 kW [ca2]
+- 0 to 100 km/h: 7.9 seconds [za2]
+- Fastest DC charging: 82 kW [za2]
+- Fast charge, 10 to 80%: 39 minutes [goa2]
+- AC charging: 7 kW [za2]
+- Boot: 380 L [goa2]
+- Runs appliances (V2L): Yes [nra2]
+
+## Linked to
+
+- Version of: BYD Atto 2 (https://stuffontheside.github.io/things/byd-atto-2.md)
+- How it works: Electric car range (https://stuffontheside.github.io/things/ev-range.md); Charging an electric car (https://stuffontheside.github.io/things/ev-charging.md); Running appliances from the car (https://stuffontheside.github.io/things/power-from-the-car.md)
+
+## Sources
+
+- [za2] BYD Atto 2 Dynamic, Zecar, https://zecar.com/electric-vehicles/byd/atto-2/dynamic, checked 2027-01-01
+- [ca2] 2026 BYD Atto 2 price and specs, CarExpert, https://www.carexpert.com.au/car-news/2026-byd-atto-2-price-and-specs-australias-cheapest-electric-suv-detailed, checked 2027-01-01
+- [goa2] 2026 BYD Atto 2 review, GoAuto, https://goauto.com.au/car-reviews/byd/atto-2/2026-byd-atto-2-review/2025-11-20/97969.html, checked 2027-01-01
+- [nra2] 2026 BYD Atto 2 review, NRMA, https://www.mynrma.com.au/open-road/car-reviews/byd/2026-byd-atto-2-local-review, checked 2027-01-01
+
+---
+name: BYD Atto 3 Evo Dynamic
+kind: version
+url: https://stuffontheside.github.io/things/byd-atto-3-evo-dynamic
+---
+
+# BYD Atto 3 Evo Dynamic
+
+The front-wheel-drive Atto 3 Evo.
+
+## Facts
+
+- Price: $41,990 plus on-road costs, as of January 2027 [wc3]
+- Battery: 60.5 kWh [ce3]
+- Claimed range: 420 km (WLTP) [rc3]
+- Power: 150 kW [ce3]
+- 0 to 100 km/h: 7.3 seconds [cg3]
+- Fastest DC charging: 110 kW [rc3]
+- AC charging: 7 kW [rc3]
+- Boot: 434 L, or 1,340 L with the seats folded [ce3]
+- Runs appliances (V2L): Yes, 3.3 kW [wc3]
+
+## Linked to
+
+- Version of: BYD Atto 3 Evo (https://stuffontheside.github.io/things/byd-atto-3-evo.md)
+- How it works: Electric car range (https://stuffontheside.github.io/things/ev-range.md); Charging an electric car (https://stuffontheside.github.io/things/ev-charging.md); Running appliances from the car (https://stuffontheside.github.io/things/power-from-the-car.md)
+
+## Sources
+
+- [wc3] BYD Atto 3 Evo pricing, WhichCar, https://www.whichcar.com.au/news/byd-atto-3-evo-pricing-revealed-compact-suv, checked 2027-01-01
+- [ce3] 2026 BYD Atto 3 Evo price and specs, CarExpert, https://www.carexpert.com.au/car-news/2026-byd-atto-3-evo-price-and-specs, checked 2027-01-01
+- [rc3] BYD Atto 3 Evo Premium review, RACV, https://www.racv.com.au/royalauto/car-reviews/byd/2026-byd-atto-3-evo-premium-review.html, checked 2027-01-01
+- [cg3] BYD Atto 3 Evo, CarsGuide, https://www.carsguide.com.au/ev/byd-atto-3-evo-102790, checked 2027-01-01
+
+---
+name: BYD Atto 3 Evo Premium
+kind: version
+url: https://stuffontheside.github.io/things/byd-atto-3-evo-premium
+---
+
+# BYD Atto 3 Evo Premium
+
+The rear-wheel-drive Atto 3 Evo, with the bigger battery.
+
+## Facts
+
+- Price: $46,990 plus on-road costs, as of January 2027 [wc3]
+- Battery: 74.9 kWh [ce3]
+- Claimed range: 510 km (WLTP) [rc3]
+- Power: 230 kW [ce3]
+- 0 to 100 km/h: 5.5 seconds [cg3p]
+- Fastest DC charging: 220 kW [rc3]
+- AC charging: 11 kW [rc3]
+- Boot: 490 L, or 1,360 L with the seats folded [ce3]
+- Front boot: 101 L [ce3]
+- Runs appliances (V2L): Yes, 3.3 kW [wc3]
+
+## Linked to
+
+- Version of: BYD Atto 3 Evo (https://stuffontheside.github.io/things/byd-atto-3-evo.md)
+- How it works: Electric car range (https://stuffontheside.github.io/things/ev-range.md); Charging an electric car (https://stuffontheside.github.io/things/ev-charging.md); Running appliances from the car (https://stuffontheside.github.io/things/power-from-the-car.md)
+
+## Sources
+
+- [wc3] BYD Atto 3 Evo pricing, WhichCar, https://www.whichcar.com.au/news/byd-atto-3-evo-pricing-revealed-compact-suv, checked 2027-01-01
+- [ce3] 2026 BYD Atto 3 Evo price and specs, CarExpert, https://www.carexpert.com.au/car-news/2026-byd-atto-3-evo-price-and-specs, checked 2027-01-01
+- [rc3] BYD Atto 3 Evo Premium review, RACV, https://www.racv.com.au/royalauto/car-reviews/byd/2026-byd-atto-3-evo-premium-review.html, checked 2027-01-01
+- [cg3p] BYD Atto 3 Evo Premium, CarsGuide, https://www.carsguide.com.au/urban/byd-atto-3-evo-premium-103169, checked 2027-01-01
+
+---
+name: Chery E5 Ultimate (2027)
+kind: version
+url: https://stuffontheside.github.io/things/chery-e5-ultimate
+---
+
+# Chery E5 Ultimate (2027)
+
+The only E5 version, updated for 2027.
+
+## Facts
+
+- Price: $37,990 plus on-road costs, as of January 2027 [beep]
+- Battery: 58.9 kWh [beep]
+- Claimed range: 430 km (WLTP) [beep]
+- Power: 155 kW [beep]
+- Boot: 300 L [ceE]
+- 360-degree camera: Yes [aeE]
+- Climate control: Dual-zone [aeE]
+
+## Linked to
+
+- Version of: Chery E5 (https://stuffontheside.github.io/things/chery-e5.md)
+- How it works: Electric car range (https://stuffontheside.github.io/things/ev-range.md); Charging an electric car (https://stuffontheside.github.io/things/ev-charging.md)
+
+## Sources
+
+- [beep] 2027 Chery E5 update, The Beep, https://thebeep.com.au/car-news/2027-chery-e5-update-price-features/, checked 2027-01-01
+- [ceE] Chery E5 Ultimate (2027), CarExpert, https://www.carexpert.com.au/chery/e5/2027-ultimate-suv-fwd-electric-jsggos8g20261214, checked 2027-01-01
+- [aeE] 2027 Chery E5, autoevolution, https://www.autoevolution.com/news/2027-chery-e5-rolls-out-with-more-standard-kit-available-from-aud-37990-279886.html, checked 2027-01-01
+
+---
+name: Leapmotor B10 Design Long Range
+kind: version
+url: https://stuffontheside.github.io/things/leapmotor-b10-design-lr
+---
+
+# Leapmotor B10 Design Long Range
+
+The B10 with the bigger battery.
+
+## Facts
+
+- Price: $40,888 plus on-road costs, as of January 2027 [cgL]
+- Battery: 67.1 kWh [cgL]
+- Claimed range: 434 km (WLTP) [cgL]
+- Power: 160 kW [cgL2]
+- 0 to 100 km/h: 8.0 seconds [cgL]
+- Fastest DC charging: 168 kW [cgL2]
+- AC charging: 11 kW [cgL2]
+- Safety rating: 5 stars [zL]
+
+## Linked to
+
+- Version of: Leapmotor B10 (https://stuffontheside.github.io/things/leapmotor-b10.md)
+- How it works: Electric car range (https://stuffontheside.github.io/things/ev-range.md); Charging an electric car (https://stuffontheside.github.io/things/ev-charging.md)
+
+## Sources
+
+- [cgL] Leapmotor B10 Design LR, CarsGuide, https://carsguide.com.au/ev/leapmotor-b10-design-lr-100862, checked 2027-01-01
+- [cgL2] 2026 Leapmotor B10 price, CarsGuide, https://www.carsguide.com.au/car-news/budget-friendly-new-ev-lands-in-oz-99729, checked 2027-01-01
+- [zL] Leapmotor B10 Design, Zecar, https://zecar.com/electric-vehicles/leapmotor/b10/design, checked 2027-01-01
+
+---
+name: MG4 Urban Essence 43
+kind: version
+url: https://stuffontheside.github.io/things/mg4-urban-43
+---
+
+# MG4 Urban Essence 43
+
+The MG4 Urban with the smaller battery.
+
+## Facts
+
+- Price: $31,990 drive-away, as of January 2027 [evee]
+- Battery: 43 kWh [broch]
+- Claimed range: 316 km (WLTP) [broch]
+- Power: 110 kW [broch]
+- 0 to 100 km/h: 9.0 seconds [broch]
+- Fast charge, 10 to 80%: 28 minutes at 25°C [broch]
+- AC charging: 6.6 kW [broch]
+- Boot: 382 L, or 1,266 L with the seats folded [broch]
+- Underfloor storage: 98 L [broch]
+- Runs appliances (V2L): Yes [broch]
+
+## Linked to
+
+- Version of: MG4 EV Urban (https://stuffontheside.github.io/things/mg4-urban.md)
+- How it works: Electric car range (https://stuffontheside.github.io/things/ev-range.md); Charging an electric car (https://stuffontheside.github.io/things/ev-charging.md); Running appliances from the car (https://stuffontheside.github.io/things/power-from-the-car.md)
+
+## Sources
+
+- [evee] 2026 MG4 EV Urban price, specs and range, evee, https://www.evee.com.au/blog/2026-mg4-ev-urban-australia-price-specs-range/, checked 2027-01-01
+- [broch] MG4 EV Urban brochure, MG Motor Australia, https://mgmotor.com.au/brochures/MG4_EV_URBAN_2026_v9.pdf, checked 2027-01-01
+
+---
+name: MG4 Urban Essence 54
+kind: version
+url: https://stuffontheside.github.io/things/mg4-urban-54
+---
+
+# MG4 Urban Essence 54
+
+The MG4 Urban with the bigger battery.
+
+## Facts
+
+- Price: $34,990 drive-away guide, as of January 2027 [cs54]
+- Battery: 54 kWh [broch]
+- Claimed range: 405 km (WLTP) [broch]
+- Power: 118 kW [broch]
+- 0 to 100 km/h: 8.7 seconds [broch]
+- Fast charge, 10 to 80%: 30 minutes at 25°C [broch]
+- AC charging: 6.6 kW [broch]
+- Boot: 382 L, or 1,266 L with the seats folded [broch]
+- Underfloor storage: 98 L [broch]
+- Runs appliances (V2L): Yes [broch]
+
+## Advertised on 31 December 2026
+
+Advertised drive-away prices on dealer websites. Stock and prices change daily, so check with the dealer.
+
+- $29,990: Demo, Stone Green, MG4 Urban Essence 54, 1818 km, Cranbourne MG
+- $30,850: Demo, Sterling Silver, MG4 Urban Essence 54, 10 km, Dandenong MG
+- $30,888: Demo, York White, MG4 Urban Essence 54, 1628 km, Melbourne City MG
+- $30,888: Demo, York White, MG4 Urban Essence 54, 11 km, 6 the same, Waverley MG
+- $30,950: New, Camden Grey, MG4 Urban Essence 54, 10 km, Dandenong MG
+- $30,990: Demo, Sterling Silver, MG4 Urban Essence 54, 10 km, Berwick MG
+- $30,990: New, Stone Green, MG4 Urban Essence 54, 10 km, 2 the same, Ringwood MG
+- $30,990: New, York White, MG4 Urban Essence 54, 10 km, Ringwood MG
+- $30,990 plus government charges: Demo, Camden Grey, MG4 Urban Essence 54, 1500 km, Berwick MG
+- $31,690: New, Brixton Blue, MG4 Urban Essence 54, 10 km, 2 the same, Ringwood MG
+- $31,690: New, Diamond Red, MG4 Urban Essence 54, 10 km, 4 the same, Ringwood MG
+- $31,690: New, Camden Grey, MG4 Urban Essence 54, 10 km, Ringwood MG
+- $31,690: New, Sterling Silver, MG4 Urban Essence 54, 10 km, Ringwood MG
+- $31,690: New, Black Pearl, MG4 Urban Essence 54, 10 km, 2 the same, Ringwood MG
+- $31,788: Demo, Camden Grey, MG4 Urban Essence 54, 17 km, 2 the same, Werribee MG
+- $31,888: Demo, Black Pearl, MG4 Urban Essence 54, 11 km, 2 the same, Waverley MG
+- $31,888: Demo, Sterling Silver, MG4 Urban Essence 54, 11 km, 8 the same, Waverley MG
+- $31,888: Demo, Camden Grey, MG4 Urban Essence 54, 11 km, Waverley MG
+- $31,990: New, Black Pearl, MG4 Urban Essence 54, 10 km, Ferntree Gully MG
+- $31,990: New, York White, MG4 Urban Essence 54, 10 km, 2 the same, Ferntree Gully MG
+- $31,990: Demo, Diamond Red, MG4 Urban Essence 54, 10 km, Ferntree Gully MG
+- $32,480: New, Diamond Red, MG4 Urban Essence 54, 10 km, Ferntree Gully MG
+- $32,690: New, Sterling Silver, MG4 Urban Essence 54, 10 km, Cranbourne MG
+- $32,888: Demo, Diamond Red, MG4 Urban Essence 54, Berwick MG
+- $32,920: New, Camden Grey, MG4 Urban Essence 54, 15 km, Western MG
+- $32,990: New, Brixton Blue, MG4 Urban Essence 54, 10 km, 2 the same, Brighton MG
+- $32,990: New, Stone Green, MG4 Urban Essence 54, 10 km, Melbourne City MG
+- $32,990: New, York White, MG4 Urban Essence 54, Melbourne City MG
+- $32,990: New, Stone Green, MG4 Urban Essence 54, Melbourne City MG
+- $32,990: New, Stone Green, MG4 Urban Essence 54, 5 km, Mornington MG
+- $32,990: New, Stone Green, MG4 Urban Essence 54, 15 km, Mornington MG
+- $32,990: New, Stone Green, MG4 Urban Essence 54, 10 km, 2 the same, Northern MG
+- $33,580: New, Brixton Blue, MG4 Urban Essence 54, 10 km, Brighton MG
+- $33,580: New, Camden Grey, MG4 Urban Essence 54, 10 km, 4 the same, Brighton MG
+- $33,580: New, Diamond Red, MG4 Urban Essence 54, 20 km, Brighton MG
+- $33,590: New, Brixton Blue, MG4 Urban Essence 54, 10 km, Brighton MG
+- $33,590: New, Camden Grey, MG4 Urban Essence 54, 10 km, Brighton MG
+- $33,590: New, Black Pearl, MG4 Urban Essence 54, 10 km, 2 the same, Brighton MG
+- $33,690: New, Camden Grey, MG4 Urban Essence 54, 10 km, Burwood MG
+- $33,690: New, Diamond Red, MG4 Urban Essence 54, 10 km, Burwood MG
+- $33,690: New, Black, MG4 Urban Essence 54, Essendon MG
+- $33,690: New, Silver, MG4 Urban Essence 54, 22 km, Frankston MG
+- $33,690: New, Brixton Blue, MG4 Urban Essence 54, Melbourne City MG
+- $33,690: New, Sterling Silver, MG4 Urban Essence 54, Melbourne City MG
+- $33,690: New, Camden Grey, MG4 Urban Essence 54, Melbourne City MG
+- $33,690: New, Black Pearl, MG4 Urban Essence 54, Melbourne City MG
+- $33,690: New, Diamond Red, MG4 Urban Essence 54, 10 km, Northern MG
+- $33,690: New, Diamond Red, MG4 Urban Essence 54, 9 km, Northern MG
+- $33,690: Demo, Black Pearl, MG4 Urban Essence 54, 11 km, Waverley MG
+- $35,588: Demo, Camden Grey, MG4 Urban Essence 54, 15 km, Werribee MG
+- $35,680: Demo, Black Pearl, MG4 Urban Essence 54, 70 km, Brighton MG
+- $35,690: New, Black, MG4 Urban Essence 54, Essendon MG
+
+## Linked to
+
+- Version of: MG4 EV Urban (https://stuffontheside.github.io/things/mg4-urban.md)
+- How it works: Electric car range (https://stuffontheside.github.io/things/ev-range.md); Charging an electric car (https://stuffontheside.github.io/things/ev-charging.md); Running appliances from the car (https://stuffontheside.github.io/things/power-from-the-car.md)
+
+## Sources
+
+- [cs54] MG4 EV Urban Essence 54, carsales, https://www.carsales.com.au/research/mg/mg4-ev-urban/2026/essence-54/, checked 2027-01-01
+- [broch] MG4 EV Urban brochure, MG Motor Australia, https://mgmotor.com.au/brochures/MG4_EV_URBAN_2026_v9.pdf, checked 2027-01-01
+
+---
+name: MG4 Urban Essence 54 Special Edition
+kind: version
+url: https://stuffontheside.github.io/things/mg4-urban-54-special-edition
+---
+
+# MG4 Urban Essence 54 Special Edition
+
+The Essence 54 with a black roof and two-tone paint.
+
+## Facts
+
+- Price: $35,990 drive-away guide, as of January 2027 [csse]
+- Battery: 54 kWh [broch]
+- Claimed range: 405 km (WLTP) [broch]
+- Power: 118 kW [broch]
+- 0 to 100 km/h: 8.7 seconds [broch]
+- Fast charge, 10 to 80%: 30 minutes at 25°C [broch]
+- AC charging: 6.6 kW [broch]
+- Boot: 382 L, or 1,266 L with the seats folded [broch]
+- Underfloor storage: 98 L [broch]
+- Runs appliances (V2L): Yes [broch]
+- What's different: Black roof, pillars and mirror covers. Two-tone Diamond Red or Ice Blue paint [broch]
+
+## Advertised on 31 December 2026
+
+Advertised drive-away prices on dealer websites. Stock and prices change daily, so check with the dealer.
+
+- $31,490: Demo, Diamond Red, MG4 Urban Essence 54 Special Edition, 10 km, Cranbourne MG
+- $31,888: Demo, Diamond Red, MG4 Urban Essence 54 Special Edition, 550 km, Berwick MG
+- $31,990: Demo, Ice Blue, MG4 Urban Essence 54 Special Edition, 10 km, Cranbourne MG
+- $31,990: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 10 km, 2 the same, Ferntree Gully MG
+- $31,990: Demo, Ice Blue, MG4 Urban Essence 54 Special Edition, 10 km, Ferntree Gully MG
+- $32,480: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 10 km, Ferntree Gully MG
+- $32,888: Demo, Diamond Red, MG4 Urban Essence 54 Special Edition, 22 km, Waverley MG
+- $32,980: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 10 km, Ferntree Gully MG
+- $32,990: Demo, Diamond Red, MG4 Urban Essence 54 Special Edition, 480 km, Berwick MG
+- $32,990: New, Diamond Red, MG4 Urban Essence 54 Special Edition, 10 km, Melbourne City MG
+- $32,990: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 10 km, Melbourne City MG
+- $32,990: Demo, Ice Blue, MG4 Urban Essence 54 Special Edition, 15 km, Northern MG
+- $32,990: Demo, Diamond Red, MG4 Urban Essence 54 Special Edition, 12 km, Northern MG
+- $33,490: New, Diamond Red, MG4 Urban Essence 54 Special Edition, 10 km, 3 the same, Cranbourne MG
+- $33,688: New, Diamond Red, MG4 Urban Essence 54 Special Edition, 15 km, 2 the same, Western MG
+- $33,990: New, Diamond Red, MG4 Urban Essence 54 Special Edition, 10 km, 2 the same, Brighton MG
+- $33,990: Demo, Diamond Red, MG4 Urban Essence 54 Special Edition, 30 km, Brighton MG
+- $33,990: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 10 km, 2 the same, Dandenong MG
+- $33,990: New, Red, MG4 Urban Essence 54 Special Edition, 22 km, Frankston MG
+- $33,990: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 5 km, Mornington MG
+- $33,990: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 14 km, Northern MG
+- $33,990: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 16 km, 2 the same, Northern MG
+- $33,990: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 13 km, Northern MG
+- $33,990: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 12 km, Northern MG
+- $33,990: New, Diamond Red, MG4 Urban Essence 54 Special Edition, 13 km, Northern MG
+- $33,990: New, Diamond Red, MG4 Urban Essence 54 Special Edition, 12 km, Northern MG
+- $33,990: Demo, Diamond Red, MG4 Urban Essence 54 Special Edition, 15 km, 2 the same, Werribee MG
+
+## Linked to
+
+- Version of: MG4 EV Urban (https://stuffontheside.github.io/things/mg4-urban.md)
+- How it works: Electric car range (https://stuffontheside.github.io/things/ev-range.md); Charging an electric car (https://stuffontheside.github.io/things/ev-charging.md); Running appliances from the car (https://stuffontheside.github.io/things/power-from-the-car.md)
+
+## Sources
+
+- [csse] MG4 EV Urban Essence 54 Special Edition, carsales, https://www.carsales.com.au/research/mg/mg4-ev-urban/2026/essence-54-special-edition/, checked 2027-01-01
+- [broch] MG4 EV Urban brochure, MG Motor Australia, https://mgmotor.com.au/brochures/MG4_EV_URBAN_2026_v9.pdf, checked 2027-01-01
+
+---
+name: MGS5 EV Essence 62
+kind: version
+url: https://stuffontheside.github.io/things/mgs5-ev-essence-62
+---
+
+# MGS5 EV Essence 62
+
+The MGS5 with the bigger battery.
+
+## Facts
+
+- Price: $44,990 drive-away after a $2,000 cashback, offer to 31 December 2026 [mgs5]
+- Battery: 62 kWh [css5]
+- Claimed range: 450 km (WLTP) [css5]
+- Power: 150 kW [css5]
+- AC charging: 6.6 kW [zs5]
+- Boot: 453 L, or 1,441 L with the seats folded [zs5]
+
+## Linked to
+
+- Version of: MGS5 EV (https://stuffontheside.github.io/things/mgs5-ev.md)
+- How it works: Electric car range (https://stuffontheside.github.io/things/ev-range.md); Charging an electric car (https://stuffontheside.github.io/things/ev-charging.md)
+
+## Sources
+
+- [mgs5] MGS5 EV, MG Motor Australia, https://mgmotor.com.au/vehicles/mgs5-ev, checked 2026-12-22
+- [css5] 2026 MGS5 EV Essence 62, carsales, https://www.carsales.com.au/cars/details/2026-mg-mgs5-ev-essence-62-auto-my26/OAG-AD-26030295/, checked 2027-01-01
+- [zs5] MGS5 Essence 62, Zecar, https://zecar.com/compare/electric-vehicles/mg/mgs5/essence-62, checked 2027-01-01
+
+---
+name: XPeng L03 Standard Range
+kind: version
+url: https://stuffontheside.github.io/things/xpeng-l03-standard-range
+---
+
+# XPeng L03 Standard Range
+
+The cheapest fully electric L03.
+
+## Facts
+
+- Price: $41,900 plus on-road costs, as of January 2027 [rcX]
+- Battery: 58.3 kWh [csX]
+- Claimed range: 445 km (WLTP) [csX]
+- Power: 163 kW [csX]
+- 0 to 100 km/h: 7.5 seconds [csX]
+- Fastest DC charging: 193 kW [ctX]
+- AC charging: 11 kW [ctX]
+- Boot: 539 L, including under the floor [zX]
+- Head-up display: Yes, 26.8 inches [rcX]
+- Front seats: Heated and ventilated, with memory [ceX]
+
+## Linked to
+
+- Version of: XPeng L03 (https://stuffontheside.github.io/things/xpeng-l03.md)
+- How it works: Electric car range (https://stuffontheside.github.io/things/ev-range.md); Charging an electric car (https://stuffontheside.github.io/things/ev-charging.md)
+
+## Sources
+
+- [rcX] 2027 XPeng L03 price and specs, RACV, https://racv.com.au/royalauto/transport/electric-vehicles/2027-xpeng-l03-price-specs-release-date.html, checked 2027-01-01
+- [csX] XPeng L03 review, carsales, https://www.carsales.com.au/editorial/details/xpeng-l03-electric-2027-review-153565/, checked 2027-01-01
+- [ctX] XPeng L03, The Canberra Times, https://www.canberratimes.com.au/story/9356276/cheap-new-chinese-ev-and-hybrid-incoming/, checked 2027-01-01
+- [zX] XPeng L03 first look, Zecar, https://zecar.com/reviews/xpeng-l03-australian-first-look, checked 2027-01-01
+- [ceX] 2027 Xpeng L03 price and specs, CarExpert, https://www.carexpert.com.au/car-news/2027-xpeng-l03-price-and-specs, checked 2027-01-01
+
+---
+name: BYD
+kind: maker
+url: https://stuffontheside.github.io/things/byd
+---
+
+# BYD
+
+The Chinese brand behind the Atto electric cars.
+
+## Facts
+
+- Country: China [racvb]
+- Warranty: 6 years or 150,000 km [za2c]
+- Battery warranty: 8 years or 160,000 km [za2c]
+- Website: https://bydautomotive.com.au
+
+## Linked to
+
+- Cars: BYD Atto 1 (https://stuffontheside.github.io/things/byd-atto-1.md); BYD Atto 2 (https://stuffontheside.github.io/things/byd-atto-2.md); BYD Atto 3 Evo (https://stuffontheside.github.io/things/byd-atto-3-evo.md)
+
+## Sources
+
+- [racvb] 2026 BYD Atto 3 Evo price and release, RACV, https://www.racv.com.au/royalauto/transport/electric-vehicles/2026-byd-atto-3-evo-price-specs-release-date.html, checked 2027-01-01
+- [za2c] BYD Atto 2 Dynamic price and specs, Zecar, https://zecar.com/compare/electric-vehicles/byd/atto-2/dynamic, checked 2027-01-01
+
+---
+name: Chery
+kind: maker
+url: https://stuffontheside.github.io/things/chery
+---
+
+# Chery
+
+The Chinese brand behind the E5 electric SUV.
+
+## Facts
+
+- Country: China [wcE]
+- Warranty: 7 years, unlimited km [beep]
+- Battery warranty: 8 years, unlimited km [beep]
+- Website: https://cherymotor.com.au
+
+## Linked to
+
+- Cars: Chery E5 (https://stuffontheside.github.io/things/chery-e5.md)
+
+## Sources
+
+- [wcE] Chery E5 facelift, WhichCar, https://www.whichcar.com.au/news/chery-e5-electric-facelift-australia-price-specs, checked 2027-01-01
+- [beep] 2027 Chery E5 update, The Beep, https://thebeep.com.au/car-news/2027-chery-e5-update-price-features/, checked 2027-01-01
+
+---
+name: Leapmotor
+kind: maker
+url: https://stuffontheside.github.io/things/leapmotor
+---
+
+# Leapmotor
+
+A Chinese brand backed by Stellantis.
+
+## Facts
+
+- Country: China [wcL]
+- Backed by: Stellantis [wcL]
+- Warranty: 6 years or 150,000 km [csL]
+- Battery warranty: 8 years or 160,000 km [csL]
+- Website: https://www.leapmotor.net/en-au
+
+## Linked to
+
+- Cars: Leapmotor B10 (https://stuffontheside.github.io/things/leapmotor-b10.md)
+
+## Sources
+
+- [wcL] Leapmotor B10 due in November, WhichCar, https://www.whichcar.com.au/news/leapmotor-b10-australias-new-cheapest-electric-suv-due-in-november, checked 2027-01-01
+- [csL] Leapmotor B10, carsales, https://www.carsales.com.au/editorial/details/leapmotor-b10-gives-australian-families-more-for-less-153082/, checked 2027-01-01
+
+---
+name: MG
+kind: maker
+url: https://stuffontheside.github.io/things/mg
+---
+
+# MG
+
+Electric hatches and SUVs, from a brand owned by SAIC Motor.
+
+## Facts
+
+- Owner: SAIC Motor [tp]
+- Warranty: 7 years, unlimited km. Up to 10 years or 250,000 km if MG services the car. Excludes fleet, government and rental buyers [broch]
+- Website: https://mgmotor.com.au
+
+## Linked to
+
+- Dealers: Berwick MG (https://stuffontheside.github.io/things/berwick-mg.md); Brighton MG (https://stuffontheside.github.io/things/brighton-mg.md); Burwood MG (https://stuffontheside.github.io/things/burwood-mg.md); Cranbourne MG (https://stuffontheside.github.io/things/cranbourne-mg.md); Dandenong MG (https://stuffontheside.github.io/things/dandenong-mg.md); Essendon MG (https://stuffontheside.github.io/things/essendon-mg.md); Ferntree Gully MG (https://stuffontheside.github.io/things/ferntree-gully-mg.md); Frankston MG (https://stuffontheside.github.io/things/frankston-mg.md); Melbourne City MG (https://stuffontheside.github.io/things/melbourne-city-mg.md); Mornington MG (https://stuffontheside.github.io/things/mornington-mg.md); Northern MG (https://stuffontheside.github.io/things/northern-mg.md); Ringwood MG (https://stuffontheside.github.io/things/ringwood-mg.md); South Morang MG (https://stuffontheside.github.io/things/south-morang-mg.md); Waverley MG (https://stuffontheside.github.io/things/waverley-mg.md); Werribee MG (https://stuffontheside.github.io/things/werribee-mg.md); Western MG (https://stuffontheside.github.io/things/western-mg.md)
+- Cars: MG4 EV Urban (https://stuffontheside.github.io/things/mg4-urban.md); MGS5 EV (https://stuffontheside.github.io/things/mgs5-ev.md)
+
+## Sources
+
+- [tp] MG4 EV Urban Essence 54, TechManPat, https://compare.techmanpat.com.au/electric-cars/mg4-ev-urban-essence-54, checked 2027-01-01
+- [broch] MG4 EV Urban brochure, MG Motor Australia, https://mgmotor.com.au/brochures/MG4_EV_URBAN_2026_v9.pdf, checked 2027-01-01
+
+---
+name: XPeng
+kind: maker
+url: https://stuffontheside.github.io/things/xpeng
+---
+
+# XPeng
+
+A Chinese brand with electric and range-extender SUVs.
+
+## Facts
+
+- Country: China [ctX]
+- First range-extender here: A version of the L03 [csX2]
+- Website: https://www.xpeng.com/au
+
+## Linked to
+
+- Cars: XPeng L03 (https://stuffontheside.github.io/things/xpeng-l03.md)
+
+## Sources
+
+- [ctX] XPeng L03, The Canberra Times, https://www.canberratimes.com.au/story/9356276/cheap-new-chinese-ev-and-hybrid-incoming/, checked 2027-01-01
+- [csX2] XPeng L03 launch, carsales, https://www.carsales.com.au/editorial/details/xpeng-l03-launches-with-range-extender-option-153085/, checked 2027-01-01
+
+---
+name: Berwick MG
+kind: dealer
+url: https://stuffontheside.github.io/things/berwick-mg
+---
+
+# Berwick MG
+
+An MG dealer in Berwick, Melbourne.
+
+## Facts
+
+- Suburb: Berwick [site]
+- Phone: 03 9707 1212 [site]
+- Website: https://www.berwickmg.com.au
+
+## Advertised on 31 December 2026
+
+Advertised drive-away prices on dealer websites. Stock and prices change daily, so check with the dealer.
+
+- $30,990: Demo, Sterling Silver, MG4 Urban Essence 54, 10 km, Berwick MG
+- $30,990 plus government charges: Demo, Camden Grey, MG4 Urban Essence 54, 1500 km, Berwick MG
+- $31,888: Demo, Diamond Red, MG4 Urban Essence 54 Special Edition, 550 km, Berwick MG
+- $32,888: Demo, Diamond Red, MG4 Urban Essence 54, Berwick MG
+- $32,990: Demo, Diamond Red, MG4 Urban Essence 54 Special Edition, 480 km, Berwick MG
+
+## Linked to
+
+- Sells: MG (https://stuffontheside.github.io/things/mg.md)
+
+## Sources
+
+- [site] Berwick MG website, https://www.berwickmg.com.au, checked 2026-12-31
+
+---
+name: Brighton MG
+kind: dealer
+url: https://stuffontheside.github.io/things/brighton-mg
+---
+
+# Brighton MG
+
+An MG dealer in Elsternwick, Melbourne.
+
+## Facts
+
+- Suburb: Elsternwick [site]
+- Phone: 03 9524 9211 [site]
+- Website: https://www.brightonmg.com.au
+
+## Advertised on 31 December 2026
+
+Advertised drive-away prices on dealer websites. Stock and prices change daily, so check with the dealer.
+
+- $32,990: New, Brixton Blue, MG4 Urban Essence 54, 10 km, 2 the same, Brighton MG
+- $33,580: New, Brixton Blue, MG4 Urban Essence 54, 10 km, Brighton MG
+- $33,580: New, Camden Grey, MG4 Urban Essence 54, 10 km, 4 the same, Brighton MG
+- $33,580: New, Diamond Red, MG4 Urban Essence 54, 20 km, Brighton MG
+- $33,590: New, Brixton Blue, MG4 Urban Essence 54, 10 km, Brighton MG
+- $33,590: New, Camden Grey, MG4 Urban Essence 54, 10 km, Brighton MG
+- $33,590: New, Black Pearl, MG4 Urban Essence 54, 10 km, 2 the same, Brighton MG
+- $33,990: New, Diamond Red, MG4 Urban Essence 54 Special Edition, 10 km, 2 the same, Brighton MG
+- $33,990: Demo, Diamond Red, MG4 Urban Essence 54 Special Edition, 30 km, Brighton MG
+- $35,680: Demo, Black Pearl, MG4 Urban Essence 54, 70 km, Brighton MG
+
+## Linked to
+
+- Sells: MG (https://stuffontheside.github.io/things/mg.md)
+
+## Sources
+
+- [site] Brighton MG website, https://www.brightonmg.com.au, checked 2026-12-31
+
+---
+name: Burwood MG
+kind: dealer
+url: https://stuffontheside.github.io/things/burwood-mg
+---
+
+# Burwood MG
+
+An MG dealer in Burwood, Melbourne.
+
+## Facts
+
+- Suburb: Burwood [site]
+- Phone: 03 9268 1800 [site]
+- Website: https://burwoodmg.com.au
+
+## Advertised on 31 December 2026
+
+Advertised drive-away prices on dealer websites. Stock and prices change daily, so check with the dealer.
+
+- $33,690: New, Camden Grey, MG4 Urban Essence 54, 10 km, Burwood MG
+- $33,690: New, Diamond Red, MG4 Urban Essence 54, 10 km, Burwood MG
+
+## Linked to
+
+- Sells: MG (https://stuffontheside.github.io/things/mg.md)
+
+## Sources
+
+- [site] Burwood MG website, https://burwoodmg.com.au, checked 2026-12-31
+
+---
+name: Cranbourne MG
+kind: dealer
+url: https://stuffontheside.github.io/things/cranbourne-mg
+---
+
+# Cranbourne MG
+
+An MG dealer in Cranbourne, Melbourne.
+
+## Facts
+
+- Suburb: Cranbourne [site]
+- Phone: 03 5907 7414 [site]
+- Website: https://www.cranbournemg.com.au
+
+## Advertised on 31 December 2026
+
+Advertised drive-away prices on dealer websites. Stock and prices change daily, so check with the dealer.
+
+- $29,990: Demo, Stone Green, MG4 Urban Essence 54, 1818 km, Cranbourne MG
+- $31,490: Demo, Diamond Red, MG4 Urban Essence 54 Special Edition, 10 km, Cranbourne MG
+- $31,990: Demo, Ice Blue, MG4 Urban Essence 54 Special Edition, 10 km, Cranbourne MG
+- $32,690: New, Sterling Silver, MG4 Urban Essence 54, 10 km, Cranbourne MG
+- $33,490: New, Diamond Red, MG4 Urban Essence 54 Special Edition, 10 km, 3 the same, Cranbourne MG
+
+## Linked to
+
+- Sells: MG (https://stuffontheside.github.io/things/mg.md)
+
+## Sources
+
+- [site] Cranbourne MG website, https://www.cranbournemg.com.au, checked 2026-12-31
+
+---
+name: Dandenong MG
+kind: dealer
+url: https://stuffontheside.github.io/things/dandenong-mg
+---
+
+# Dandenong MG
+
+An MG dealer in Dandenong, Melbourne.
+
+## Facts
+
+- Suburb: Dandenong [site]
+- Phone: 03 8764 0044 [site]
+- Website: https://www.booran.com.au/brands/mg
+
+## Advertised on 31 December 2026
+
+Advertised drive-away prices on dealer websites. Stock and prices change daily, so check with the dealer.
+
+- $30,850: Demo, Sterling Silver, MG4 Urban Essence 54, 10 km, Dandenong MG
+- $30,950: New, Camden Grey, MG4 Urban Essence 54, 10 km, Dandenong MG
+- $33,990: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 10 km, 2 the same, Dandenong MG
+
+## Linked to
+
+- Sells: MG (https://stuffontheside.github.io/things/mg.md)
+
+## Sources
+
+- [site] Dandenong MG website, https://www.booran.com.au/brands/mg, checked 2026-12-31
+
+---
+name: Essendon MG
+kind: dealer
+url: https://stuffontheside.github.io/things/essendon-mg
+---
+
+# Essendon MG
+
+An MG dealer in Essendon Fields, Melbourne.
+
+## Facts
+
+- Suburb: Essendon Fields [site]
+- Phone: 03 9116 9073 [site]
+- Website: https://www.essendonmg.com.au
+
+## Advertised on 31 December 2026
+
+Advertised drive-away prices on dealer websites. Stock and prices change daily, so check with the dealer.
+
+- $33,690: New, Black, MG4 Urban Essence 54, Essendon MG
+- $35,690: New, Black, MG4 Urban Essence 54, Essendon MG
+
+## Linked to
+
+- Sells: MG (https://stuffontheside.github.io/things/mg.md)
+
+## Sources
+
+- [site] Essendon MG website, https://www.essendonmg.com.au, checked 2026-12-31
+
+---
+name: Ferntree Gully MG
+kind: dealer
+url: https://stuffontheside.github.io/things/ferntree-gully-mg
+---
+
+# Ferntree Gully MG
+
+An MG dealer in Ferntree Gully, Melbourne.
+
+## Facts
+
+- Suburb: Ferntree Gully [site]
+- Phone: 03 9758 0000 [site]
+- Website: https://www.ferntreegullymg.com.au
+
+## Advertised on 31 December 2026
+
+Advertised drive-away prices on dealer websites. Stock and prices change daily, so check with the dealer.
+
+- $31,990: New, Black Pearl, MG4 Urban Essence 54, 10 km, Ferntree Gully MG
+- $31,990: New, York White, MG4 Urban Essence 54, 10 km, 2 the same, Ferntree Gully MG
+- $31,990: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 10 km, 2 the same, Ferntree Gully MG
+- $31,990: Demo, Ice Blue, MG4 Urban Essence 54 Special Edition, 10 km, Ferntree Gully MG
+- $31,990: Demo, Diamond Red, MG4 Urban Essence 54, 10 km, Ferntree Gully MG
+- $32,480: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 10 km, Ferntree Gully MG
+- $32,480: New, Diamond Red, MG4 Urban Essence 54, 10 km, Ferntree Gully MG
+- $32,980: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 10 km, Ferntree Gully MG
+
+## Linked to
+
+- Sells: MG (https://stuffontheside.github.io/things/mg.md)
+
+## Sources
+
+- [site] Ferntree Gully MG website, https://www.ferntreegullymg.com.au, checked 2026-12-31
+
+---
+name: Frankston MG
+kind: dealer
+url: https://stuffontheside.github.io/things/frankston-mg
+---
+
+# Frankston MG
+
+An MG dealer in Frankston, Melbourne.
+
+## Facts
+
+- Suburb: Frankston [site]
+- Phone: 03 9784 4444 [site]
+- Website: https://www.frankstonmg.com.au
+
+## Advertised on 31 December 2026
+
+Advertised drive-away prices on dealer websites. Stock and prices change daily, so check with the dealer.
+
+- $33,690: New, Silver, MG4 Urban Essence 54, 22 km, Frankston MG
+- $33,990: New, Red, MG4 Urban Essence 54 Special Edition, 22 km, Frankston MG
+
+## Linked to
+
+- Sells: MG (https://stuffontheside.github.io/things/mg.md)
+
+## Sources
+
+- [site] Frankston MG website, https://www.frankstonmg.com.au, checked 2026-12-31
+
+---
+name: Melbourne City MG
+kind: dealer
+url: https://stuffontheside.github.io/things/melbourne-city-mg
+---
+
+# Melbourne City MG
+
+An MG dealer in Clifton Hill, Melbourne.
+
+## Facts
+
+- Suburb: Clifton Hill [site]
+- Phone: 03 9088 5518 [site]
+- Website: https://melbournecitymg.com.au
+
+## Advertised on 31 December 2026
+
+Advertised drive-away prices on dealer websites. Stock and prices change daily, so check with the dealer.
+
+- $30,888: Demo, York White, MG4 Urban Essence 54, 1628 km, Melbourne City MG
+- $32,990: New, Diamond Red, MG4 Urban Essence 54 Special Edition, 10 km, Melbourne City MG
+- $32,990: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 10 km, Melbourne City MG
+- $32,990: New, Stone Green, MG4 Urban Essence 54, 10 km, Melbourne City MG
+- $32,990: New, York White, MG4 Urban Essence 54, Melbourne City MG
+- $32,990: New, Stone Green, MG4 Urban Essence 54, Melbourne City MG
+- $33,690: New, Brixton Blue, MG4 Urban Essence 54, Melbourne City MG
+- $33,690: New, Sterling Silver, MG4 Urban Essence 54, Melbourne City MG
+- $33,690: New, Camden Grey, MG4 Urban Essence 54, Melbourne City MG
+- $33,690: New, Black Pearl, MG4 Urban Essence 54, Melbourne City MG
+
+## Linked to
+
+- Sells: MG (https://stuffontheside.github.io/things/mg.md)
+
+## Sources
+
+- [site] Melbourne City MG website, https://melbournecitymg.com.au, checked 2026-12-31
+
+---
+name: Mornington MG
+kind: dealer
+url: https://stuffontheside.github.io/things/mornington-mg
+---
+
+# Mornington MG
+
+An MG dealer in Mornington, Melbourne.
+
+## Facts
+
+- Suburb: Mornington [site]
+- Phone: 03 5975 4433 [site]
+- Website: https://www.morningtonmg.com.au
+
+## Advertised on 31 December 2026
+
+Advertised drive-away prices on dealer websites. Stock and prices change daily, so check with the dealer.
+
+- $32,990: New, Stone Green, MG4 Urban Essence 54, 5 km, Mornington MG
+- $32,990: New, Stone Green, MG4 Urban Essence 54, 15 km, Mornington MG
+- $33,990: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 5 km, Mornington MG
+
+## Linked to
+
+- Sells: MG (https://stuffontheside.github.io/things/mg.md)
+
+## Sources
+
+- [site] Mornington MG website, https://www.morningtonmg.com.au, checked 2026-12-31
+
+---
+name: Northern MG
+kind: dealer
+url: https://stuffontheside.github.io/things/northern-mg
+---
+
+# Northern MG
+
+An MG dealer in Bundoora, Melbourne.
+
+## Facts
+
+- Suburb: Bundoora [site]
+- Phone: 03 9119 9000 [site]
+- Website: https://northernmg.com.au/
+
+## Advertised on 31 December 2026
+
+Advertised drive-away prices on dealer websites. Stock and prices change daily, so check with the dealer.
+
+- $32,990: New, Stone Green, MG4 Urban Essence 54, 10 km, 2 the same, Northern MG
+- $32,990: Demo, Ice Blue, MG4 Urban Essence 54 Special Edition, 15 km, Northern MG
+- $32,990: Demo, Diamond Red, MG4 Urban Essence 54 Special Edition, 12 km, Northern MG
+- $33,690: New, Diamond Red, MG4 Urban Essence 54, 10 km, Northern MG
+- $33,690: New, Diamond Red, MG4 Urban Essence 54, 9 km, Northern MG
+- $33,990: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 14 km, Northern MG
+- $33,990: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 16 km, 2 the same, Northern MG
+- $33,990: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 13 km, Northern MG
+- $33,990: New, Ice Blue, MG4 Urban Essence 54 Special Edition, 12 km, Northern MG
+- $33,990: New, Diamond Red, MG4 Urban Essence 54 Special Edition, 13 km, Northern MG
+- $33,990: New, Diamond Red, MG4 Urban Essence 54 Special Edition, 12 km, Northern MG
+
+## Linked to
+
+- Sells: MG (https://stuffontheside.github.io/things/mg.md)
+
+## Sources
+
+- [site] Northern MG website, https://northernmg.com.au/, checked 2026-12-31
+
+---
+name: Ringwood MG
+kind: dealer
+url: https://stuffontheside.github.io/things/ringwood-mg
+---
+
+# Ringwood MG
+
+An MG dealer in Ringwood, Melbourne.
+
+## Facts
+
+- Suburb: Ringwood [site]
+- Phone: 03 8833 9999 [site]
+- Website: https://ringwoodmg.com.au
+
+## Advertised on 31 December 2026
+
+Advertised drive-away prices on dealer websites. Stock and prices change daily, so check with the dealer.
+
+- $30,990: New, Stone Green, MG4 Urban Essence 54, 10 km, 2 the same, Ringwood MG
+- $30,990: New, York White, MG4 Urban Essence 54, 10 km, Ringwood MG
+- $31,690: New, Brixton Blue, MG4 Urban Essence 54, 10 km, 2 the same, Ringwood MG
+- $31,690: New, Diamond Red, MG4 Urban Essence 54, 10 km, 4 the same, Ringwood MG
+- $31,690: New, Camden Grey, MG4 Urban Essence 54, 10 km, Ringwood MG
+- $31,690: New, Sterling Silver, MG4 Urban Essence 54, 10 km, Ringwood MG
+- $31,690: New, Black Pearl, MG4 Urban Essence 54, 10 km, 2 the same, Ringwood MG
+
+## Linked to
+
+- Sells: MG (https://stuffontheside.github.io/things/mg.md)
+
+## Sources
+
+- [site] Ringwood MG website, https://ringwoodmg.com.au, checked 2026-12-31
+
+---
+name: South Morang MG
+kind: dealer
+url: https://stuffontheside.github.io/things/south-morang-mg
+---
+
+# South Morang MG
+
+An MG dealer in South Morang, Melbourne.
+
+## Facts
+
+- Suburb: South Morang [site]
+- Phone: 03 9119 9072 [site]
+- Stock on 31 December 2026: Listed the same 13 MG4 Urban 54s as Northern MG [site]
+- Website: https://southmorangmg.com.au/
+
+## Linked to
+
+- Sells: MG (https://stuffontheside.github.io/things/mg.md)
+
+## Sources
+
+- [site] South Morang MG website, https://southmorangmg.com.au/, checked 2026-12-31
+
+---
+name: Waverley MG
+kind: dealer
+url: https://stuffontheside.github.io/things/waverley-mg
+---
+
+# Waverley MG
+
+An MG dealer in Mulgrave, Melbourne.
+
+## Facts
+
+- Suburb: Mulgrave [site]
+- Phone: 03 9122 8687 [site]
+- Website: https://waverleymg.com.au
+
+## Advertised on 31 December 2026
+
+Advertised drive-away prices on dealer websites. Stock and prices change daily, so check with the dealer.
+
+- $30,888: Demo, York White, MG4 Urban Essence 54, 11 km, 6 the same, Waverley MG
+- $31,888: Demo, Black Pearl, MG4 Urban Essence 54, 11 km, 2 the same, Waverley MG
+- $31,888: Demo, Sterling Silver, MG4 Urban Essence 54, 11 km, 8 the same, Waverley MG
+- $31,888: Demo, Camden Grey, MG4 Urban Essence 54, 11 km, Waverley MG
+- $32,888: Demo, Diamond Red, MG4 Urban Essence 54 Special Edition, 22 km, Waverley MG
+- $33,690: Demo, Black Pearl, MG4 Urban Essence 54, 11 km, Waverley MG
+
+## Linked to
+
+- Sells: MG (https://stuffontheside.github.io/things/mg.md)
+
+## Sources
+
+- [site] Waverley MG website, https://waverleymg.com.au, checked 2026-12-31
+
+---
+name: Werribee MG
+kind: dealer
+url: https://stuffontheside.github.io/things/werribee-mg
+---
+
+# Werribee MG
+
+An MG dealer in Hoppers Crossing, Melbourne.
+
+## Facts
+
+- Suburb: Hoppers Crossing [site]
+- Phone: 03 5234 4934 [site]
+- Website: https://www.werribeemg.com.au
+
+## Advertised on 31 December 2026
+
+Advertised drive-away prices on dealer websites. Stock and prices change daily, so check with the dealer.
+
+- $31,788: Demo, Camden Grey, MG4 Urban Essence 54, 17 km, 2 the same, Werribee MG
+- $33,990: Demo, Diamond Red, MG4 Urban Essence 54 Special Edition, 15 km, 2 the same, Werribee MG
+- $35,588: Demo, Camden Grey, MG4 Urban Essence 54, 15 km, Werribee MG
+
+## Linked to
+
+- Sells: MG (https://stuffontheside.github.io/things/mg.md)
+
+## Sources
+
+- [site] Werribee MG website, https://www.werribeemg.com.au, checked 2026-12-31
+
+---
+name: Western MG
+kind: dealer
+url: https://stuffontheside.github.io/things/western-mg
+---
+
+# Western MG
+
+An MG dealer in Caroline Springs, Melbourne.
+
+## Facts
+
+- Suburb: Caroline Springs [site]
+- Phone: 03 9974 5777 [site]
+- Website: https://www.westernmg.com.au
+
+## Advertised on 31 December 2026
+
+Advertised drive-away prices on dealer websites. Stock and prices change daily, so check with the dealer.
+
+- $32,920: New, Camden Grey, MG4 Urban Essence 54, 15 km, Western MG
+- $33,688: New, Diamond Red, MG4 Urban Essence 54 Special Edition, 15 km, 2 the same, Western MG
+
+## Linked to
+
+- Sells: MG (https://stuffontheside.github.io/things/mg.md)
+
+## Sources
+
+- [site] Western MG website, https://www.westernmg.com.au, checked 2026-12-31
